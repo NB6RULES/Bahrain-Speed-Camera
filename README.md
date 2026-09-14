@@ -9,6 +9,14 @@
   <i>Featuring all 235 fixed and mobile speed cameras across Bahrain with multilingual voice warnings, live map view, and in-app self-updates.</i>
 </p>
 
+<p align="center">
+  <a href="https://github.com/NB6RULES/Bahrain-Speed-Camera/releases/latest/download/BahrainSpeedCamera.apk">
+    <img src="download_button.png" width="360" alt="Download APK (Direct Download)" />
+  </a>
+  <br>
+  <sub>⚡ <b>Click the button above to automatically download the APK</b></sub>
+</p>
+
 ---
 
 ## 📱 Features
@@ -37,11 +45,20 @@
 
 ## 🚀 Download & Install
 
-Download the latest ready-to-use APK from the [Releases](https://github.com/NB6RULES/Bahrain-Speed-Camera/releases/latest) page:
+<p align="center">
+  <a href="https://github.com/NB6RULES/Bahrain-Speed-Camera/releases/latest/download/BahrainSpeedCamera.apk">
+    <img src="download_button.png" width="360" alt="Download APK Button" />
+  </a>
+  <br>
+  <a href="https://github.com/NB6RULES/Bahrain-Speed-Camera/releases/latest/download/BahrainSpeedCamera.apk">
+    <b>📥 Direct Download: BahrainSpeedCamera.apk (v1.1.0 • 20.5 MB)</b>
+  </a>
+</p>
 
-1. Download **BahrainSpeedCamera.apk**.
-2. Open the file on your Android phone and tap **Install** (allow unknown sources if prompted).
-3. Grant Location and Notification permissions to start real-time radar tracking.
+### 📲 Installation Steps:
+1. **Click the Download Button above** to immediately download **BahrainSpeedCamera.apk**.
+2. Open the downloaded APK on your Android device and tap **Install** *(if prompted, enable "Install unknown apps" for your browser or file manager)*.
+3. Open **Bahrain Speed Camera** and grant Location & Notification permissions to begin driving.
 
 ---
 
