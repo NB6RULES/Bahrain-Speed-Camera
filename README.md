@@ -11,10 +11,14 @@
 
 <p align="center">
   <a href="https://github.com/NB6RULES/Bahrain-Speed-Camera/releases/latest/download/BahrainSpeedCamera.apk">
-    <img src="download_button.png" width="360" alt="Download APK (Direct Download)" />
+    <img src="download_button.png" width="380" alt="Download APK (Direct Download)" />
   </a>
   <br>
-  <sub>⚡ <b>Click the button above to automatically download the APK</b></sub>
+  <a href="https://github.com/NB6RULES/Bahrain-Speed-Camera/releases/latest">
+    <img src="https://img.shields.io/github/v/release/NB6RULES/Bahrain-Speed-Camera?style=for-the-badge&label=LATEST%20RELEASE&color=00E5FF&logo=android&logoColor=black" alt="Latest Release" />
+  </a>
+  <br>
+  <sub>⚡ <b>Click the button above to automatically download the latest official APK</b></sub>
 </p>
 
 ---
@@ -47,18 +51,19 @@
 
 <p align="center">
   <a href="https://github.com/NB6RULES/Bahrain-Speed-Camera/releases/latest/download/BahrainSpeedCamera.apk">
-    <img src="download_button.png" width="360" alt="Download APK Button" />
+    <img src="download_button.png" width="380" alt="Download APK Button" />
   </a>
   <br>
   <a href="https://github.com/NB6RULES/Bahrain-Speed-Camera/releases/latest/download/BahrainSpeedCamera.apk">
-    <b>📥 Direct Download: BahrainSpeedCamera.apk (v1.1.1 • 20.5 MB)</b>
+    <img src="https://img.shields.io/github/v/release/NB6RULES/Bahrain-Speed-Camera?style=for-the-badge&label=DOWNLOAD%20LATEST%20APK&color=00E5FF&logo=android&logoColor=black" alt="Download Latest APK" />
   </a>
 </p>
 
 ### 📲 Installation Steps:
 1. **Click the Download Button above** to immediately download **BahrainSpeedCamera.apk**.
 2. Open the downloaded APK on your Android device and tap **Install** *(if prompted, enable "Install unknown apps" for your browser or file manager)*.
-3. Open **Bahrain Speed Camera** and grant Location & Notification permissions to begin driving.
+3. If Google Play Protect shows **"App scan recommended"**, tap **Install without scanning** to install right away *(or tap "Scan app" to let Google run its standard scan)*.
+4. Open **Bahrain Speed Camera** and grant Location & Notification permissions to begin driving!
 
 ---
 
