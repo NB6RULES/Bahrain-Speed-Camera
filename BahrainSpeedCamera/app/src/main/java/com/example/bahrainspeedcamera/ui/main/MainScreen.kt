@@ -122,7 +122,7 @@ fun MainScreen(
                                     color = Color(0xFF1E3A47)
                                 ) {
                                     Text(
-                                        text = "v1.1.0",
+                                        text = "v1.1.1",
                                         fontSize = 10.sp,
                                         fontWeight = FontWeight.Bold,
                                         color = Color(0xFF00E5FF),

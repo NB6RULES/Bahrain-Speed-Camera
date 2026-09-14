@@ -1,4 +1,4 @@
-﻿# 🇧🇭 Bahrain Speed Camera Detector & Radar
+# 🇧🇭 Bahrain Speed Camera Detector & Radar
 
 <p align="center">
   <img src="BahrainSpeedCamera/app/src/main/res/drawable/app_logo.png" width="140" height="140" alt="Bahrain Speed Camera Logo" style="border-radius: 24px;" />
@@ -51,7 +51,7 @@
   </a>
   <br>
   <a href="https://github.com/NB6RULES/Bahrain-Speed-Camera/releases/latest/download/BahrainSpeedCamera.apk">
-    <b>📥 Direct Download: BahrainSpeedCamera.apk (v1.1.0 • 20.5 MB)</b>
+    <b>📥 Direct Download: BahrainSpeedCamera.apk (v1.1.1 • 20.5 MB)</b>
   </a>
 </p>
 

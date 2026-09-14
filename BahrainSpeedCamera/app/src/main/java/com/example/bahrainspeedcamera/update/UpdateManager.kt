@@ -43,7 +43,7 @@ class UpdateManager(private val context: Context) {
     val downloadState: StateFlow<UpdateDownloadState> = _downloadState.asStateFlow()
 
     companion object {
-        const val CURRENT_VERSION = "1.1.0"
+        const val CURRENT_VERSION = "1.1.1"
         const val GITHUB_REPO_URL = "https://github.com/NB6RULES/Bahrain-Speed-Camera"
         const val GITHUB_API_URL = "https://api.github.com/repos/NB6RULES/Bahrain-Speed-Camera/releases/latest"
     }

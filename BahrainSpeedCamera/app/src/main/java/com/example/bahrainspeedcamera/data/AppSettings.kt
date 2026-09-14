@@ -21,7 +21,7 @@ data class AppSettings(
     val voiceEnabled: Boolean = true,
     val soundEnabled: Boolean = true,
     val vibrateEnabled: Boolean = true,
-    val appVersion: String = "1.1.0 (Build 2)"
+    val appVersion: String = "1.1.1 (Build 3)"
 )
 
 class SettingsManager(context: Context) {
