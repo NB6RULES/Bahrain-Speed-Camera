@@ -15,6 +15,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.ui.res.painterResource
 import com.example.bahrainspeedcamera.R
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -149,13 +150,26 @@ fun MainScreen(
                     }
 
                     // Settings quick access
-                    IconButton(onClick = { viewModel.selectTab(4) }) {
+                    IconButton(onClick = { viewModel.selectTab(if (selectedTab == 4) 0 else 4) }) {
                         Icon(
                             imageVector = Icons.Filled.Settings,
                             contentDescription = "Settings",
                             tint = if (selectedTab == 4) Color(0xFF00E5FF) else Color.White
                         )
                     }
+                },
+                navigationIcon = if (selectedTab == 4) {
+                    {
+                        IconButton(onClick = { viewModel.selectTab(0) }) {
+                            Icon(
+                                imageVector = Icons.AutoMirrored.Filled.ArrowBack,
+                                contentDescription = "Back to HUD",
+                                tint = Color.White
+                            )
+                        }
+                    }
+                } else {
+                    {}
                 },
                 colors = TopAppBarDefaults.topAppBarColors(
                     containerColor = Color(0xFF091319)
@@ -208,18 +222,6 @@ fun MainScreen(
                     onClick = { viewModel.selectTab(3) },
                     icon = { Icon(Icons.Filled.PlayCircle, contentDescription = "Simulator") },
                     label = { Text("Sim", fontSize = 10.sp) },
-                    colors = NavigationBarItemDefaults.colors(
-                        selectedIconColor = Color(0xFF00E5FF),
-                        selectedTextColor = Color(0xFF00E5FF),
-                        indicatorColor = Color(0xFF1E3A47)
-                    )
-                )
-
-                NavigationBarItem(
-                    selected = selectedTab == 4,
-                    onClick = { viewModel.selectTab(4) },
-                    icon = { Icon(Icons.Filled.Settings, contentDescription = "Settings") },
-                    label = { Text("Settings", fontSize = 10.sp) },
                     colors = NavigationBarItemDefaults.colors(
                         selectedIconColor = Color(0xFF00E5FF),
                         selectedTextColor = Color(0xFF00E5FF),

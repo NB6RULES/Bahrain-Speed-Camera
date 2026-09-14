@@ -133,7 +133,7 @@ fun CameraExplorer(
         }
 
         // Main Content Area: Map View or List View
-        Box(modifier = Modifier.fillMaxSize().weight(1f)) {
+        Box(modifier = Modifier.fillMaxWidth().weight(1f)) {
             if (isMapView) {
                 CameraMapView(
                     cameras = filteredCameras,
