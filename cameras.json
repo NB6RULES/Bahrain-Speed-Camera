@@ -1,0 +1,2352 @@
+[
+  {
+    "id": 1,
+    "name": "100 km/h | (Towards Manama) Sh Isa Bin Salman Causeway | CW08-S",
+    "road": "(Towards Manama) Sh Isa Bin Salman Causeway",
+    "code": "CW08-S",
+    "speedLimit": 100,
+    "latitude": 26.251301,
+    "longitude": 50.592755,
+    "description": "Description: جسر الشيخ عيسى من المحرق باتجاه المنامة  CW08-S<br>Recorded speed limit: 100 km/h<br>SAMAHEEJ<br>Muharraq Governorate<br>ID: CW08-S<br>Latitude: 26.251301<br>Longitude: 50.592755<br>Speed: 100 km/h"
+  },
+  {
+    "id": 2,
+    "name": "100 km/h | 16th December Ave., intersection of BDF Headquarters Ave., from Aali towards Isa Town | X177-E",
+    "road": "16th December Ave., intersection of BDF Headquarters Ave., from Aali towards Isa Town",
+    "code": "X177-E",
+    "speedLimit": 100,
+    "latitude": 26.157141,
+    "longitude": 50.540905,
+    "description": "Description: شارع 16 ديسمبر تقاطع شارع قيادة قوة دفاع البحرين القادمين من عالي باتجاه مدينه عيسى<br>Recorded speed limit: 100 km/h<br>RIFFA / AL SHAMALI<br>Southern Governorate<br>ID: X177-E<br>Latitude: 26.157141<br>Longitude: 50.540905<br>Speed: 100 km/h"
+  },
+  {
+    "id": 3,
+    "name": "100 km/h | 16th December Ave., intersection of BDF Headquarters Ave., from Isa Town towards A'ali | X177-W",
+    "road": "16th December Ave., intersection of BDF Headquarters Ave., from Isa Town towards A'ali",
+    "code": "X177-W",
+    "speedLimit": 100,
+    "latitude": 26.157321,
+    "longitude": 50.542372,
+    "description": "Description: شارع 16 ديسمبر تقاطع شارع قيادة قوة دفاع البحرين القادمين من مدينه عيسى باتجاه  عالي<br>Recorded speed limit: 100 km/h<br>ISA TOWN<br>Capital Governorate<br>ID: X177-W<br>Latitude: 26.157321<br>Longitude: 50.542372<br>Speed: 100 km/h"
+  },
+  {
+    "id": 4,
+    "name": "100 km/h | 16th December Avenue, from CIO signal towards GDT | X199-W",
+    "road": "16th December Avenue, from CIO signal towards GDT",
+    "code": "X199-W",
+    "speedLimit": 100,
+    "latitude": 26.157514,
+    "longitude": 50.549212,
+    "description": "Description: شار ع 16 ديسمبر من إشارة الإحصاء في إتجاه المرور<br>Recorded speed limit: 100 km/h<br>ISA TOWN<br>Capital Governorate<br>ID: X199-W<br>Latitude: 26.157514<br>Longitude: 50.549212<br>Speed: 100 km/h"
+  },
+  {
+    "id": 5,
+    "name": "100 km/h | 16th December Avenue, from GDT towards the CIO signal | X90-E",
+    "road": "16th December Avenue, from GDT towards the CIO signal",
+    "code": "X90-E",
+    "speedLimit": 100,
+    "latitude": 26.157684,
+    "longitude": 50.555208,
+    "description": "Description: شار ع 16 ديسمبر القادمين  من المرور بتجاه إشارة الإحصاء<br>Recorded speed limit: 100 km/h<br>RIFFA / AL SHAMALI<br>Southern Governorate<br>ID: X90-E<br>Latitude: 26.157684<br>Longitude: 50.555208<br>Speed: 100 km/h"
+  },
+  {
+    "id": 6,
+    "name": "100 km/h | 16th December Avenue, intersection of Sheikh Salman Highway (towards Sh. Zayed Highway) | X176-W",
+    "road": "16th December Avenue, intersection of Sheikh Salman Highway (towards Sh. Zayed Highway)",
+    "code": "X176-W",
+    "speedLimit": 100,
+    "latitude": 26.157249,
+    "longitude": 50.537634,
+    "description": "Description: شارع 16 ديسمبر تقاطع شارع الشيخ سلمان باتجاه شارع الشيخ زايد<br>Recorded speed limit: 100 km/h<br>ISA TOWN<br>Southern Governorate<br>ID: X176-W<br>Latitude: 26.157249<br>Longitude: 50.537634<br>Speed: 100 km/h"
+  },
+  {
+    "id": 7,
+    "name": "100 km/h | 16th December Avenue, intersection of the National Charter Highway, from GDT towards Isa Town | X139-N",
+    "road": "16th December Avenue, intersection of the National Charter Highway, from GDT towards Isa Town",
+    "code": "X139-N",
+    "speedLimit": 100,
+    "latitude": 26.161472,
+    "longitude": 50.561541,
+    "description": "Description: شارع 16 ديسمبر تقاطع شارع الميثاق الوطني القادمين من المرور باتجاه مدينه عيسى<br>Recorded speed limit: 100 km/h<br>RIFFA / AL SHAMALI<br>Southern Governorate<br>ID: X139-N<br>Latitude: 26.161472<br>Longitude: 50.561541<br>Speed: 100 km/h"
+  },
+  {
+    "id": 8,
+    "name": "100 km/h | 56 Highway | X22-W",
+    "road": "56 Highway",
+    "code": "X22-W",
+    "speedLimit": 100,
+    "latitude": 26.260083,
+    "longitude": 50.62995,
+    "description": "Description: (شارع عراد (إشارة جسميز عراد  X22-W<br>Recorded speed limit: 100 km/h<br>ARAD<br>Muharraq Governorate<br>ID: X22-W<br>Latitude: 26.260083<br>Longitude: 50.62995<br>Speed: 100 km/h"
+  },
+  {
+    "id": 9,
+    "name": "100 km/h | 56 Highway | X24-E",
+    "road": "56 Highway",
+    "code": "X24-E",
+    "speedLimit": 100,
+    "latitude": 26.262183,
+    "longitude": 50.640267,
+    "description": "Description: (شارع عراد (إشارة الأرصاد الجوية  X24-E<br>Recorded speed limit: 100 km/h<br>ARAD<br>Muharraq Governorate<br>ID: X24-E<br>Latitude: 26.262183<br>Longitude: 50.640267<br>Speed: 100 km/h"
+  },
+  {
+    "id": 10,
+    "name": "100 km/h | 56 Highway | X24-W",
+    "road": "56 Highway",
+    "code": "X24-W",
+    "speedLimit": 100,
+    "latitude": 26.261683,
+    "longitude": 50.641433,
+    "description": "Description: (شارع عراد (إشارة الأرصاد الجوية  X24-W<br>Recorded speed limit: 100 km/h<br>ARAD<br>Muharraq Governorate<br>ID: X24-W<br>Latitude: 26.261683<br>Longitude: 50.641433<br>Speed: 100 km/h"
+  },
+  {
+    "id": 11,
+    "name": "100 km/h | 80 Highway | H036-S18",
+    "road": "80 Highway",
+    "code": "H036-S18",
+    "speedLimit": 100,
+    "latitude": 26.08633,
+    "longitude": 50.53941,
+    "description": "Description: شارع الزلاق (دوار عوالي الجنوبي بإتجاه الرفاع)  H036-SO18<br>Recorded speed limit: 100 km/h<br>AL RIFFAH<br>Southern Governorate<br>ID: H036-S18<br>Latitude: 26.08633<br>Longitude: 50.53941<br>Speed: 100 km/h"
+  },
+  {
+    "id": 12,
+    "name": "100 km/h | 80 Highway | H037-S19",
+    "road": "80 Highway",
+    "code": "H037-S19",
+    "speedLimit": 100,
+    "latitude": 26.06559,
+    "longitude": 50.52278,
+    "description": "Description: شارع الزلاق  (إشارة الفروسية بإتجاه الزلاق)  H037-SO19<br>Recorded speed limit: 100 km/h<br>AL RIFFAH<br>Southern Governorate<br>ID: H037-S19<br>Latitude: 26.06559<br>Longitude: 50.52278<br>Speed: 100 km/h"
+  },
+  {
+    "id": 13,
+    "name": "100 km/h | 80 Highway | X159-W",
+    "road": "80 Highway",
+    "code": "X159-W",
+    "speedLimit": 100,
+    "latitude": 26.05708,
+    "longitude": 50.50023,
+    "description": "Description: شارع الزلاق / شارع خليج البحرين  X159-W<br>Recorded speed limit: 100 km/h<br>ZALLAQ<br>Southern Governorate<br>ID: X159-W<br>Latitude: 26.05708<br>Longitude: 50.50023<br>Speed: 100 km/h"
+  },
+  {
+    "id": 14,
+    "name": "100 km/h | 80 Highway | X160-E",
+    "road": "80 Highway",
+    "code": "X160-E",
+    "speedLimit": 100,
+    "latitude": 26.05789,
+    "longitude": 50.5082,
+    "description": "Description: شارع الزلاق (مدخل الجامعة الرئيسي)  X160-E<br>Recorded speed limit: 100 km/h<br>ZALLAQ<br>Southern Governorate<br>ID: X160-E<br>Latitude: 26.05789<br>Longitude: 50.5082<br>Speed: 100 km/h"
+  },
+  {
+    "id": 15,
+    "name": "100 km/h | 80 Highway | X160-W",
+    "road": "80 Highway",
+    "code": "X160-W",
+    "speedLimit": 100,
+    "latitude": 26.05842,
+    "longitude": 50.50946,
+    "description": "Description: شارع الزلاق (مدخل الجامعة الرئيسي)  X160-W<br>Recorded speed limit: 100 km/h<br>ZALLAQ<br>Southern Governorate<br>ID: X160-W<br>Latitude: 26.05842<br>Longitude: 50.50946<br>Speed: 100 km/h"
+  },
+  {
+    "id": 16,
+    "name": "100 km/h | Airport Avenue - East | X20-E",
+    "road": "Airport Avenue - East",
+    "code": "X20-E",
+    "speedLimit": 100,
+    "latitude": 26.260517,
+    "longitude": 50.6026,
+    "description": "Description: (شارع المطار (إشارة جسر الشيخ عيسى  X20-E<br>Recorded speed limit: 100 km/h<br>BUSAITEEN<br>Muharraq Governorate<br>ID: X20-E<br>Latitude: 26.260517<br>Longitude: 50.6026<br>Speed: 100 km/h"
+  },
+  {
+    "id": 17,
+    "name": "70 km/h | Airport Avenue Sheikh Isa causeway towards airport | X7-E",
+    "road": "Airport Avenue Sheikh Isa causeway towards airport",
+    "code": "X7-E",
+    "speedLimit": 70,
+    "latitude": 26.26138,
+    "longitude": 50.610241,
+    "description": "Description: شارع المطار  القادمين من جسر الشيخ عيسى باتجاه المطار<br>Recorded speed limit: 70 km/h<br>BUSAITEEN<br>Muharraq Governorate<br>ID: X7-E<br>Latitude: 26.26138<br>Longitude: 50.610241<br>Speed: 70 km/h"
+  },
+  {
+    "id": 18,
+    "name": "80 km/h | Al Fateh Highway (entrance to Bahrain Bay) | CG01-N",
+    "road": "Al Fateh Highway (entrance to Bahrain Bay)",
+    "code": "CG01-N",
+    "speedLimit": 80,
+    "latitude": 26.240495,
+    "longitude": 50.595358,
+    "description": "Description: شارع الفاتح ( مدخل خليج البحرين)<br>Recorded speed limit: 80 km/h<br>MANAMA / ALCORNICHE<br>Capital Governorate<br>ID: CG01-N<br>Latitude: 26.240495<br>Longitude: 50.595358<br>Speed: 80 km/h"
+  },
+  {
+    "id": 19,
+    "name": "100 km/h | Al Fateh Highway from Bahrain Bay Bridge towards Mina Salman | H053-S",
+    "road": "Al Fateh Highway from Bahrain Bay Bridge towards Mina Salman",
+    "code": "H053-S",
+    "speedLimit": 100,
+    "latitude": 26.225992,
+    "longitude": 50.59846,
+    "description": "Description: شارع الفاتح من كبرى بحرين بي باتجاه ميناء سلمان<br>Recorded speed limit: 100 km/h<br>MANAMA / ALHOORA<br>Capital Governorate<br>ID: H053-S<br>Latitude: 26.225992<br>Longitude: 50.59846<br>Speed: 100 km/h"
+  },
+  {
+    "id": 20,
+    "name": "80 km/h | Al Mahzoura Avenue from Umm Al Naasan Avenue towards Sanad | X185-E",
+    "road": "Al Mahzoura Avenue from Umm Al Naasan Avenue towards Sanad",
+    "code": "X185-E",
+    "speedLimit": 80,
+    "latitude": 26.137413,
+    "longitude": 50.572627,
+    "description": "Description: شارع المحزوره القادمين من شارع ام النعسان باتجاه سند<br>Recorded speed limit: 80 km/h<br>RIFFA / AL BUHAIR<br>Southern Governorate<br>ID: X185-E<br>Latitude: 26.137413<br>Longitude: 50.572627<br>Speed: 80 km/h"
+  },
+  {
+    "id": 21,
+    "name": "50 km/h | Al Masfah Highway from BAPCO towards Alba Junction | X232-S",
+    "road": "Al Masfah Highway from BAPCO towards Alba Junction",
+    "code": "X232-S",
+    "speedLimit": 50,
+    "latitude": 26.123685,
+    "longitude": 50.60083,
+    "description": "Description: شارع المصفاة  القادمين من بابكو باتجاه تقاطع البا<br>Recorded speed limit: 50 km/h<br>AL MA'AMEER<br>Southern Governorate<br>ID: X232-S<br>Latitude: 26.123685<br>Longitude: 50.60083<br>Speed: 50 km/h"
+  },
+  {
+    "id": 22,
+    "name": "70 km/h | Al Riffa Ave. intersection with Sheikh Ali Bin Khalifa Ave. (from Alba towards Al-Riffa Roundabout) | X31-W",
+    "road": "Al Riffa Ave. intersection with Sheikh Ali Bin Khalifa Ave. (from Alba towards Al-Riffa Roundabout)",
+    "code": "X31-W",
+    "speedLimit": 70,
+    "latitude": 26.124777,
+    "longitude": 50.565777,
+    "description": "Description: شارع الرفاع تقاطع شارع الشيخ علي بن خليفة القادمين من البا باتجاه دوار الرفاعين<br>Recorded speed limit: 70 km/h<br>RIFFA / BUKOWARAH<br>Southern Governorate<br>ID: X31-W<br>Latitude: 26.124777<br>Longitude: 50.565777<br>Speed: 70 km/h"
+  },
+  {
+    "id": 23,
+    "name": "80 km/h | Al-Fateh Highway (Exit from Bahrain Bay towards Mina Salman) | CG02-S",
+    "road": "Al-Fateh Highway (Exit from Bahrain Bay towards Mina Salman)",
+    "code": "CG02-S",
+    "speedLimit": 80,
+    "latitude": 26.25087,
+    "longitude": 50.584422,
+    "description": "Description: شارع الفاتح الخروج من خليج البحرين باتجاه ميناء سلمان<br>Recorded speed limit: 80 km/h<br>MANAMA / SEA FRONT<br>Capital Governorate<br>ID: CG02-S<br>Latitude: 26.25087<br>Longitude: 50.584422<br>Speed: 80 km/h"
+  },
+  {
+    "id": 24,
+    "name": "100 km/h | Al-Fateh Highway from Bahrain Bay towards Mina Salman | CG04-S",
+    "road": "Al-Fateh Highway from Bahrain Bay towards Mina Salman",
+    "code": "CG04-S",
+    "speedLimit": 100,
+    "latitude": 26.210503,
+    "longitude": 50.596835,
+    "description": "Description: شارع الفاتح  من خليج البحرين باتجاه ميناء سلمان<br>Recorded speed limit: 100 km/h<br>MANAMA / ALQUDAYBIYAH<br>Capital Governorate<br>ID: CG04-S<br>Latitude: 26.210503<br>Longitude: 50.596835<br>Speed: 100 km/h"
+  },
+  {
+    "id": 25,
+    "name": "100 km/h | Al-Fateh Highway from Mina Salman towards Bahrain Bay | CG05-N",
+    "road": "Al-Fateh Highway from Mina Salman towards Bahrain Bay",
+    "code": "CG05-N",
+    "speedLimit": 100,
+    "latitude": 26.210555,
+    "longitude": 50.59712,
+    "description": "Description: شارع الفاتح   من ميناء سلمان باتجاه خليج البحرين<br>Recorded speed limit: 100 km/h<br>MANAMA / ALJUFFAIR<br>Capital Governorate<br>ID: CG05-N<br>Latitude: 26.210555<br>Longitude: 50.59712<br>Speed: 100 km/h"
+  },
+  {
+    "id": 26,
+    "name": "50 km/h | Al-Fateh Highway, intersection with Sheikh Hamad Causeway | M10-S",
+    "road": "Al-Fateh Highway, intersection with Sheikh Hamad Causeway",
+    "code": "M10-S",
+    "speedLimit": 50,
+    "latitude": 26.242312,
+    "longitude": 50.593506,
+    "description": "Description: شارع الفاتح تقاطع شارع جسر الشيخ حمد<br>Recorded speed limit: 50 km/h<br>MANAMA / SEA FRONT<br>Capital Governorate<br>ID: M10-S<br>Latitude: 26.242312<br>Longitude: 50.593506<br>Speed: 50 km/h"
+  },
+  {
+    "id": 27,
+    "name": "100 km/h | Al-Fateh Highway, opposite the Marine Club, from Juffair towards Bahrain Bay | CG22-N",
+    "road": "Al-Fateh Highway, opposite the Marine Club, from Juffair towards Bahrain Bay",
+    "code": "CG22-N",
+    "speedLimit": 100,
+    "latitude": 26.227979,
+    "longitude": 50.598883,
+    "description": "Description: شارع الفاتح مقابل النادي البحري القادمين من الجفير باتجاه خليج البحرين<br>Recorded speed limit: 100 km/h<br>MANAMA / ALCORNICHE<br>Capital Governorate<br>ID: CG22-N<br>Latitude: 26.227979<br>Longitude: 50.598883<br>Speed: 100 km/h"
+  },
+  {
+    "id": 28,
+    "name": "70 km/h | Al-Ghous Highway from Busaiteen towards Al-Hala | X20-S",
+    "road": "Al-Ghous Highway from Busaiteen towards Al-Hala",
+    "code": "X20-S",
+    "speedLimit": 70,
+    "latitude": 26.260967,
+    "longitude": 50.603162,
+    "description": "Description: شارع الغوص القادمين من البسيتين باتجاه الحالة<br>Recorded speed limit: 70 km/h<br>BUSAITEEN<br>Muharraq Governorate<br>ID: X20-S<br>Latitude: 26.260967<br>Longitude: 50.603162<br>Speed: 70 km/h"
+  },
+  {
+    "id": 29,
+    "name": "80 km/h | Al-Maskar Highway, intersection with Al-Riffa Avenue, from Awali towards Alba | X17-E",
+    "road": "Al-Maskar Highway, intersection with Al-Riffa Avenue, from Awali towards Alba",
+    "code": "X17-E",
+    "speedLimit": 80,
+    "latitude": 26.11788,
+    "longitude": 50.583041,
+    "description": "Description: شارع المعسكر تقاطع شارع الرفاع القادمين من عوالي باتجاه البا<br>Recorded speed limit: 80 km/h<br>RIFFA / MO'ASKAR<br>Southern Governorate<br>ID: X17-E<br>Latitude: 26.11788<br>Longitude: 50.583041<br>Speed: 80 km/h"
+  },
+  {
+    "id": 30,
+    "name": "100 km/h | Al-Maskar Highway, intersection with Sheikh Isa Highway, from Awali towards Alba | X35-E",
+    "road": "Al-Maskar Highway, intersection with Sheikh Isa Highway, from Awali towards Alba",
+    "code": "X35-E",
+    "speedLimit": 100,
+    "latitude": 26.113159,
+    "longitude": 50.577044,
+    "description": "Description: شارع المعسكر تقاطع شارع الشيخ عيسى  القادمين من عوالي باتجاه البا<br>Recorded speed limit: 100 km/h<br>RIFFA / MO'ASKAR<br>Southern Governorate<br>ID: X35-E<br>Latitude: 26.113159<br>Longitude: 50.577044<br>Speed: 100 km/h"
+  },
+  {
+    "id": 31,
+    "name": "100 km/h | Al-Muaskar Ave. (from Royal University junction towards Riffa) | X136-E",
+    "road": "Al-Muaskar Ave. (from Royal University junction towards Riffa)",
+    "code": "X136-E",
+    "speedLimit": 100,
+    "latitude": 26.10082,
+    "longitude": 50.55356,
+    "description": "Description: شارع المعسكر إشارة الجامعة الملكية باتجاه الرفاع<br>Recorded speed limit: 100 km/h<br>RIFFA / SWAYFRA<br>Southern Governorate<br>ID: X136-E<br>Latitude: 26.10082<br>Longitude: 50.55356<br>Speed: 100 km/h"
+  },
+  {
+    "id": 32,
+    "name": "100 km/h | Al-Muaskar Ave. (from Royal University junction towards Safra) | X136-W",
+    "road": "Al-Muaskar Ave. (from Royal University junction towards Safra)",
+    "code": "X136-W",
+    "speedLimit": 100,
+    "latitude": 26.101426,
+    "longitude": 50.554596,
+    "description": "Description: شارع المعسكر إشارة الجامعة الملكية باتجاه سافرة<br>Recorded speed limit: 100 km/h<br>AL MAZROWIAH<br>Southern Governorate<br>ID: X136-W<br>Latitude: 26.101426<br>Longitude: 50.554596<br>Speed: 100 km/h"
+  },
+  {
+    "id": 33,
+    "name": "80 km/h | Al-Muaskar Ave. intersection with National Charter Highway, from Riffa towards Sitra | X230-E",
+    "road": "Al-Muaskar Ave. intersection with National Charter Highway, from Riffa towards Sitra",
+    "code": "X230-E",
+    "speedLimit": 80,
+    "latitude": 26.123126,
+    "longitude": 50.590543,
+    "description": "Description: شارع المعسكر تقاطع شارع الميثاق الوطني القادمين من الرفاع باتجاه سترة<br>Recorded speed limit: 80 km/h<br>RIFFA / ALHAJIYAT<br>Southern Governorate<br>ID: X230-E<br>Latitude: 26.123126<br>Longitude: 50.590543<br>Speed: 80 km/h"
+  },
+  {
+    "id": 34,
+    "name": "100 km/h | Al-Muaskar Highway from Awali roundabout towards Alba | X236-E",
+    "road": "Al-Muaskar Highway from Awali roundabout towards Alba",
+    "code": "X236-E",
+    "speedLimit": 100,
+    "latitude": 26.10338,
+    "longitude": 50.564671,
+    "description": "Description: شارع المعسكر القادمين من دوار عوالي باتجاه البا<br>Recorded speed limit: 100 km/h<br>AL MAZROWIAH<br>Southern Governorate<br>ID: X236-E<br>Latitude: 26.10338<br>Longitude: 50.564671<br>Speed: 100 km/h"
+  },
+  {
+    "id": 35,
+    "name": "70 km/h | Al-Riffa Ave. intersection with Muharraq Ave. from Riffa towards the clock roundabout | X14-W",
+    "road": "Al-Riffa Ave. intersection with Muharraq Ave. from Riffa towards the clock roundabout",
+    "code": "X14-W",
+    "speedLimit": 70,
+    "latitude": 26.131943,
+    "longitude": 50.544081,
+    "description": "Description: شارع الرفاع تقاطع شارع المحرق من الرفاع باتجاه دوار الساعه<br>Recorded speed limit: 70 km/h<br>RIFFA / AL SHAMALI<br>Southern Governorate<br>ID: X14-W<br>Latitude: 26.131943<br>Longitude: 50.544081<br>Speed: 70 km/h"
+  },
+  {
+    "id": 36,
+    "name": "50 km/h | Alba intersection X230 (from  Isa Town towards Alba) | X230-S",
+    "road": "Alba intersection X230 (from  Isa Town towards Alba)",
+    "code": "X230-S",
+    "speedLimit": 50,
+    "latitude": 26.123918,
+    "longitude": 50.590665,
+    "description": "Description: تقاطع البا أخ 230 القادمين من  مدينه عيسى باتجاه  البا<br>Recorded speed limit: 50 km/h<br>RIFFA / ALHAJIYAT<br>Southern Governorate<br>ID: X230-S<br>Latitude: 26.123918<br>Longitude: 50.590665<br>Speed: 50 km/h"
+  },
+  {
+    "id": 37,
+    "name": "100 km/h | Arad Highway, X23, from Muharraq towards Al-Hidd | X23-E",
+    "road": "Arad Highway, X23, from Muharraq towards Al-Hidd",
+    "code": "X23-E",
+    "speedLimit": 100,
+    "latitude": 26.257321,
+    "longitude": 50.648916,
+    "description": "Description: شارع عراد أخ 23 القادمين من المحرق باتجاه الحد<br>Recorded speed limit: 100 km/h<br>ARAD<br>Muharraq Governorate<br>ID: X23-E<br>Latitude: 26.257321<br>Longitude: 50.648916<br>Speed: 100 km/h"
+  },
+  {
+    "id": 38,
+    "name": "80 km/h | Avenue 11, intersection of Avenue 30 (Al-Lawzi) | X340-S",
+    "road": "Avenue 11, intersection of Avenue 30 (Al-Lawzi)",
+    "code": "X340-S",
+    "speedLimit": 80,
+    "latitude": 26.121097,
+    "longitude": 50.486633,
+    "description": "Description: شارع 11 تقاطع شارع 30 الإشارة الضوئية X340-S (منطقة اللوزي)<br>Recorded speed limit: 80 km/h<br>AL LAWZI<br>Northern Governorate<br>ID: X340-S<br>Latitude: 26.121097<br>Longitude: 50.486633<br>Speed: 80 km/h"
+  },
+  {
+    "id": 39,
+    "name": "80 km/h | Avenue 11, intersection of Avenue 30 (Al-Lawzi) | X340-N",
+    "road": "Avenue 11, intersection of Avenue 30 (Al-Lawzi)",
+    "code": "X340-N",
+    "speedLimit": 80,
+    "latitude": 26.120133,
+    "longitude": 50.487353,
+    "description": "Description: شارع 11 تقاطع شارع 30 الإشارة الضوئية X340-N (منطقة اللوزي)<br>Recorded speed limit: 80 km/h<br>AL LAWZI<br>Northern Governorate<br>ID: X340-N<br>Latitude: 26.120133<br>Longitude: 50.487353<br>Speed: 80 km/h"
+  },
+  {
+    "id": 40,
+    "name": "70 km/h | Avenue 26 from the Karzakan area towards Rounabout 7 | x170-E",
+    "road": "Avenue 26 from the Karzakan area towards Rounabout 7",
+    "code": "x170-E",
+    "speedLimit": 70,
+    "latitude": 26.11342,
+    "longitude": 50.49239,
+    "description": "Description: شارع 26 القادمين من منطقة كرزكان باتجاه  الدوار السابع<br>Recorded speed limit: 70 km/h<br>AL LAWZI<br>Northern Governorate<br>ID: x170-E<br>Latitude: 26.11342<br>Longitude: 50.49239<br>Speed: 70 km/h"
+  },
+  {
+    "id": 41,
+    "name": "70 km/h | Avenue 26 from the roundabout 7 towards Karzakan area | X170-W",
+    "road": "Avenue 26 from the roundabout 7 towards Karzakan area",
+    "code": "X170-W",
+    "speedLimit": 70,
+    "latitude": 26.113842,
+    "longitude": 50.492933,
+    "description": "Description: شارع 26 القادمين من الدوار السابع باتجاه منطقة كرزكان<br>Recorded speed limit: 70 km/h<br>AL LAWZI<br>Northern Governorate<br>ID: X170-W<br>Latitude: 26.113842<br>Longitude: 50.492933<br>Speed: 70 km/h"
+  },
+  {
+    "id": 42,
+    "name": "80 km/h | Avenue 35 (from Sehla towards Tubli) | M27-S",
+    "road": "Avenue 35 (from Sehla towards Tubli)",
+    "code": "M27-S",
+    "speedLimit": 80,
+    "latitude": 26.212722,
+    "longitude": 50.565967,
+    "description": "Description: شارع 35 القادمين من السهلة باتجاه توبلي<br>Recorded speed limit: 80 km/h<br>MANAMA / ALSALMANIYA<br>Capital Governorate<br>ID: M27-S<br>Latitude: 26.212722<br>Longitude: 50.565967<br>Speed: 80 km/h"
+  },
+  {
+    "id": 43,
+    "name": "70 km/h | Avenue 40 (from Seef towards Sanabis) | X85-S",
+    "road": "Avenue 40 (from Seef towards Sanabis)",
+    "code": "X85-S",
+    "speedLimit": 70,
+    "latitude": 26.231279,
+    "longitude": 50.534325,
+    "description": "Description: شارع  40 القادمين من السيف باتجاه السنابس<br>Recorded speed limit: 70 km/h<br>AL SEEF<br>Capital Governorate<br>ID: X85-S<br>Latitude: 26.231279<br>Longitude: 50.534325<br>Speed: 70 km/h"
+  },
+  {
+    "id": 44,
+    "name": "70 km/h | Avenue 46, X125, from Arad, towards Al-Halat | X125-S",
+    "road": "Avenue 46, X125, from Arad, towards Al-Halat",
+    "code": "X125-S",
+    "speedLimit": 70,
+    "latitude": 26.253666,
+    "longitude": 50.639415,
+    "description": "Description: شارع 46 أخ 125 من عراد باتجاه الحالات<br>Recorded speed limit: 70 km/h<br>ARAD<br>Muharraq Governorate<br>ID: X125-S<br>Latitude: 26.253666<br>Longitude: 50.639415<br>Speed: 70 km/h"
+  },
+  {
+    "id": 45,
+    "name": "70 km/h | Avenue 47 going towards Al-Hala | X249-W",
+    "road": "Avenue 47 going towards Al-Hala",
+    "code": "X249-W",
+    "speedLimit": 70,
+    "latitude": 26.247175,
+    "longitude": 50.641609,
+    "description": "Description: شارع 47 في باتجاه الحالات<br>Recorded speed limit: 70 km/h<br>ARAD<br>Muharraq Governorate<br>ID: X249-W<br>Latitude: 26.247175<br>Longitude: 50.641609<br>Speed: 70 km/h"
+  },
+  {
+    "id": 46,
+    "name": "50 km/h | Awal Avenue intersection with Al-Fateh Highway (towards Bahrain Bay) | M14-W",
+    "road": "Awal Avenue intersection with Al-Fateh Highway (towards Bahrain Bay)",
+    "code": "M14-W",
+    "speedLimit": 50,
+    "latitude": 26.216776,
+    "longitude": 50.597674,
+    "description": "Description: شارع أوال تقاطع شارع الفاتح<br>Recorded speed limit: 50 km/h<br>MANAMA / ALJUFFAIR<br>Capital Governorate<br>ID: M14-W<br>Latitude: 26.216776<br>Longitude: 50.597674<br>Speed: 50 km/h"
+  },
+  {
+    "id": 47,
+    "name": "80 km/h | Bahrain Bay Road 4607 intersection with Road 4625 (Entry) | M68-E",
+    "road": "Bahrain Bay Road 4607 intersection with Road 4625 (Entry)",
+    "code": "M68-E",
+    "speedLimit": 80,
+    "latitude": 26.245298,
+    "longitude": 50.574471,
+    "description": "Description: خليج البحرين طريق 4607  تقاطع طريق 4625 ( الدخول )<br>Recorded speed limit: 80 km/h<br>MANAMA / SEA FRONT<br>Capital Governorate<br>ID: M68-E<br>Latitude: 26.245298<br>Longitude: 50.574471<br>Speed: 80 km/h"
+  },
+  {
+    "id": 48,
+    "name": "50 km/h | Bani Otbah Avenue intersection with Al-Fateh Highway (towards Mina Salman) | M14-E",
+    "road": "Bani Otbah Avenue intersection with Al-Fateh Highway (towards Mina Salman)",
+    "code": "M14-E",
+    "speedLimit": 50,
+    "latitude": 26.216767,
+    "longitude": 50.596469,
+    "description": "Description: شارع بني عتبة تقاطع شارع الفاتح<br>Recorded speed limit: 50 km/h<br>MANAMA / ALQUDAYBIYAH<br>Capital Governorate<br>ID: M14-E<br>Latitude: 26.216767<br>Longitude: 50.596469<br>Speed: 50 km/h"
+  },
+  {
+    "id": 49,
+    "name": "70 km/h | Budaiya Highway (Budaiya Roundabout) | X140-W",
+    "road": "Budaiya Highway (Budaiya Roundabout)",
+    "code": "X140-W",
+    "speedLimit": 70,
+    "latitude": 26.218062,
+    "longitude": 50.522361,
+    "description": "Description: شارع البديع ( دوار البديع )<br>Recorded speed limit: 70 km/h<br>JIDHAFS<br>Capital Governorate<br>ID: X140-W<br>Latitude: 26.218062<br>Longitude: 50.522361<br>Speed: 70 km/h"
+  },
+  {
+    "id": 50,
+    "name": "70 km/h | Budaiya Highway, X4, from Budaiya towards Daih | X4-E",
+    "road": "Budaiya Highway, X4, from Budaiya towards Daih",
+    "code": "X4-E",
+    "speedLimit": 70,
+    "latitude": 26.220202,
+    "longitude": 50.535863,
+    "description": "Description: شارع البديع أخ 4 من البديع باتجاه الدية<br>Recorded speed limit: 70 km/h<br>JIDHAFS<br>Capital Governorate<br>ID: X4-E<br>Latitude: 26.220202<br>Longitude: 50.535863<br>Speed: 70 km/h"
+  },
+  {
+    "id": 51,
+    "name": "70 km/h | Budaiya Highway, X4, from Daih towards Budaiya | X4-W",
+    "road": "Budaiya Highway, X4, from Daih towards Budaiya",
+    "code": "X4-W",
+    "speedLimit": 70,
+    "latitude": 26.220524,
+    "longitude": 50.536227,
+    "description": "Description: شارع البديع أخ 4 من الدية باتجاه البديع<br>Recorded speed limit: 70 km/h<br>JIDHAFS<br>Capital Governorate<br>ID: X4-W<br>Latitude: 26.220524<br>Longitude: 50.536227<br>Speed: 70 km/h"
+  },
+  {
+    "id": 52,
+    "name": "100 km/h | CIO Signal (from Riffa towards Isa Town bridge) | X139-W",
+    "road": "CIO Signal (from Riffa towards Isa Town bridge)",
+    "code": "X139-W",
+    "speedLimit": 100,
+    "latitude": 26.16147,
+    "longitude": 50.56244,
+    "description": "Description: إشاره الإحصاء ( القادمين من الرفاع باتجاه كبرى مدينة عيسى )<br>Recorded speed limit: 100 km/h<br>ISA TOWN<br>Southern Governorate<br>ID: X139-W<br>Latitude: 26.16147<br>Longitude: 50.56244<br>Speed: 100 km/h"
+  },
+  {
+    "id": 53,
+    "name": "100 km/h | Dry Dock Highway | H041",
+    "road": "Dry Dock Highway",
+    "code": "H041",
+    "speedLimit": 100,
+    "latitude": 26.28095,
+    "longitude": 50.650467,
+    "description": "Description: شارع الحوض الجاف  (من ديار المحرق بإتجاه إشارة أمواج)  H041-N1<br>Recorded speed limit: 100 km/h<br>QALALI<br>Muharraq Governorate<br>ID: H041<br>Latitude: 26.28095<br>Longitude: 50.650467<br>Speed: 100 km/h"
+  },
+  {
+    "id": 54,
+    "name": "100 km/h | Dry Dock Highway | X79-N",
+    "road": "Dry Dock Highway",
+    "code": "X79-N",
+    "speedLimit": 100,
+    "latitude": 26.233483,
+    "longitude": 50.657917,
+    "description": "Description: شارع الحوض الجاف / شارع حاتم الطائي  X79-N<br>Recorded speed limit: 100 km/h<br>HIDD<br>Muharraq Governorate<br>ID: X79-N<br>Latitude: 26.233483<br>Longitude: 50.657917<br>Speed: 100 km/h"
+  },
+  {
+    "id": 55,
+    "name": "100 km/h | Dry Dock Highway | X79-S",
+    "road": "Dry Dock Highway",
+    "code": "X79-S",
+    "speedLimit": 100,
+    "latitude": 26.2347,
+    "longitude": 50.657633,
+    "description": "Description: شارع الحوض الجاف / شارع حاتم الطائي  X79-S<br>Recorded speed limit: 100 km/h<br>HIDD<br>Muharraq Governorate<br>ID: X79-S<br>Latitude: 26.2347<br>Longitude: 50.657633<br>Speed: 100 km/h"
+  },
+  {
+    "id": 56,
+    "name": "100 km/h | Dry Dock Highway | X80-E",
+    "road": "Dry Dock Highway",
+    "code": "X80-E",
+    "speedLimit": 100,
+    "latitude": 26.225217,
+    "longitude": 50.656983,
+    "description": "Description: (شارع الحوض الجاف (إشارة جسر الشيخ خليفة  X80-E<br>Recorded speed limit: 100 km/h<br>HIDD<br>Muharraq Governorate<br>ID: X80-E<br>Latitude: 26.225217<br>Longitude: 50.656983<br>Speed: 100 km/h"
+  },
+  {
+    "id": 57,
+    "name": "100 km/h | Dry Dock Highway | H046-N1",
+    "road": "Dry Dock Highway",
+    "code": "H046-N1",
+    "speedLimit": 100,
+    "latitude": 26.262497,
+    "longitude": 50.66129,
+    "description": "Description: شارع الحوض الجاف H046-N1<br>Recorded speed limit: 100 km/h<br>HIDD<br>Muharraq Governorate<br>ID: H046-N1<br>Latitude: 26.262497<br>Longitude: 50.66129<br>Speed: 100 km/h"
+  },
+  {
+    "id": 58,
+    "name": "100 km/h | Dry Dock Highway | H047-S2",
+    "road": "Dry Dock Highway",
+    "code": "H047-S2",
+    "speedLimit": 100,
+    "latitude": 26.261622,
+    "longitude": 50.660875,
+    "description": "Description: شارع الحوض الجاف H047-S2<br>Recorded speed limit: 100 km/h<br>HIDD<br>Muharraq Governorate<br>ID: H047-S2<br>Latitude: 26.261622<br>Longitude: 50.660875<br>Speed: 100 km/h"
+  },
+  {
+    "id": 59,
+    "name": "100 km/h | Dry Dock Highway | H048-N2",
+    "road": "Dry Dock Highway",
+    "code": "H048-N2",
+    "speedLimit": 100,
+    "latitude": 26.282237,
+    "longitude": 50.648783,
+    "description": "Description: شارع الحوض الجاف H048-N2<br>Recorded speed limit: 100 km/h<br>HIDD<br>Muharraq Governorate<br>ID: H048-N2<br>Latitude: 26.282237<br>Longitude: 50.648783<br>Speed: 100 km/h"
+  },
+  {
+    "id": 60,
+    "name": "100 km/h | Dry Dock Highway (from Amwaj towards X107) | MG07-S",
+    "road": "Dry Dock Highway (from Amwaj towards X107)",
+    "code": "MG07-S",
+    "speedLimit": 100,
+    "latitude": 26.258896,
+    "longitude": 50.660451,
+    "description": "Description: شارع الحوض الجاف ( من  أمواج  بتجاه أخ 107)<br>Recorded speed limit: 100 km/h<br>HIDD<br>Muharraq Governorate<br>ID: MG07-S<br>Latitude: 26.258896<br>Longitude: 50.660451<br>Speed: 100 km/h"
+  },
+  {
+    "id": 61,
+    "name": "100 km/h | Dry Dock Highway from Amwaj towards Asry | X107-S",
+    "road": "Dry Dock Highway from Amwaj towards Asry",
+    "code": "X107-S",
+    "speedLimit": 100,
+    "latitude": 26.25475,
+    "longitude": 50.659883,
+    "description": "Description: شارع الحوض الجاف القادمين من أمواج باتجاه اسري<br>Recorded speed limit: 100 km/h<br>HIDD<br>Muharraq Governorate<br>ID: X107-S<br>Latitude: 26.25475<br>Longitude: 50.659883<br>Speed: 100 km/h"
+  },
+  {
+    "id": 62,
+    "name": "100 km/h | Dry Dock Highway from Asry towards Amwaj | X109-N",
+    "road": "Dry Dock Highway from Asry towards Amwaj",
+    "code": "X109-N",
+    "speedLimit": 100,
+    "latitude": 26.244671,
+    "longitude": 50.658436,
+    "description": "Description: شارع الحوض الجاف القادمين من أسري باتجاه أمواج<br>Recorded speed limit: 100 km/h<br>HIDD<br>Muharraq Governorate<br>ID: X109-N<br>Latitude: 26.244671<br>Longitude: 50.658436<br>Speed: 100 km/h"
+  },
+  {
+    "id": 63,
+    "name": "100 km/h | Dry Dock Highway from Asry towards Amwaj | X107-N",
+    "road": "Dry Dock Highway from Asry towards Amwaj",
+    "code": "X107-N",
+    "speedLimit": 100,
+    "latitude": 26.253347,
+    "longitude": 50.659823,
+    "description": "Description: شارع الحوض الجاف  القادمين من اسري باتجاه أمواج<br>Recorded speed limit: 100 km/h<br>HIDD<br>Muharraq Governorate<br>ID: X107-N<br>Latitude: 26.253347<br>Longitude: 50.659823<br>Speed: 100 km/h"
+  },
+  {
+    "id": 64,
+    "name": "60 km/h | East Hidd Area (Entrance) | X312-E",
+    "road": "East Hidd Area (Entrance)",
+    "code": "X312-E",
+    "speedLimit": 60,
+    "latitude": 26.236067,
+    "longitude": 50.664714,
+    "description": "Description: منطقة شرق الحد ( دخول المنطقة )<br>Recorded speed limit: 60 km/h<br>SHARQ AL HIDD/UM ALSHAJAR<br>Muharraq Governorate<br>ID: X312-E<br>Latitude: 26.236067<br>Longitude: 50.664714<br>Speed: 60 km/h"
+  },
+  {
+    "id": 65,
+    "name": "50 km/h | Gate Entrance (Isa Town) towards Zayed Town | X174-W",
+    "road": "Gate Entrance (Isa Town) towards Zayed Town",
+    "code": "X174-W",
+    "speedLimit": 50,
+    "latitude": 26.169082,
+    "longitude": 50.543949,
+    "description": "Description: مدخل البوابه ( مدينة  عيسى )  باتجاه مدينة زايد<br>Recorded speed limit: 50 km/h<br>ISA TOWN<br>Capital Governorate<br>ID: X174-W<br>Latitude: 26.169082<br>Longitude: 50.543949<br>Speed: 50 km/h"
+  },
+  {
+    "id": 66,
+    "name": "50 km/h | Government Avenue | M17-W",
+    "road": "Government Avenue",
+    "code": "M17-W",
+    "speedLimit": 50,
+    "latitude": 26.238883,
+    "longitude": 50.585833,
+    "description": "Description: شارع الحكومة / شارع القصر  M17-W<br>Recorded speed limit: 50 km/h<br>DIPLOMATIC AREA<br>Capital Governorate<br>ID: M17-W<br>Latitude: 26.238883<br>Longitude: 50.585833<br>Speed: 50 km/h"
+  },
+  {
+    "id": 67,
+    "name": "50 km/h | Government Avenue | M34-W",
+    "road": "Government Avenue",
+    "code": "M34-W",
+    "speedLimit": 50,
+    "latitude": 26.23765,
+    "longitude": 50.582067,
+    "description": "Description: (شارع الحكومة (إشارة دار الحكومة  M34-W<br>Recorded speed limit: 50 km/h<br>MANAMA CENTER<br>Capital Governorate<br>ID: M34-W<br>Latitude: 26.23765<br>Longitude: 50.582067<br>Speed: 50 km/h"
+  },
+  {
+    "id": 68,
+    "name": "50 km/h | Government Avenue intersection with Palace Avenue (from Bab Al-Bahrain towards Diplomat) | M17-E",
+    "road": "Government Avenue intersection with Palace Avenue (from Bab Al-Bahrain towards Diplomat)",
+    "code": "M17-E",
+    "speedLimit": 50,
+    "latitude": 26.238485,
+    "longitude": 50.584755,
+    "description": "Description: شارع الحكومة تقاطع القصر  القادمين من باب البحرين باتجاه الدوبلوماسية<br>Recorded speed limit: 50 km/h<br>MANAMA CENTER<br>Capital Governorate<br>ID: M17-E<br>Latitude: 26.238485<br>Longitude: 50.584755<br>Speed: 50 km/h"
+  },
+  {
+    "id": 69,
+    "name": "100 km/h | Gulf of Bahrain Highway | X158-N",
+    "road": "Gulf of Bahrain Highway",
+    "code": "X158-N",
+    "speedLimit": 100,
+    "latitude": 26.0474,
+    "longitude": 50.50004,
+    "description": "Description: شارع خليج البحرين / مدخل الجامعة الغربي  X158-N<br>Recorded speed limit: 100 km/h<br>ZALLAQ<br>Southern Governorate<br>ID: X158-N<br>Latitude: 26.0474<br>Longitude: 50.50004<br>Speed: 100 km/h"
+  },
+  {
+    "id": 70,
+    "name": "100 km/h | Gulf of Bahrain Highway (Exit) New Road | SG18-N",
+    "road": "Gulf of Bahrain Highway (Exit) New Road",
+    "code": "SG18-N",
+    "speedLimit": 100,
+    "latitude": 25.951235,
+    "longitude": 50.464907,
+    "description": "Description: شارع خليج البحرين  ( الشارع الجديد ) خروج<br>Recorded speed limit: 100 km/h<br>JAZAER BEACH<br>Southern Governorate<br>ID: SG18-N<br>Latitude: 25.951235<br>Longitude: 50.464907<br>Speed: 100 km/h"
+  },
+  {
+    "id": 71,
+    "name": "80 km/h | Gulf of Bahrain Highway from Aljazayir Beach towards Bahrain Circuit | X155-N",
+    "road": "Gulf of Bahrain Highway from Aljazayir Beach towards Bahrain Circuit",
+    "code": "X155-N",
+    "speedLimit": 80,
+    "latitude": 26.018476,
+    "longitude": 50.488728,
+    "description": "Description: شارع خليج البحرين من بلاج الجزائر باتجاه حلبة البحرين<br>Recorded speed limit: 80 km/h<br>HAWRAT INGAH<br>Southern Governorate<br>ID: X155-N<br>Latitude: 26.018476<br>Longitude: 50.488728<br>Speed: 80 km/h"
+  },
+  {
+    "id": 72,
+    "name": "100 km/h | Gulf of Bahrain Road from Bahrain Circuit towards Aljazayir Beach Avenue, X152 | X152-S",
+    "road": "Gulf of Bahrain Road from Bahrain Circuit towards Aljazayir Beach Avenue, X152",
+    "code": "X152-S",
+    "speedLimit": 100,
+    "latitude": 26.028018,
+    "longitude": 50.496723,
+    "description": "Description: شارع خليج البحرين من حلبة البحرين بتجاه بلاج الجزائر أخ 152<br>Recorded speed limit: 100 km/h<br>HAWRAT INGAH<br>Southern Governorate<br>ID: X152-S<br>Latitude: 26.028018<br>Longitude: 50.496723<br>Speed: 100 km/h"
+  },
+  {
+    "id": 73,
+    "name": "70 km/h | Hatem Al-Taie Avenue (from Lulu towards Al-Hidd) | X240-S",
+    "road": "Hatem Al-Taie Avenue (from Lulu towards Al-Hidd)",
+    "code": "X240-S",
+    "speedLimit": 70,
+    "latitude": 26.23439,
+    "longitude": 50.651978,
+    "description": "Description: شارع حاتم الطائي ( القادمين من اللولو  باتجاه الحد )<br>Recorded speed limit: 70 km/h<br>HIDD<br>Muharraq Governorate<br>ID: X240-S<br>Latitude: 26.23439<br>Longitude: 50.651978<br>Speed: 70 km/h"
+  },
+  {
+    "id": 74,
+    "name": "70 km/h | Hatem Al-Taie Avenue from East Hidd to West | X240-W",
+    "road": "Hatem Al-Taie Avenue from East Hidd to West",
+    "code": "X240-W",
+    "speedLimit": 70,
+    "latitude": 26.234075,
+    "longitude": 50.652425,
+    "description": "Description: شارع حاتم الطائي من شرق الحد بإتجاه الغرب<br>Recorded speed limit: 70 km/h<br>HIDD<br>Muharraq Governorate<br>ID: X240-W<br>Latitude: 26.234075<br>Longitude: 50.652425<br>Speed: 70 km/h"
+  },
+  {
+    "id": 75,
+    "name": "100 km/h | Hidd Highway intersection with Rayya Highway (Dilmunia) | X28-E",
+    "road": "Hidd Highway intersection with Rayya Highway (Dilmunia)",
+    "code": "X28-E",
+    "speedLimit": 100,
+    "latitude": 26.255027,
+    "longitude": 50.654513,
+    "description": "Description: شارع الحد تقاطع شارع الريا ( دلمونيا)<br>Recorded speed limit: 100 km/h<br>HIDD<br>Muharraq Governorate<br>ID: X28-E<br>Latitude: 26.255027<br>Longitude: 50.654513<br>Speed: 100 km/h"
+  },
+  {
+    "id": 76,
+    "name": "100 km/h | Hidd Highway intersection with Rayya Highway (towards Muharraq) | X28-W",
+    "road": "Hidd Highway intersection with Rayya Highway (towards Muharraq)",
+    "code": "X28-W",
+    "speedLimit": 100,
+    "latitude": 26.254891,
+    "longitude": 50.655552,
+    "description": "Description: شارع الحد تقاطع شارع الريا (بتجاه المحرق)<br>Recorded speed limit: 100 km/h<br>HIDD<br>Muharraq Governorate<br>ID: X28-W<br>Latitude: 26.254891<br>Longitude: 50.655552<br>Speed: 100 km/h"
+  },
+  {
+    "id": 77,
+    "name": "80 km/h | Janabiyah Highway | X228-S",
+    "road": "Janabiyah Highway",
+    "code": "X228-S",
+    "speedLimit": 80,
+    "latitude": 26.214595,
+    "longitude": 50.455297,
+    "description": "Description: شارع الجنبية تقاطع شارع البديع X228-S<br>Recorded speed limit: 80 km/h<br>BUDAIYA<br>Northern Governorate<br>ID: X228-S<br>Latitude: 26.214595<br>Longitude: 50.455297<br>Speed: 80 km/h"
+  },
+  {
+    "id": 78,
+    "name": "100 km/h | Jazair Beach Avenue | H052-S1",
+    "road": "Jazair Beach Avenue",
+    "code": "H052-S1",
+    "speedLimit": 100,
+    "latitude": 25.947106,
+    "longitude": 50.467117,
+    "description": "Description: شارع بلاج الجزائر بإتجاه الجنوب (H052-S1)<br>Recorded speed limit: 100 km/h<br>ZALLAQ<br>Southern Governorate<br>ID: H052-S1<br>Latitude: 25.947106<br>Longitude: 50.467117<br>Speed: 100 km/h"
+  },
+  {
+    "id": 79,
+    "name": "80 km/h | Junction X390, Gulf of Bahrain Road near Bahrain Sailing Club (new entrance) | X390-W",
+    "road": "Junction X390, Gulf of Bahrain Road near Bahrain Sailing Club (new entrance)",
+    "code": "X390-W",
+    "speedLimit": 80,
+    "latitude": 25.995502,
+    "longitude": 50.46895,
+    "description": "Description: شارع خليج البحرين  ( الشارع الجديد المدخل )<br>Recorded speed limit: 80 km/h<br>JAZAER BEACH<br>Southern Governorate<br>ID: X390-W<br>Latitude: 25.995502<br>Longitude: 50.46895<br>Speed: 80 km/h"
+  },
+  {
+    "id": 80,
+    "name": "100 km/h | Khalifa Al Kabeer Highway from Arad towards Muharraq | X11-W",
+    "road": "Khalifa Al Kabeer Highway from Arad towards Muharraq",
+    "code": "X11-W",
+    "speedLimit": 100,
+    "latitude": 26.24955,
+    "longitude": 50.6201,
+    "description": "Description: شارع خليفه الكبير  القادمين من عراد باتجاه المحرق<br>Recorded speed limit: 100 km/h<br>MUHARRAQ<br>Muharraq Governorate<br>ID: X11-W<br>Latitude: 26.24955<br>Longitude: 50.6201<br>Speed: 100 km/h"
+  },
+  {
+    "id": 81,
+    "name": "100 km/h | Khalifa Al Kabeer Highway from Muharraq towards Arad | X10-E",
+    "road": "Khalifa Al Kabeer Highway from Muharraq towards Arad",
+    "code": "X10-E",
+    "speedLimit": 100,
+    "latitude": 26.245148,
+    "longitude": 50.609519,
+    "description": "Description: شارع خليفة الكبير القادمين من المحرق باتجاه عراد<br>Recorded speed limit: 100 km/h<br>MUHARRAQ<br>Muharraq Governorate<br>ID: X10-E<br>Latitude: 26.245148<br>Longitude: 50.609519<br>Speed: 100 km/h"
+  },
+  {
+    "id": 82,
+    "name": "100 km/h | Khalifa Bin Salman Causeway  (Towards Hidd) | CW02-E1",
+    "road": "Khalifa Bin Salman Causeway  (Towards Hidd)",
+    "code": "CW02-E1",
+    "speedLimit": 100,
+    "latitude": 26.2252,
+    "longitude": 50.6499,
+    "description": "Description: جسر الشيخ خليفة بن سلمان من المنامه باتجاه المحرق CW02-E1<br>Recorded speed limit: 100 km/h<br>HIDD<br>Muharraq Governorate<br>ID: CW02-E1<br>Latitude: 26.2252<br>Longitude: 50.6499<br>Speed: 100 km/h"
+  },
+  {
+    "id": 83,
+    "name": "100 km/h | Khalifa Bin Salman Causeway  (Towards MinaSalman) | CW01-W1",
+    "road": "Khalifa Bin Salman Causeway  (Towards MinaSalman)",
+    "code": "CW01-W1",
+    "speedLimit": 100,
+    "latitude": 26.2251,
+    "longitude": 50.6371,
+    "description": "Description: جسر الشيخ خليفة بن سلمان من المحرق  باتجاه المنامه CW01-W1<br>Recorded speed limit: 100 km/h<br>HIDD<br>Muharraq Governorate<br>ID: CW01-W1<br>Latitude: 26.2251<br>Longitude: 50.6371<br>Speed: 100 km/h"
+  },
+  {
+    "id": 84,
+    "name": "100 km/h | Khalifa Port (from the intersection of Dry Dock Highway towards the port) | MG01-E",
+    "road": "Khalifa Port (from the intersection of Dry Dock Highway towards the port)",
+    "code": "MG01-E",
+    "speedLimit": 100,
+    "latitude": 26.225111,
+    "longitude": 50.667768,
+    "description": "Description: ميناء خليفة  ( من تقاطع شارع الحوض الجاف باتجاه الميناء )<br>Recorded speed limit: 100 km/h<br>HIDD<br>Muharraq Governorate<br>ID: MG01-E<br>Latitude: 26.225111<br>Longitude: 50.667768<br>Speed: 100 km/h"
+  },
+  {
+    "id": 85,
+    "name": "50 km/h | King Abdullah II Avenue (from King Faisal HW towards Ritz Carlton) | X84-N",
+    "road": "King Abdullah II Avenue (from King Faisal HW towards Ritz Carlton)",
+    "code": "X84-N",
+    "speedLimit": 50,
+    "latitude": 26.23405,
+    "longitude": 50.543833,
+    "description": "Description: شارع الملك عبدالله الثاني  القادمين من شارع الملك فيصل باتجاه  الريجس كارلتن<br>Recorded speed limit: 50 km/h<br>AL SEEF<br>Capital Governorate<br>ID: X84-N<br>Latitude: 26.23405<br>Longitude: 50.543833<br>Speed: 50 km/h"
+  },
+  {
+    "id": 86,
+    "name": "50 km/h | King Abdullah II Avenue (from Ritz Carlton towards King Faisal HW) | X84-S",
+    "road": "King Abdullah II Avenue (from Ritz Carlton towards King Faisal HW)",
+    "code": "X84-S",
+    "speedLimit": 50,
+    "latitude": 26.23483,
+    "longitude": 50.543828,
+    "description": "Description: شارع الملك عبدالله الثاني القادمين  الريجس كارلتن  باتجاه شارع الملك فيصل<br>Recorded speed limit: 50 km/h<br>AL SEEF<br>Capital Governorate<br>ID: X84-S<br>Latitude: 26.23483<br>Longitude: 50.543828<br>Speed: 50 km/h"
+  },
+  {
+    "id": 87,
+    "name": "100 km/h | King Fahd Causeway after the island towards the toll gate | KFC06-E",
+    "road": "King Fahd Causeway after the island towards the toll gate",
+    "code": "KFC06-E",
+    "speedLimit": 100,
+    "latitude": 26.169369,
+    "longitude": 50.429723,
+    "description": "Description: جسر الملك فهد من بعد الحزيرة باتجاه بوابة الرسوم<br>Recorded speed limit: 100 km/h<br>KING FAHAD CAUSWAY<br>Northern Governorate<br>ID: KFC06-E<br>Latitude: 26.169369<br>Longitude: 50.429723<br>Speed: 100 km/h"
+  },
+  {
+    "id": 88,
+    "name": "100 km/h | King Fahd Causeway after the toll gate towards the Island | KFC01-W",
+    "road": "King Fahd Causeway after the toll gate towards the Island",
+    "code": "KFC01-W",
+    "speedLimit": 100,
+    "latitude": 26.169416,
+    "longitude": 50.429353,
+    "description": "Description: جسر الملك فهد من بعد بوابة الرسوم باتجاه الجزيرة (KFC01-W)<br>Recorded speed limit: 100 km/h<br>KING FAHAD CAUSWAY<br>Northern Governorate<br>ID: KFC01-W<br>Latitude: 26.169416<br>Longitude: 50.429353<br>Speed: 100 km/h"
+  },
+  {
+    "id": 89,
+    "name": "100 km/h | King Fahd Causeway to Bahrain | F100-E",
+    "road": "King Fahd Causeway to Bahrain",
+    "code": "F100-E",
+    "speedLimit": 100,
+    "latitude": 26.171172,
+    "longitude": 50.442101,
+    "description": "Description: جسر الملك فهد بإتجاه البحرين<br>Recorded speed limit: 100 km/h<br>KING FAHAD CAUSWAY<br>Northern Governorate<br>ID: F100-E<br>Latitude: 26.171172<br>Longitude: 50.442101<br>Speed: 100 km/h"
+  },
+  {
+    "id": 90,
+    "name": "100 km/h | King Fahd Causeway to Bahrain | F102-E",
+    "road": "King Fahd Causeway to Bahrain",
+    "code": "F102-E",
+    "speedLimit": 100,
+    "latitude": 26.177018,
+    "longitude": 50.385189,
+    "description": "Description: جسر الملك فهد بإتجاه البحرين<br>Recorded speed limit: 100 km/h<br>KING FAHAD CAUSWAY<br>Northern Governorate<br>ID: F102-E<br>Latitude: 26.177018<br>Longitude: 50.385189<br>Speed: 100 km/h"
+  },
+  {
+    "id": 91,
+    "name": "100 km/h | King Fahd Causeway to Saudi Arabia | F101-W",
+    "road": "King Fahd Causeway to Saudi Arabia",
+    "code": "F101-W",
+    "speedLimit": 100,
+    "latitude": 26.168265,
+    "longitude": 50.409116,
+    "description": "Description: جسر الملك فهد بإتجاه السعودية<br>Recorded speed limit: 100 km/h<br>KING FAHAD CAUSWAY<br>Northern Governorate<br>ID: F101-W<br>Latitude: 26.168265<br>Longitude: 50.409116<br>Speed: 100 km/h"
+  },
+  {
+    "id": 92,
+    "name": "100 km/h | King Fahd Causeway to Saudi Arabia | F103-W",
+    "road": "King Fahd Causeway to Saudi Arabia",
+    "code": "F103-W",
+    "speedLimit": 100,
+    "latitude": 26.180954,
+    "longitude": 50.369758,
+    "description": "Description: جسر الملك فهد بإتجاه السعودية<br>Recorded speed limit: 100 km/h<br>KING FAHAD CAUSWAY<br>Northern Governorate<br>ID: F103-W<br>Latitude: 26.180954<br>Longitude: 50.369758<br>Speed: 100 km/h"
+  },
+  {
+    "id": 93,
+    "name": "100 km/h | King Faisal Highway | M7-W",
+    "road": "King Faisal Highway",
+    "code": "M7-W",
+    "speedLimit": 100,
+    "latitude": 26.237433,
+    "longitude": 50.57535,
+    "description": "Description: (شارع  الملك فيصل (إشارة المرفأ المالي  M7-W<br>Recorded speed limit: 100 km/h<br>MANAMA / SEA FRONT<br>Capital Governorate<br>ID: M7-W<br>Latitude: 26.237433<br>Longitude: 50.57535<br>Speed: 100 km/h"
+  },
+  {
+    "id": 94,
+    "name": "100 km/h | King Faisal Highway | M9-W",
+    "road": "King Faisal Highway",
+    "code": "M9-W",
+    "speedLimit": 100,
+    "latitude": 26.242017,
+    "longitude": 50.582967,
+    "description": "Description: (شارع  الملك فيصل (إشارة فندق الشيراتون  M9-W<br>Recorded speed limit: 100 km/h<br>MANAMA / SEA FRONT<br>Capital Governorate<br>ID: M9-W<br>Latitude: 26.242017<br>Longitude: 50.582967<br>Speed: 100 km/h"
+  },
+  {
+    "id": 95,
+    "name": "80 km/h | King Faisal Highway | M9-WSTR",
+    "road": "King Faisal Highway",
+    "code": "M9-WSTR",
+    "speedLimit": 80,
+    "latitude": 26.24095,
+    "longitude": 50.583317,
+    "description": "Description: (شارع  الملك فيصل (إشارة فندق الشيراتون  M9-WSTR<br>Recorded speed limit: 80 km/h<br>DIPLOMATIC AREA<br>Capital Governorate<br>ID: M9-WSTR<br>Latitude: 26.24095<br>Longitude: 50.583317<br>Speed: 80 km/h"
+  },
+  {
+    "id": 96,
+    "name": "80 km/h | King Faisal Highway (from M5 towards M56) from Al-Farouq intersection towards Al-Hawaj | CG09-E",
+    "road": "King Faisal Highway (from M5 towards M56) from Al-Farouq intersection towards Al-Hawaj",
+    "code": "CG09-E",
+    "speedLimit": 80,
+    "latitude": 26.219259,
+    "longitude": 50.56465,
+    "description": "Description: شارع الملك فيصل ( من أ5 باتجاه أ 56 ) القادمين من تقاطع الفاروق باتجاه الحواج<br>Recorded speed limit: 80 km/h<br>MANAMA / ALGUFUL<br>Capital Governorate<br>ID: CG09-E<br>Latitude: 26.219259<br>Longitude: 50.56465<br>Speed: 80 km/h"
+  },
+  {
+    "id": 97,
+    "name": "100 km/h | King Faisal Highway from Manama towards Muharraq | M49-E",
+    "road": "King Faisal Highway from Manama towards Muharraq",
+    "code": "M49-E",
+    "speedLimit": 100,
+    "latitude": 26.245797,
+    "longitude": 50.589392,
+    "description": "Description: شارع الملك فيصل من المنامة  باتجاه المحرق<br>Recorded speed limit: 100 km/h<br>MANAMA / SEA FRONT<br>Capital Governorate<br>ID: M49-E<br>Latitude: 26.245797<br>Longitude: 50.589392<br>Speed: 100 km/h"
+  },
+  {
+    "id": 98,
+    "name": "100 km/h | King Faisal Highway intersection with Palace Avenue (new lane from Manama towards Muharraq) | M9-EL",
+    "road": "King Faisal Highway intersection with Palace Avenue (new lane from Manama towards Muharraq)",
+    "code": "M9-EL",
+    "speedLimit": 100,
+    "latitude": 26.2409,
+    "longitude": 50.582267,
+    "description": "Description: شارع الملك فيصل تقاطع شارع القصر( المسار الجديد  من المنامة باتجاه المحرق)<br>Recorded speed limit: 100 km/h<br>MANAMA CENTER<br>Capital Governorate<br>ID: M9-EL<br>Latitude: 26.2409<br>Longitude: 50.582267<br>Speed: 100 km/h"
+  },
+  {
+    "id": 99,
+    "name": "100 km/h | King Faisal Highway, intersection of Al-Fardah Avenue (New lane from Manama towards Muharraq) | M7-EL",
+    "road": "King Faisal Highway, intersection of Al-Fardah Avenue (New lane from Manama towards Muharraq)",
+    "code": "M7-EL",
+    "speedLimit": 100,
+    "latitude": 26.236518,
+    "longitude": 50.574893,
+    "description": "Description: شارع الملك فيصل تقاطع شارع الفرضة المسار الجديد  ( من المنامة باتجاه المحرق)<br>Recorded speed limit: 100 km/h<br>MANAMA CENTER<br>Capital Governorate<br>ID: M7-EL<br>Latitude: 26.236518<br>Longitude: 50.574893<br>Speed: 100 km/h"
+  },
+  {
+    "id": 100,
+    "name": "100 km/h | King Faisal Highway, intersection of Palace Avenue (Old lane from Manama towards Muharraq) | M9-ER",
+    "road": "King Faisal Highway, intersection of Palace Avenue (Old lane from Manama towards Muharraq)",
+    "code": "M9-ER",
+    "speedLimit": 100,
+    "latitude": 26.24086,
+    "longitude": 50.582394,
+    "description": "Description: شارع الملك فيصل تقاطع شارع القصر( المسار القديم  من المنامة باتجاه المحرق)<br>Recorded speed limit: 100 km/h<br>MANAMA / SEA FRONT<br>Capital Governorate<br>ID: M9-ER<br>Latitude: 26.24086<br>Longitude: 50.582394<br>Speed: 100 km/h"
+  },
+  {
+    "id": 101,
+    "name": "100 km/h | King Faisal Highway, intersection with Al Fardha Avenue, old lane (from Manama towards Muharraq) | M7-ER",
+    "road": "King Faisal Highway, intersection with Al Fardha Avenue, old lane (from Manama towards Muharraq)",
+    "code": "M7-ER",
+    "speedLimit": 100,
+    "latitude": 26.2365,
+    "longitude": 50.574783,
+    "description": "Description: شارع الملك فيصل تقاطع شارع الفرضة المسار القديم ( من المنامة باتجاه المحرق)<br>Recorded speed limit: 100 km/h<br>MANAMA / SEA FRONT<br>Capital Governorate<br>ID: M7-ER<br>Latitude: 26.2365<br>Longitude: 50.574783<br>Speed: 100 km/h"
+  },
+  {
+    "id": 102,
+    "name": "120 km/h | King Hamad Highway Alba to Durrat  (After Bridge 4 to Bridge 5) | H042-S16S",
+    "road": "King Hamad Highway Alba to Durrat  (After Bridge 4 to Bridge 5)",
+    "code": "H042-S16S",
+    "speedLimit": 120,
+    "latitude": 25.90034,
+    "longitude": 50.57724,
+    "description": "Description: شارع الملك حمد من بعد كبري 4 بإتجاه 5   (S) H042-S16S<br>Recorded speed limit: 120 km/h<br>UMM JIDR AL SUMMAN<br>Southern Governorate<br>ID: H042-S16S<br>Latitude: 25.90034<br>Longitude: 50.57724<br>Speed: 120 km/h"
+  },
+  {
+    "id": 103,
+    "name": "120 km/h | King Hamad Highway Alba to Durrat (After Asker to Bridge 1) | H021-S11",
+    "road": "King Hamad Highway Alba to Durrat (After Asker to Bridge 1)",
+    "code": "H021-S11",
+    "speedLimit": 120,
+    "latitude": 26.05021,
+    "longitude": 50.6071,
+    "description": "Description: شارع الملك حمد من بعد إشارة عسكر  بإتجاه كبري 1  (S) H021-S11<br>Recorded speed limit: 120 km/h<br>ASKAR<br>Southern Governorate<br>ID: H021-S11<br>Latitude: 26.05021<br>Longitude: 50.6071<br>Speed: 120 km/h"
+  },
+  {
+    "id": 104,
+    "name": "120 km/h | King Hamad Highway Alba to Durrat (After Bridge 3 to Bridge 4) | H025-S15",
+    "road": "King Hamad Highway Alba to Durrat (After Bridge 3 to Bridge 4)",
+    "code": "H025-S15",
+    "speedLimit": 120,
+    "latitude": 25.95326,
+    "longitude": 50.59226,
+    "description": "Description: شارع الملك حمد من بعد كبري 3 بإتجاه 4  (S) H025-S15<br>Recorded speed limit: 120 km/h<br>AL GHAYNAH<br>Southern Governorate<br>ID: H025-S15<br>Latitude: 25.95326<br>Longitude: 50.59226<br>Speed: 120 km/h"
+  },
+  {
+    "id": 105,
+    "name": "120 km/h | King Hamad Highway Alba to Durrat (After Bridge 5 to Roundabout) | H027-S17",
+    "road": "King Hamad Highway Alba to Durrat (After Bridge 5 to Roundabout)",
+    "code": "H027-S17",
+    "speedLimit": 120,
+    "latitude": 25.86627,
+    "longitude": 50.58368,
+    "description": "Description: شارع الملك حمد من بعد كبري 5 بإتجاه الدوار  (S) H027-S17<br>Recorded speed limit: 120 km/h<br>UMM JIDR AL SUMMAN<br>Southern Governorate<br>ID: H027-S17<br>Latitude: 25.86627<br>Longitude: 50.58368<br>Speed: 120 km/h"
+  },
+  {
+    "id": 106,
+    "name": "120 km/h | King Hamad Highway Durrat to Alba  (After Bridge 4 to Bridge 3) | H024-S14",
+    "road": "King Hamad Highway Durrat to Alba  (After Bridge 4 to Bridge 3)",
+    "code": "H024-S14",
+    "speedLimit": 120,
+    "latitude": 25.91995,
+    "longitude": 50.57015,
+    "description": "Description: شارع الملك حمد من بعد كبري 4 بإتجاه 3  (N) H024-S14<br>Recorded speed limit: 120 km/h<br>UMM JIDR AL SUMMAN<br>Southern Governorate<br>ID: H024-S14<br>Latitude: 25.91995<br>Longitude: 50.57015<br>Speed: 120 km/h"
+  },
+  {
+    "id": 107,
+    "name": "120 km/h | King Hamad Highway Durrat to Alba (After Bridge 2 to  Bridge 1) | H020-S10",
+    "road": "King Hamad Highway Durrat to Alba (After Bridge 2 to  Bridge 1)",
+    "code": "H020-S10",
+    "speedLimit": 120,
+    "latitude": 26.02878,
+    "longitude": 50.60768,
+    "description": "Description: شارع الملك حمد من بعد كبري 2 بإتجاه كبري 1  (N) H020-S10<br>Recorded speed limit: 120 km/h<br>HAFIRAH<br>Southern Governorate<br>ID: H020-S10<br>Latitude: 26.02878<br>Longitude: 50.60768<br>Speed: 120 km/h"
+  },
+  {
+    "id": 108,
+    "name": "120 km/h | King Hamad Highway Durrat to Alba (After Roundabout to Bridge 5) | H043-S17N",
+    "road": "King Hamad Highway Durrat to Alba (After Roundabout to Bridge 5)",
+    "code": "H043-S17N",
+    "speedLimit": 120,
+    "latitude": 25.87515,
+    "longitude": 50.5782,
+    "description": "Description: شارع الملك حمد من بعد الدوار بإتجاه كبري 5 (N) H043-S17N<br>Recorded speed limit: 120 km/h<br>UMM JIDR AL SUMMAN<br>Southern Governorate<br>ID: H043-S17N<br>Latitude: 25.87515<br>Longitude: 50.5782<br>Speed: 120 km/h"
+  },
+  {
+    "id": 109,
+    "name": "120 km/h | King Hamad Highway from the 2nd Bridge towards the 1st Bridge | KH12-N",
+    "road": "King Hamad Highway from the 2nd Bridge towards the 1st Bridge",
+    "code": "KH12-N",
+    "speedLimit": 120,
+    "latitude": 26.034693,
+    "longitude": 50.607758,
+    "description": "Description: شارع الملك حمد  من الكبرى الثاني باتجاه الكبرى الأول<br>Recorded speed limit: 120 km/h<br>HAFIRAH<br>Southern Governorate<br>ID: KH12-N<br>Latitude: 26.034693<br>Longitude: 50.607758<br>Speed: 120 km/h"
+  },
+  {
+    "id": 110,
+    "name": "120 km/h | King Hamad Highway from the 3rd Bridge towards the 2nd Bridge | KH11-N",
+    "road": "King Hamad Highway from the 3rd Bridge towards the 2nd Bridge",
+    "code": "KH11-N",
+    "speedLimit": 120,
+    "latitude": 25.986855,
+    "longitude": 50.601918,
+    "description": "Description: شارع الملك حمد  من الكبرى الثالث باتجاه الكبرى الثاني<br>Recorded speed limit: 120 km/h<br>AL DUR<br>Southern Governorate<br>ID: KH11-N<br>Latitude: 25.986855<br>Longitude: 50.601918<br>Speed: 120 km/h"
+  },
+  {
+    "id": 111,
+    "name": "120 km/h | King Hamad Highway from the 4th Bridge towards the 3rd Bridge | KH10-N",
+    "road": "King Hamad Highway from the 4th Bridge towards the 3rd Bridge",
+    "code": "KH10-N",
+    "speedLimit": 120,
+    "latitude": 25.951845,
+    "longitude": 50.591253,
+    "description": "Description: شارع الملك حمد  من الكبرى الرابع باتجاه الكبرى الثالث<br>Recorded speed limit: 120 km/h<br>AL GHAYNAH<br>Southern Governorate<br>ID: KH10-N<br>Latitude: 25.951845<br>Longitude: 50.591253<br>Speed: 120 km/h"
+  },
+  {
+    "id": 112,
+    "name": "120 km/h | King Hamad Highway from X202 towards the 1st Bridge | KH02-S",
+    "road": "King Hamad Highway from X202 towards the 1st Bridge",
+    "code": "KH02-S",
+    "speedLimit": 120,
+    "latitude": 26.054141,
+    "longitude": 50.606643,
+    "description": "Description: شارع الملك حمد  من الإشارة أخ 202  باتجاه الكبرى الأول<br>Recorded speed limit: 120 km/h<br>ASKAR<br>Southern Governorate<br>ID: KH02-S<br>Latitude: 26.054141<br>Longitude: 50.606643<br>Speed: 120 km/h"
+  },
+  {
+    "id": 113,
+    "name": "100 km/h | King Hamad Highway from X67 to Alba Roundabout | KH14-N",
+    "road": "King Hamad Highway from X67 to Alba Roundabout",
+    "code": "KH14-N",
+    "speedLimit": 100,
+    "latitude": 26.113325,
+    "longitude": 50.596278,
+    "description": "Description: شارع الملك حمد من أخ 67  إلى دوار ألبا<br>Recorded speed limit: 100 km/h<br>AL MA'AMEER<br>Southern Governorate<br>ID: KH14-N<br>Latitude: 26.113325<br>Longitude: 50.596278<br>Speed: 100 km/h"
+  },
+  {
+    "id": 114,
+    "name": "100 km/h | King Hamad Highway, Route 68, from Riffa towards Askar | X68-S",
+    "road": "King Hamad Highway, Route 68, from Riffa towards Askar",
+    "code": "X68-S",
+    "speedLimit": 100,
+    "latitude": 26.09538,
+    "longitude": 50.60841,
+    "description": "Description: شارع الملك حمد أخ 68 القادمين من الرفاع باتجاه عسكر<br>Recorded speed limit: 100 km/h<br>RAS ZUWAYED<br>Southern Governorate<br>ID: X68-S<br>Latitude: 26.09538<br>Longitude: 50.60841<br>Speed: 100 km/h"
+  },
+  {
+    "id": 115,
+    "name": "50 km/h | Kuwait Avenue (from Adliya towards MOI HQ) | M6-N",
+    "road": "Kuwait Avenue (from Adliya towards MOI HQ)",
+    "code": "M6-N",
+    "speedLimit": 50,
+    "latitude": 26.218966,
+    "longitude": 50.578959,
+    "description": "Description: شارع الكويت  القادمين من العدلية باتجاه القلعة<br>Recorded speed limit: 50 km/h<br>MANAMA / ALSALMANIYA<br>Capital Governorate<br>ID: M6-N<br>Latitude: 26.218966<br>Longitude: 50.578959<br>Speed: 50 km/h"
+  },
+  {
+    "id": 116,
+    "name": "50 km/h | Kuwait Avenue from Adliya towards Sitra | M33-S",
+    "road": "Kuwait Avenue from Adliya towards Sitra",
+    "code": "M33-S",
+    "speedLimit": 50,
+    "latitude": 26.203774,
+    "longitude": 50.587804,
+    "description": "Description: شارع الكويت  القادمين من العدلية باتجاه سترة<br>Recorded speed limit: 50 km/h<br>MANAMA / ALMAHUZ<br>Capital Governorate<br>ID: M33-S<br>Latitude: 26.203774<br>Longitude: 50.587804<br>Speed: 50 km/h"
+  },
+  {
+    "id": 117,
+    "name": "50 km/h | Kuwait Avenue, Amman Avenue, towards Umm Al-Hassam | M19-S",
+    "road": "Kuwait Avenue, Amman Avenue, towards Umm Al-Hassam",
+    "code": "M19-S",
+    "speedLimit": 50,
+    "latitude": 26.214255,
+    "longitude": 50.581696,
+    "description": "Description: شارع الكويت شارع عمان باتجاه ام الحصم<br>Recorded speed limit: 50 km/h<br>MANAMA / ALSUQAYYAH<br>Capital Governorate<br>ID: M19-S<br>Latitude: 26.214255<br>Longitude: 50.581696<br>Speed: 50 km/h"
+  },
+  {
+    "id": 118,
+    "name": "50 km/h | Kuwait Avenue, the intersection of Sheikh Isa bin Salman Highway, towards Sitra | M24-S",
+    "road": "Kuwait Avenue, the intersection of Sheikh Isa bin Salman Highway, towards Sitra",
+    "code": "M24-S",
+    "speedLimit": 50,
+    "latitude": 26.199084,
+    "longitude": 50.59075,
+    "description": "Description: شارع الكويت تقاطع شارع الشيخ عيسى بن سلمان باتجاه ستره<br>Recorded speed limit: 50 km/h<br>MANAMA / UMM ALHASSAM<br>Capital Governorate<br>ID: M24-S<br>Latitude: 26.199084<br>Longitude: 50.59075<br>Speed: 50 km/h"
+  },
+  {
+    "id": 119,
+    "name": "60 km/h | Mashtan Road | X184-W",
+    "road": "Mashtan Road",
+    "code": "X184-W",
+    "speedLimit": 60,
+    "latitude": 26.134681,
+    "longitude": 50.547892,
+    "description": "Description: شارع مشتان  X184-W<br>Recorded speed limit: 60 km/h<br>RIFFA / AL SHAMALI<br>Southern Governorate<br>ID: X184-W<br>Latitude: 26.134681<br>Longitude: 50.547892<br>Speed: 60 km/h"
+  },
+  {
+    "id": 120,
+    "name": "100 km/h | Masker Highway | X236-W",
+    "road": "Masker Highway",
+    "code": "X236-W",
+    "speedLimit": 100,
+    "latitude": 26.10398,
+    "longitude": 50.56565,
+    "description": "Description: شارع المعسكر (مدخل رفاع فيوز)  X236-W<br>Recorded speed limit: 100 km/h<br>RIFFA / SWAYFRA<br>Southern Governorate<br>ID: X236-W<br>Latitude: 26.10398<br>Longitude: 50.56565<br>Speed: 100 km/h"
+  },
+  {
+    "id": 121,
+    "name": "100 km/h | Muharraq Ring Road towards Diyar Al Muharraq | H054-N",
+    "road": "Muharraq Ring Road towards Diyar Al Muharraq",
+    "code": "H054-N",
+    "speedLimit": 100,
+    "latitude": 26.286575,
+    "longitude": 50.598659,
+    "description": "Description: شارع المحرق الدائري باتجاه ديار المحرق<br>Recorded speed limit: 100 km/h<br>BUSAITEEN<br>Muharraq Governorate<br>ID: H054-N<br>Latitude: 26.286575<br>Longitude: 50.598659<br>Speed: 100 km/h"
+  },
+  {
+    "id": 122,
+    "name": "100 km/h | Muharraq Ring Road towards Manama | H055-S",
+    "road": "Muharraq Ring Road towards Manama",
+    "code": "H055-S",
+    "speedLimit": 100,
+    "latitude": 26.294614,
+    "longitude": 50.604051,
+    "description": "Description: شارع المحرق الدائري باتجاه المنامة<br>Recorded speed limit: 100 km/h<br>BUSAITEEN<br>Muharraq Governorate<br>ID: H055-S<br>Latitude: 26.294614<br>Longitude: 50.604051<br>Speed: 100 km/h"
+  },
+  {
+    "id": 123,
+    "name": "100 km/h | National Charter Highway | H045-W1",
+    "road": "National Charter Highway",
+    "code": "H045-W1",
+    "speedLimit": 100,
+    "latitude": 26.165175,
+    "longitude": 50.553399,
+    "description": "Description: شارع الميثاق الوطني من إشارة الإحصاء باتجاه كبرى بوابة مدينة عيسى H045-W1<br>Recorded speed limit: 100 km/h<br>ISA TOWN<br>Southern Governorate<br>ID: H045-W1<br>Latitude: 26.165175<br>Longitude: 50.553399<br>Speed: 100 km/h"
+  },
+  {
+    "id": 124,
+    "name": "100 km/h | National Charter Highway | H051-N2",
+    "road": "National Charter Highway",
+    "code": "H051-N2",
+    "speedLimit": 100,
+    "latitude": 26.133508,
+    "longitude": 50.585169,
+    "description": "Description: شارع الميثاق الوطني من كبرى ألبا باتجاه إشارة سند  H051-N2<br>Recorded speed limit: 100 km/h<br>ISA TOWN<br>Southern Governorate<br>ID: H051-N2<br>Latitude: 26.133508<br>Longitude: 50.585169<br>Speed: 100 km/h"
+  },
+  {
+    "id": 125,
+    "name": "100 km/h | National Charter Highway (Al Esteqlal Gas Station) | X129-W",
+    "road": "National Charter Highway (Al Esteqlal Gas Station)",
+    "code": "X129-W",
+    "speedLimit": 100,
+    "latitude": 26.150879,
+    "longitude": 50.574395,
+    "description": "Description: شارع الميثاق الوطني (محطة الاستقلال للوقود) X129-W<br>Recorded speed limit: 100 km/h<br>ISA TOWN<br>Southern Governorate<br>ID: X129-W<br>Latitude: 26.150879<br>Longitude: 50.574395<br>Speed: 100 km/h"
+  },
+  {
+    "id": 126,
+    "name": "100 km/h | National Charter Highway (from Isa Town bridge towards CIO Junction) | SG10-E",
+    "road": "National Charter Highway (from Isa Town bridge towards CIO Junction)",
+    "code": "SG10-E",
+    "speedLimit": 100,
+    "latitude": 26.163825,
+    "longitude": 50.556853,
+    "description": "Description: شارع الميثاق الوطني من كبرى مدينة عيسى  بتجاه  إشاره الإحصاء<br>Recorded speed limit: 100 km/h<br>ISA TOWN<br>Capital Governorate<br>ID: SG10-E<br>Latitude: 26.163825<br>Longitude: 50.556853<br>Speed: 100 km/h"
+  },
+  {
+    "id": 127,
+    "name": "100 km/h | National Charter Highway from Al Hessa towards Isa Town Gate | SG07-W",
+    "road": "National Charter Highway from Al Hessa towards Isa Town Gate",
+    "code": "SG07-W",
+    "speedLimit": 100,
+    "latitude": 26.166688,
+    "longitude": 50.549178,
+    "description": "Description: شارع الميثاق الوطني من  الأحصاء  باتجاه بوابة مدينة عيسى<br>Recorded speed limit: 100 km/h<br>ISA TOWN<br>Capital Governorate<br>ID: SG07-W<br>Latitude: 26.166688<br>Longitude: 50.549178<br>Speed: 100 km/h"
+  },
+  {
+    "id": 128,
+    "name": "100 km/h | National Charter Highway from Al Hikma signal towards Sanad signal | SG09-S",
+    "road": "National Charter Highway from Al Hikma signal towards Sanad signal",
+    "code": "SG09-S",
+    "speedLimit": 100,
+    "latitude": 26.144256,
+    "longitude": 50.577859,
+    "description": "Description: شارع الميثاق الوطني من إشارة الحكمة في أتجاه إشارة سند<br>Recorded speed limit: 100 km/h<br>RIFFA / AL BUHAIR<br>Southern Governorate<br>ID: SG09-S<br>Latitude: 26.144256<br>Longitude: 50.577859<br>Speed: 100 km/h"
+  },
+  {
+    "id": 129,
+    "name": "100 km/h | National Charter Highway from Alba bridge towards Sanad signal | SG11-N",
+    "road": "National Charter Highway from Alba bridge towards Sanad signal",
+    "code": "SG11-N",
+    "speedLimit": 100,
+    "latitude": 26.135545,
+    "longitude": 50.584367,
+    "description": "Description: شارع الميثاق الوطني من كبرى البا بتجاه  إشارة سند<br>Recorded speed limit: 100 km/h<br>AL NUWAIDRAT<br>Capital Governorate<br>ID: SG11-N<br>Latitude: 26.135545<br>Longitude: 50.584367<br>Speed: 100 km/h"
+  },
+  {
+    "id": 130,
+    "name": "100 km/h | National Charter Highway from Hikma signal towards CIO | SG08-N",
+    "road": "National Charter Highway from Hikma signal towards CIO",
+    "code": "SG08-N",
+    "speedLimit": 100,
+    "latitude": 26.158246,
+    "longitude": 50.566436,
+    "description": "Description: شارع الميثاق الوطني من إشارة الحكمة باتجاه الإحصاء<br>Recorded speed limit: 100 km/h<br>ISA TOWN<br>Capital Governorate<br>ID: SG08-N<br>Latitude: 26.158246<br>Longitude: 50.566436<br>Speed: 100 km/h"
+  },
+  {
+    "id": 131,
+    "name": "100 km/h | National Charter Highway from Isa Town Bridge towards Riffa | X139-E",
+    "road": "National Charter Highway from Isa Town Bridge towards Riffa",
+    "code": "X139-E",
+    "speedLimit": 100,
+    "latitude": 26.16222,
+    "longitude": 50.56129,
+    "description": "Description: شارع الميثاق الوطني القادمين من كبري مدينه عيسى باتجاه الرفاع<br>Recorded speed limit: 100 km/h<br>ISA TOWN<br>Southern Governorate<br>ID: X139-E<br>Latitude: 26.16222<br>Longitude: 50.56129<br>Speed: 100 km/h"
+  },
+  {
+    "id": 132,
+    "name": "100 km/h | National Charter Highway from Sanad traffic signal towards Alba bridge | SG12-S",
+    "road": "National Charter Highway from Sanad traffic signal towards Alba bridge",
+    "code": "SG12-S",
+    "speedLimit": 100,
+    "latitude": 26.133014,
+    "longitude": 50.585283,
+    "description": "Description: شارع الميثاق الوطني من إشارة سند بتجاه  كبرى البا<br>Recorded speed limit: 100 km/h<br>RIFFA / ALHAJIYAT<br>Southern Governorate<br>ID: SG12-S<br>Latitude: 26.133014<br>Longitude: 50.585283<br>Speed: 100 km/h"
+  },
+  {
+    "id": 133,
+    "name": "100 km/h | National Charter Highway the intersection of Al-Mahzoura Highway towards Alba | X133-S",
+    "road": "National Charter Highway the intersection of Al-Mahzoura Highway towards Alba",
+    "code": "X133-S",
+    "speedLimit": 100,
+    "latitude": 26.14143,
+    "longitude": 50.58038,
+    "description": "Description: شارع الميثاق الوطني تقاطع شارع المحزورة باتجاه ألبا<br>Recorded speed limit: 100 km/h<br>RUBUD AL SHARQIYAH<br>Southern Governorate<br>ID: X133-S<br>Latitude: 26.14143<br>Longitude: 50.58038<br>Speed: 100 km/h"
+  },
+  {
+    "id": 134,
+    "name": "100 km/h | National Charter HW the intersection of Al-Mahzoura HW towards Al-Hekma University Signal | X133-N",
+    "road": "National Charter HW the intersection of Al-Mahzoura HW towards Al-Hekma University Signal",
+    "code": "X133-N",
+    "speedLimit": 100,
+    "latitude": 26.14024,
+    "longitude": 50.58123,
+    "description": "Description: شارع الميثاق الوطني تقاطع شارع المحزورة باتجاه إشارة جامعه الحكمة<br>Recorded speed limit: 100 km/h<br>AL NUWAIDRAT<br>Southern Governorate<br>ID: X133-N<br>Latitude: 26.14024<br>Longitude: 50.58123<br>Speed: 100 km/h"
+  },
+  {
+    "id": 135,
+    "name": "100 km/h | New Aljazair Avenue from Jumeirah Resort towards Zallaq | X394-N",
+    "road": "New Aljazair Avenue from Jumeirah Resort towards Zallaq",
+    "code": "X394-N",
+    "speedLimit": 100,
+    "latitude": 25.95521,
+    "longitude": 50.463222,
+    "description": "Description: شارع البلاج الجديد القادمين من منتجع جميره باتجاه الزلاق<br>Recorded speed limit: 100 km/h<br>JAZAER BEACH<br>Southern Governorate<br>ID: X394-N<br>Latitude: 25.95521<br>Longitude: 50.463222<br>Speed: 100 km/h"
+  },
+  {
+    "id": 136,
+    "name": "100 km/h | New Aljazair Avenue from Jumeirah Resort towards Zallaq | X393-N",
+    "road": "New Aljazair Avenue from Jumeirah Resort towards Zallaq",
+    "code": "X393-N",
+    "speedLimit": 100,
+    "latitude": 25.967893,
+    "longitude": 50.461608,
+    "description": "Description: شارع البلاج الجديد القادمين من منتجع جميره باتجاه الزلاق<br>Recorded speed limit: 100 km/h<br>JAZAER BEACH<br>Southern Governorate<br>ID: X393-N<br>Latitude: 25.967893<br>Longitude: 50.461608<br>Speed: 100 km/h"
+  },
+  {
+    "id": 137,
+    "name": "80 km/h | New Aljazair Avenue from Zallaq towards Jumeirah Resort | X391-S",
+    "road": "New Aljazair Avenue from Zallaq towards Jumeirah Resort",
+    "code": "X391-S",
+    "speedLimit": 80,
+    "latitude": 25.991617,
+    "longitude": 50.465573,
+    "description": "Description: شارع البلاج الجديد القادمين من الزلاق باتجاه منتجع جميره<br>Recorded speed limit: 80 km/h<br>JAZAER BEACH<br>Southern Governorate<br>ID: X391-S<br>Latitude: 25.991617<br>Longitude: 50.465573<br>Speed: 80 km/h"
+  },
+  {
+    "id": 138,
+    "name": "100 km/h | New Aljazair beach Avenue from  Aljazair beach towards Jumeirah Resort | SG27-S",
+    "road": "New Aljazair beach Avenue from  Aljazair beach towards Jumeirah Resort",
+    "code": "SG27-S",
+    "speedLimit": 100,
+    "latitude": 25.936535,
+    "longitude": 50.47707,
+    "description": "Description: شارع البلاج الجديد القادمين من البلاج باتجاه منتجع جميره<br>Recorded speed limit: 100 km/h<br>JAZAER BEACH<br>Southern Governorate<br>ID: SG27-S<br>Latitude: 25.936535<br>Longitude: 50.47707<br>Speed: 100 km/h"
+  },
+  {
+    "id": 139,
+    "name": "50 km/h | Palace Avenue, from Government Avenue towards the Baloch Mosque | M77-S",
+    "road": "Palace Avenue, from Government Avenue towards the Baloch Mosque",
+    "code": "M77-S",
+    "speedLimit": 50,
+    "latitude": 26.237434,
+    "longitude": 50.586258,
+    "description": "Description: شارع القصر القادمين من دار الحكومة باتجاه مسجد البلوش<br>Recorded speed limit: 50 km/h<br>DIPLOMATIC AREA<br>Capital Governorate<br>ID: M77-S<br>Latitude: 26.237434<br>Longitude: 50.586258<br>Speed: 50 km/h"
+  },
+  {
+    "id": 140,
+    "name": "80 km/h | Prince Saud Al-Faisal Avenue | H049-W",
+    "road": "Prince Saud Al-Faisal Avenue",
+    "code": "H049-W",
+    "speedLimit": 80,
+    "latitude": 26.224168,
+    "longitude": 50.609269,
+    "description": "Description: H049-W شارع الأمير سعود الفيصل<br>Recorded speed limit: 80 km/h<br>MANAMA / ALFATEH<br>Capital Governorate<br>ID: H049-W<br>Latitude: 26.224168<br>Longitude: 50.609269<br>Speed: 80 km/h"
+  },
+  {
+    "id": 141,
+    "name": "70 km/h | Riffa Ave. intersection with Bukwara Ave. (from Clock Roundabout towards Alba) | X16-E",
+    "road": "Riffa Ave. intersection with Bukwara Ave. (from Clock Roundabout towards Alba)",
+    "code": "X16-E",
+    "speedLimit": 70,
+    "latitude": 26.128906,
+    "longitude": 50.55349,
+    "description": "Description: شارع الرفاع الرئيسى تقاطع شارع بوكوارة القادمين من دوار الساعة بتجاه البا<br>Recorded speed limit: 70 km/h<br>RIFFA / AL SHAMALI<br>Southern Governorate<br>ID: X16-E<br>Latitude: 26.128906<br>Longitude: 50.55349<br>Speed: 70 km/h"
+  },
+  {
+    "id": 142,
+    "name": "70 km/h | Riffa Ave. intersection with Hamoud bin Sabah Ave. (from the Clock Tower roundabout towards Alba) | X29-E",
+    "road": "Riffa Ave. intersection with Hamoud bin Sabah Ave. (from the Clock Tower roundabout towards Alba)",
+    "code": "X29-E",
+    "speedLimit": 70,
+    "latitude": 26.127199,
+    "longitude": 50.558482,
+    "description": "Description: شارع الرفاع الرئيسى تقاطع شارع حمود بن صباح  القادمين من دوار الساعة بتجاه البا<br>Recorded speed limit: 70 km/h<br>RIFFA / ALHUNAYNIYAH<br>Southern Governorate<br>ID: X29-E<br>Latitude: 26.127199<br>Longitude: 50.558482<br>Speed: 70 km/h"
+  },
+  {
+    "id": 143,
+    "name": "80 km/h | Riffa Highway | X14-E",
+    "road": "Riffa Highway",
+    "code": "X14-E",
+    "speedLimit": 80,
+    "latitude": 26.132183,
+    "longitude": 50.543067,
+    "description": "Description: شارع الرفاع / شارع المحرق  X14-E<br>Recorded speed limit: 80 km/h<br>RIFFA / ALGHARBI<br>Southern Governorate<br>ID: X14-E<br>Latitude: 26.132183<br>Longitude: 50.543067<br>Speed: 80 km/h"
+  },
+  {
+    "id": 144,
+    "name": "70 km/h | Road 2819, the intersection of King Mohammed Avenue towards Karbabad | X82-W",
+    "road": "Road 2819, the intersection of King Mohammed Avenue towards Karbabad",
+    "code": "X82-W",
+    "speedLimit": 70,
+    "latitude": 26.234556,
+    "longitude": 50.537518,
+    "description": "Description: طريق 2819  تقاطع شارع الملك محمد باتجاه كرباباد<br>Recorded speed limit: 70 km/h<br>AL SEEF<br>Capital Governorate<br>ID: X82-W<br>Latitude: 26.234556<br>Longitude: 50.537518<br>Speed: 70 km/h"
+  },
+  {
+    "id": 145,
+    "name": "70 km/h | Road 2845 intersection of Avenue 40, from bridge King Abdullah towards Sanabis | X85-W",
+    "road": "Road 2845 intersection of Avenue 40, from bridge King Abdullah towards Sanabis",
+    "code": "X85-W",
+    "speedLimit": 70,
+    "latitude": 26.231086,
+    "longitude": 50.535042,
+    "description": "Description: طريق 2845 تقاطع شارع 40 القادمين من كبري الملك عبدالله باتجاه السنابس<br>Recorded speed limit: 70 km/h<br>AL SEEF<br>Capital Governorate<br>ID: X85-W<br>Latitude: 26.231086<br>Longitude: 50.535042<br>Speed: 70 km/h"
+  },
+  {
+    "id": 146,
+    "name": "80 km/h | Road 4625, the intersection of King Faisal Highway | M65-S",
+    "road": "Road 4625, the intersection of King Faisal Highway",
+    "code": "M65-S",
+    "speedLimit": 80,
+    "latitude": 26.23858,
+    "longitude": 50.576285,
+    "description": "Description: طريق 4625 تقاطع شارع الملك فيصل<br>Recorded speed limit: 80 km/h<br>MANAMA / SEA FRONT<br>Capital Governorate<br>ID: M65-S<br>Latitude: 26.23858<br>Longitude: 50.576285<br>Speed: 80 km/h"
+  },
+  {
+    "id": 147,
+    "name": "100 km/h | Safrah Signal from the Royal Guard Roundabout | X53-S",
+    "road": "Safrah Signal from the Royal Guard Roundabout",
+    "code": "X53-S",
+    "speedLimit": 100,
+    "latitude": 26.102279,
+    "longitude": 50.542423,
+    "description": "Description: إشارة سافرة القادمين من دوارالحرس الملكي<br>Recorded speed limit: 100 km/h<br>SAFREH<br>Southern Governorate<br>ID: X53-S<br>Latitude: 26.102279<br>Longitude: 50.542423<br>Speed: 100 km/h"
+  },
+  {
+    "id": 148,
+    "name": "50 km/h | Salah Aldeen Alayoobi Avenue towards Manama | H056-S1",
+    "road": "Salah Aldeen Alayoobi Avenue towards Manama",
+    "code": "H056-S1",
+    "speedLimit": 50,
+    "latitude": 26.238222,
+    "longitude": 50.559885,
+    "description": "Description: شارع صلاح الدين الأيوبي باتجاه المنامة<br>Recorded speed limit: 50 km/h<br>AL SEEF<br>Capital Governorate<br>ID: H056-S1<br>Latitude: 26.238222<br>Longitude: 50.559885<br>Speed: 50 km/h"
+  },
+  {
+    "id": 149,
+    "name": "50 km/h | Salah Aldeen Alayoobi Avenue towards Reef Island | H057-N1",
+    "road": "Salah Aldeen Alayoobi Avenue towards Reef Island",
+    "code": "H057-N1",
+    "speedLimit": 50,
+    "latitude": 26.237764,
+    "longitude": 50.559968,
+    "description": "Description: شارع صلاح الدين الأيوبي باتجاه جزيرة الريف<br>Recorded speed limit: 50 km/h<br>AL SEEF<br>Capital Governorate<br>ID: H057-N1<br>Latitude: 26.237764<br>Longitude: 50.559968<br>Speed: 50 km/h"
+  },
+  {
+    "id": 150,
+    "name": "50 km/h | Salmaniya Avenue (from Andalus Park towards Salmaniya Avenue) | M6-W",
+    "road": "Salmaniya Avenue (from Andalus Park towards Salmaniya Avenue)",
+    "code": "M6-W",
+    "speedLimit": 50,
+    "latitude": 26.219545,
+    "longitude": 50.579083,
+    "description": "Description: شارع السلمانية القادمين من حديقة الاندلس باتجاه السلمانية<br>Recorded speed limit: 50 km/h<br>MANAMA / ALSALMANIYA<br>Capital Governorate<br>ID: M6-W<br>Latitude: 26.219545<br>Longitude: 50.579083<br>Speed: 50 km/h"
+  },
+  {
+    "id": 151,
+    "name": "50 km/h | Salmaniya Avenue, intersection of Palace Avenue (from Al-Salmaniya Avenue towards Sheikh Duaij Avenue) | M79-N",
+    "road": "Salmaniya Avenue, intersection of Palace Avenue (from Al-Salmaniya Avenue towards Sheikh Duaij Avenue)",
+    "code": "M79-N",
+    "speedLimit": 50,
+    "latitude": 26.22322,
+    "longitude": 50.587205,
+    "description": "Description: شارع السلمانيه تقاطع شارع  القصر  القادمين من شارع السلمانية باتجاه شارع الشيخ دعيج<br>Recorded speed limit: 50 km/h<br>MANAMA / ALQUDAYBIYAH<br>Capital Governorate<br>ID: M79-N<br>Latitude: 26.22322<br>Longitude: 50.587205<br>Speed: 50 km/h"
+  },
+  {
+    "id": 152,
+    "name": "80 km/h | Saud Al Faisal Avenue from Al Fateh Highway towards Juffair | M92-E",
+    "road": "Saud Al Faisal Avenue from Al Fateh Highway towards Juffair",
+    "code": "M92-E",
+    "speedLimit": 80,
+    "latitude": 26.223686,
+    "longitude": 50.604682,
+    "description": "Description: شارع سعود الفيصل القادمين من شارع الفاتح باتجاه الجفير<br>Recorded speed limit: 80 km/h<br>MANAMA / ALCORNICHE<br>Capital Governorate<br>ID: M92-E<br>Latitude: 26.223686<br>Longitude: 50.604682<br>Speed: 80 km/h"
+  },
+  {
+    "id": 153,
+    "name": "80 km/h | Sh Hamad Causeway (Towards Manama) | CW05-S",
+    "road": "Sh Hamad Causeway (Towards Manama)",
+    "code": "CW05-S",
+    "speedLimit": 80,
+    "latitude": 26.24579,
+    "longitude": 50.60069,
+    "description": "Description: جسر الشيخ حمد  بإتجاه المنامة   CW05-S<br>Recorded speed limit: 80 km/h<br>MANAMA / SEA FRONT<br>Capital Governorate<br>ID: CW05-S<br>Latitude: 26.24579<br>Longitude: 50.60069<br>Speed: 80 km/h"
+  },
+  {
+    "id": 154,
+    "name": "80 km/h | Sh Hamad Causeway (Towards Muharraq) | CW06-N",
+    "road": "Sh Hamad Causeway (Towards Muharraq)",
+    "code": "CW06-N",
+    "speedLimit": 80,
+    "latitude": 26.24527,
+    "longitude": 50.599673,
+    "description": "Description: جسر الشيخ حمد  بإتجاه المحرق   CW06-N<br>Recorded speed limit: 80 km/h<br>MANAMA / ALCORNICHE<br>Capital Governorate<br>ID: CW06-N<br>Latitude: 26.24527<br>Longitude: 50.599673<br>Speed: 80 km/h"
+  },
+  {
+    "id": 155,
+    "name": "100 km/h | Sh Isa Bin salman Highway | H014-E3",
+    "road": "Sh Isa Bin salman Highway",
+    "code": "H014-E3",
+    "speedLimit": 100,
+    "latitude": 26.19662,
+    "longitude": 50.54478,
+    "description": "Description: شارع  الشيخ عيسى بن سلمان  H014-E3<br>Recorded speed limit: 100 km/h<br>ADHARI<br>Capital Governorate<br>ID: H014-E3<br>Latitude: 26.19662<br>Longitude: 50.54478<br>Speed: 100 km/h"
+  },
+  {
+    "id": 156,
+    "name": "100 km/h | Sh Isa Bin salman Highway | H015-E4",
+    "road": "Sh Isa Bin salman Highway",
+    "code": "H015-E4",
+    "speedLimit": 100,
+    "latitude": 26.20397,
+    "longitude": 50.5754,
+    "description": "Description: شارع  الشيخ عيسى بن سلمان  مقابل السفارة الأمريكية  H015-E4<br>Recorded speed limit: 100 km/h<br>MANAMA / UMM ALHASSAM<br>Capital Governorate<br>ID: H015-E4<br>Latitude: 26.20397<br>Longitude: 50.5754<br>Speed: 100 km/h"
+  },
+  {
+    "id": 157,
+    "name": "120 km/h | Sh Isa Bin salman Highway | H016-W1",
+    "road": "Sh Isa Bin salman Highway",
+    "code": "H016-W1",
+    "speedLimit": 120,
+    "latitude": 26.17921,
+    "longitude": 50.49228,
+    "description": "Description: شارع الشيخ عيسى بن سلمان من الكبري الوسطي سلمان باتجاه كبري الجنبية H016-W1<br>Recorded speed limit: 120 km/h<br>SAR<br>Northern Governorate<br>ID: H016-W1<br>Latitude: 26.17921<br>Longitude: 50.49228<br>Speed: 120 km/h"
+  },
+  {
+    "id": 158,
+    "name": "100 km/h | Sh Isa Bin salman Highway | H017-W2",
+    "road": "Sh Isa Bin salman Highway",
+    "code": "H017-W2",
+    "speedLimit": 100,
+    "latitude": 26.19787,
+    "longitude": 50.55215,
+    "description": "Description: شارع الشيخ عيسى بن سلمان  H017-W2<br>Recorded speed limit: 100 km/h<br>ADHARI<br>Capital Governorate<br>ID: H017-W2<br>Latitude: 26.19787<br>Longitude: 50.55215<br>Speed: 100 km/h"
+  },
+  {
+    "id": 159,
+    "name": "100 km/h | Sh Isa Bin salman Highway | H018-W3",
+    "road": "Sh Isa Bin salman Highway",
+    "code": "H018-W3",
+    "speedLimit": 100,
+    "latitude": 26.20104,
+    "longitude": 50.58472,
+    "description": "Description: شارع الشيخ عيسى بن سلمان  H018-W3<br>Recorded speed limit: 100 km/h<br>MANAMA / UMM ALHASSAM<br>Capital Governorate<br>ID: H018-W3<br>Latitude: 26.20104<br>Longitude: 50.58472<br>Speed: 100 km/h"
+  },
+  {
+    "id": 160,
+    "name": "120 km/h | Sh Isa Bin salman Highway | H012-E1",
+    "road": "Sh Isa Bin salman Highway",
+    "code": "H012-E1",
+    "speedLimit": 120,
+    "latitude": 26.17342,
+    "longitude": 50.4779,
+    "description": "Description: شارع الشيخ عيسى بن سلمان من كبري الجنبية باتجاه الكبري الوسطي  H012-E1<br>Recorded speed limit: 120 km/h<br>AL JANABIYAH<br>Northern Governorate<br>ID: H012-E1<br>Latitude: 26.17342<br>Longitude: 50.4779<br>Speed: 120 km/h"
+  },
+  {
+    "id": 161,
+    "name": "80 km/h | Sh Jabar Highway | H044",
+    "road": "Sh Jabar Highway",
+    "code": "H044",
+    "speedLimit": 80,
+    "latitude": 26.177282,
+    "longitude": 50.59388,
+    "description": "Description: (شارع الشيخ جابر (بإتجاه النبي صالح   H044<br>Recorded speed limit: 80 km/h<br>INDUSTRIAL AREA / SITRA<br>Capital Governorate<br>ID: H044<br>Latitude: 26.177282<br>Longitude: 50.59388<br>Speed: 80 km/h"
+  },
+  {
+    "id": 162,
+    "name": "120 km/h | SH Khalifa Bin Salman Highway | H005-S5",
+    "road": "SH Khalifa Bin Salman Highway",
+    "code": "H005-S5",
+    "speedLimit": 120,
+    "latitude": 26.1134,
+    "longitude": 50.51118,
+    "description": "Description: شارع الشيخ خليفة بن سلمان من نفق 6 باتجاه باتجاه نفق 14  H005-S5<br>Recorded speed limit: 120 km/h<br>MADINAT HAMAD<br>Northern Governorate<br>ID: H005-S5<br>Latitude: 26.1134<br>Longitude: 50.51118<br>Speed: 120 km/h"
+  },
+  {
+    "id": 163,
+    "name": "120 km/h | SH Khalifa Bin Salman Highway | H006-S6",
+    "road": "SH Khalifa Bin Salman Highway",
+    "code": "H006-S6",
+    "speedLimit": 120,
+    "latitude": 26.07194,
+    "longitude": 50.51498,
+    "description": "Description: شارع الشيخ خليفة بن سلمان من كبري 18 باتجاه باتجاه كبري الزلاق  H006-S6<br>Recorded speed limit: 120 km/h<br>MADINAT HAMAD<br>Northern Governorate<br>ID: H006-S6<br>Latitude: 26.07194<br>Longitude: 50.51498<br>Speed: 120 km/h"
+  },
+  {
+    "id": 164,
+    "name": "120 km/h | SH Khalifa Bin Salman Highway | H007-N1",
+    "road": "SH Khalifa Bin Salman Highway",
+    "code": "H007-N1",
+    "speedLimit": 120,
+    "latitude": 26.07777,
+    "longitude": 50.51478,
+    "description": "Description: شارع الشيخ خليفة بن سلمان من كبري الزلاق باتجاه المنامه  H007-N1<br>Recorded speed limit: 120 km/h<br>MADINAT HAMAD<br>Northern Governorate<br>ID: H007-N1<br>Latitude: 26.07777<br>Longitude: 50.51478<br>Speed: 120 km/h"
+  },
+  {
+    "id": 165,
+    "name": "120 km/h | SH Khalifa Bin Salman Highway | H008-N2",
+    "road": "SH Khalifa Bin Salman Highway",
+    "code": "H008-N2",
+    "speedLimit": 120,
+    "latitude": 26.10628,
+    "longitude": 50.51121,
+    "description": "Description: شارع الشيخ خليفة بن سلمان من نفق 14 باتجاه باتجاه نفق 6  H008-N2<br>Recorded speed limit: 120 km/h<br>MADINAT HAMAD<br>Northern Governorate<br>ID: H008-N2<br>Latitude: 26.10628<br>Longitude: 50.51121<br>Speed: 120 km/h"
+  },
+  {
+    "id": 166,
+    "name": "120 km/h | SH Khalifa Bin Salman Highway | H009-N3",
+    "road": "SH Khalifa Bin Salman Highway",
+    "code": "H009-N3",
+    "speedLimit": 120,
+    "latitude": 26.13118,
+    "longitude": 50.50819,
+    "description": "Description: شارع الشيخ خليفة بن سلمان من كبري مدينه حمد باتجاه نفق 6  H009-N3<br>Recorded speed limit: 120 km/h<br>MADINAT HAMAD<br>Northern Governorate<br>ID: H009-N3<br>Latitude: 26.13118<br>Longitude: 50.50819<br>Speed: 120 km/h"
+  },
+  {
+    "id": 167,
+    "name": "120 km/h | SH Khalifa Bin Salman Highway | H011-N5",
+    "road": "SH Khalifa Bin Salman Highway",
+    "code": "H011-N5",
+    "speedLimit": 120,
+    "latitude": 26.20537,
+    "longitude": 50.51484,
+    "description": "Description: شارع الشيخ خليفة بن سلمان من الكبري الوسطي باتجاه كبري البديع  H011-N5<br>Recorded speed limit: 120 km/h<br>SHAKHURAH<br>Northern Governorate<br>ID: H011-N5<br>Latitude: 26.20537<br>Longitude: 50.51484<br>Speed: 120 km/h"
+  },
+  {
+    "id": 168,
+    "name": "100 km/h | SH Khalifa Bin Salman Highway | H039-N6",
+    "road": "SH Khalifa Bin Salman Highway",
+    "code": "H039-N6",
+    "speedLimit": 100,
+    "latitude": 26.22533,
+    "longitude": 50.5249,
+    "description": "Description: شارع الشيخ خليفة بن سلمان  H039-N6<br>Recorded speed limit: 100 km/h<br>KARBABAD<br>Capital Governorate<br>ID: H039-N6<br>Latitude: 26.22533<br>Longitude: 50.5249<br>Speed: 100 km/h"
+  },
+  {
+    "id": 169,
+    "name": "100 km/h | SH Khalifa Bin Salman Highway | H002-S2",
+    "road": "SH Khalifa Bin Salman Highway",
+    "code": "H002-S2",
+    "speedLimit": 100,
+    "latitude": 26.22783,
+    "longitude": 50.52824,
+    "description": "Description: شارع الشيخ خليفة بن سلمان  H002-S2<br>Recorded speed limit: 100 km/h<br>KARBABAD<br>Capital Governorate<br>ID: H002-S2<br>Latitude: 26.22783<br>Longitude: 50.52824<br>Speed: 100 km/h"
+  },
+  {
+    "id": 170,
+    "name": "100 km/h | SH Khalifa Bin Salman Highway | H003-S3",
+    "road": "SH Khalifa Bin Salman Highway",
+    "code": "H003-S3",
+    "speedLimit": 100,
+    "latitude": 26.19714,
+    "longitude": 50.50832,
+    "description": "Description: شارع الشيخ خليفة بن سلمان من كبري البديع باتجاه الكبري الوسطي  H003-S3<br>Recorded speed limit: 100 km/h<br>SAR<br>Northern Governorate<br>ID: H003-S3<br>Latitude: 26.19714<br>Longitude: 50.50832<br>Speed: 100 km/h"
+  },
+  {
+    "id": 171,
+    "name": "120 km/h | SH Khalifa Bin Salman Highway | H004-S4",
+    "road": "SH Khalifa Bin Salman Highway",
+    "code": "H004-S4",
+    "speedLimit": 120,
+    "latitude": 26.16908,
+    "longitude": 50.50291,
+    "description": "Description: شارع الشيخ خليفة بن سلمان من كبري مدينه حمد باتجاه الكبري الوسطي  H004-S4<br>Recorded speed limit: 120 km/h<br>BURI<br>Northern Governorate<br>ID: H004-S4<br>Latitude: 26.16908<br>Longitude: 50.50291<br>Speed: 120 km/h"
+  },
+  {
+    "id": 172,
+    "name": "100 km/h | SH Khalifa Bin Salman Highway (Opposite Bahrain City Centre) | H001-S1",
+    "road": "SH Khalifa Bin Salman Highway (Opposite Bahrain City Centre)",
+    "code": "H001-S1",
+    "speedLimit": 100,
+    "latitude": 26.23171,
+    "longitude": 50.54715,
+    "description": "Description: شارع الشيخ خليفة بن سلمان (مقابل مجمع سيتي سنتر) H001-S1<br>Recorded speed limit: 100 km/h<br>AL SEEF<br>Capital Governorate<br>ID: H001-S1<br>Latitude: 26.23171<br>Longitude: 50.54715<br>Speed: 100 km/h"
+  },
+  {
+    "id": 173,
+    "name": "70 km/h | Sh Khalifa Highway | X85-N",
+    "road": "Sh Khalifa Highway",
+    "code": "X85-N",
+    "speedLimit": 70,
+    "latitude": 26.229717,
+    "longitude": 50.535016,
+    "description": "Description: (شارع الشيخ خليفة / شارع 28(أسفل كبري السيف  X85-N<br>Recorded speed limit: 70 km/h<br>SANABIS<br>Capital Governorate<br>ID: X85-N<br>Latitude: 26.229717<br>Longitude: 50.535016<br>Speed: 70 km/h"
+  },
+  {
+    "id": 174,
+    "name": "100 km/h | SH Salman Highway | H038-S1",
+    "road": "SH Salman Highway",
+    "code": "H038-S1",
+    "speedLimit": 100,
+    "latitude": 26.14275,
+    "longitude": 50.53975,
+    "description": "Description: شارع الشيخ سلمان (من دوار الرفاع بإتجاه مدينة عيسى)  H038-S1<br>Recorded speed limit: 100 km/h<br>RIFFA / AL SHAMALI<br>Southern Governorate<br>ID: H038-S1<br>Latitude: 26.14275<br>Longitude: 50.53975<br>Speed: 100 km/h"
+  },
+  {
+    "id": 175,
+    "name": "100 km/h | Sh Salman Highway | X176-S",
+    "road": "Sh Salman Highway",
+    "code": "X176-S",
+    "speedLimit": 100,
+    "latitude": 26.157833,
+    "longitude": 50.53655,
+    "description": "Description: (شارع الشيخ سلمان (إشارة عالي  X176-S<br>Recorded speed limit: 100 km/h<br>ZAYED TOWN<br>Southern Governorate<br>ID: X176-S<br>Latitude: 26.157833<br>Longitude: 50.53655<br>Speed: 100 km/h"
+  },
+  {
+    "id": 176,
+    "name": "100 km/h | Sh Salman HW (After roundabout Highness Sh. Mohammed going Safra) | SF104-S",
+    "road": "Sh Salman HW (After roundabout Highness Sh. Mohammed going Safra)",
+    "code": "SF104-S",
+    "speedLimit": 100,
+    "latitude": 26.11238,
+    "longitude": 50.537648,
+    "description": "Description: شارع الشيخ سلمان- من دوار سمو الشيخ محمد بإتجاه سافرة SF104-S<br>Recorded speed limit: 100 km/h<br>SAFREH<br>Southern Governorate<br>ID: SF104-S<br>Latitude: 26.11238<br>Longitude: 50.537648<br>Speed: 100 km/h"
+  },
+  {
+    "id": 177,
+    "name": "100 km/h | Sh. Khalifa Bin Salman Highway from Al-Farouk Bridge towards Al-Seef Bridge | CG07-W",
+    "road": "Sh. Khalifa Bin Salman Highway from Al-Farouk Bridge towards Al-Seef Bridge",
+    "code": "CG07-W",
+    "speedLimit": 100,
+    "latitude": 26.231848,
+    "longitude": 50.550649,
+    "description": "Description: شارع الشيخ خليفة بن سلمان بعد كوبري الفاروق بإتجاه كوبري السيف<br>Recorded speed limit: 100 km/h<br>AL SEEF<br>Capital Governorate<br>ID: CG07-W<br>Latitude: 26.231848<br>Longitude: 50.550649<br>Speed: 100 km/h"
+  },
+  {
+    "id": 178,
+    "name": "100 km/h | Sh. Salman Highway (from  Al-Riffa Roundabout towards X176) | SG03-N",
+    "road": "Sh. Salman Highway (from  Al-Riffa Roundabout towards X176)",
+    "code": "SG03-N",
+    "speedLimit": 100,
+    "latitude": 26.151576,
+    "longitude": 50.537167,
+    "description": "Description: شارع الشيخ سلمان  (من دوار الرفاعين  باتجاه  اخ 176)<br>Recorded speed limit: 100 km/h<br>RIFFA / JARYALSHAIKH<br>Southern Governorate<br>ID: SG03-N<br>Latitude: 26.151576<br>Longitude: 50.537167<br>Speed: 100 km/h"
+  },
+  {
+    "id": 179,
+    "name": "80 km/h | Sh. Salman Highway (from Isa Town Tunnel towards X176) | SG06-S",
+    "road": "Sh. Salman Highway (from Isa Town Tunnel towards X176)",
+    "code": "SG06-S",
+    "speedLimit": 80,
+    "latitude": 26.160973,
+    "longitude": 50.539387,
+    "description": "Description: شارع الشيخ سلمان  ( من نفق مدينه عيسى  باتجاه أخ 176 )<br>Recorded speed limit: 80 km/h<br>ZAYED TOWN<br>Southern Governorate<br>ID: SG06-S<br>Latitude: 26.160973<br>Longitude: 50.539387<br>Speed: 80 km/h"
+  },
+  {
+    "id": 180,
+    "name": "80 km/h | Sh. Salman Highway (from X175 towards Isa Town Tunnel) | SG01-S",
+    "road": "Sh. Salman Highway (from X175 towards Isa Town Tunnel)",
+    "code": "SG01-S",
+    "speedLimit": 80,
+    "latitude": 26.175608,
+    "longitude": 50.540478,
+    "description": "Description: شارع الشيخ سلمان  ( من اخ 175 باتجاه نفق مدينه عيسى)<br>Recorded speed limit: 80 km/h<br>ZAYED TOWN<br>Southern Governorate<br>ID: SG01-S<br>Latitude: 26.175608<br>Longitude: 50.540478<br>Speed: 80 km/h"
+  },
+  {
+    "id": 181,
+    "name": "80 km/h | Shaikh Hamad Causeway towards Manama | SHC02-W",
+    "road": "Shaikh Hamad Causeway towards Manama",
+    "code": "SHC02-W",
+    "speedLimit": 80,
+    "latitude": 26.245356,
+    "longitude": 50.599338,
+    "description": "Description: جسر الشيخ حمد بتجاه المنامة<br>Recorded speed limit: 80 km/h<br>MANAMA / SEA FRONT<br>Capital Governorate<br>ID: SHC02-W<br>Latitude: 26.245356<br>Longitude: 50.599338<br>Speed: 80 km/h"
+  },
+  {
+    "id": 182,
+    "name": "50 km/h | Shaikh Hamad Causeway, from Ras Rumman towards Sheikh Hamad Bridge | M10-E",
+    "road": "Shaikh Hamad Causeway, from Ras Rumman towards Sheikh Hamad Bridge",
+    "code": "M10-E",
+    "speedLimit": 50,
+    "latitude": 26.241548,
+    "longitude": 50.593469,
+    "description": "Description: شارع جسر الشيخ حمد القادمين من راس رمان   بتجاه جسر الشيخ حمد<br>Recorded speed limit: 50 km/h<br>MANAMA / ALHOORA<br>Capital Governorate<br>ID: M10-E<br>Latitude: 26.241548<br>Longitude: 50.593469<br>Speed: 50 km/h"
+  },
+  {
+    "id": 183,
+    "name": "50 km/h | Shaikh Hamad Causeway, the intersection of Palace Avenue, from Muharraq towards Manama | M77-W",
+    "road": "Shaikh Hamad Causeway, the intersection of Palace Avenue, from Muharraq towards Manama",
+    "code": "M77-W",
+    "speedLimit": 50,
+    "latitude": 26.237462,
+    "longitude": 50.586832,
+    "description": "Description: شارع جسر الشيخ حمد تقاطع شارع القصر القادمين من المحرق باتجاه المنامة<br>Recorded speed limit: 50 km/h<br>DIPLOMATIC AREA<br>Capital Governorate<br>ID: M77-W<br>Latitude: 26.237462<br>Longitude: 50.586832<br>Speed: 50 km/h"
+  },
+  {
+    "id": 184,
+    "name": "100 km/h | Shaikh Isa Bin Salman Causeway from Muharraq towards Manama | SIC02-W",
+    "road": "Shaikh Isa Bin Salman Causeway from Muharraq towards Manama",
+    "code": "SIC02-W",
+    "speedLimit": 100,
+    "latitude": 26.250091,
+    "longitude": 50.592175,
+    "description": "Description: جسر الشيخ عيسى باتجاه المنامة<br>Recorded speed limit: 100 km/h<br>MANAMA / SEA FRONT<br>Capital Governorate<br>ID: SIC02-W<br>Latitude: 26.250091<br>Longitude: 50.592175<br>Speed: 100 km/h"
+  },
+  {
+    "id": 185,
+    "name": "80 km/h | Shaikh Jaber A. Al Subah Highway | H050-S",
+    "road": "Shaikh Jaber A. Al Subah Highway",
+    "code": "H050-S",
+    "speedLimit": 80,
+    "latitude": 26.187866,
+    "longitude": 50.589148,
+    "description": "Description: شارع الشيخ جابر أ. الصباح H050-S<br>Recorded speed limit: 80 km/h<br>INDUSTRIAL AREA / SITRA<br>Capital Governorate<br>ID: H050-S<br>Latitude: 26.187866<br>Longitude: 50.589148<br>Speed: 80 km/h"
+  },
+  {
+    "id": 186,
+    "name": "50 km/h | Shaikh Mohammed Avenue | M2-S",
+    "road": "Shaikh Mohammed Avenue",
+    "code": "M2-S",
+    "speedLimit": 50,
+    "latitude": 26.22376,
+    "longitude": 50.571324,
+    "description": "Description: شارع الشيخ محمد تقاطع شارع اللولو  M2-S<br>Recorded speed limit: 50 km/h<br>MANAMA / ALNAI'M<br>Capital Governorate<br>ID: M2-S<br>Latitude: 26.22376<br>Longitude: 50.571324<br>Speed: 50 km/h"
+  },
+  {
+    "id": 187,
+    "name": "50 km/h | Sheikh Isa Avenue (from Salmaniya towards Um Al Hassam) | M8-S",
+    "road": "Sheikh Isa Avenue (from Salmaniya towards Um Al Hassam)",
+    "code": "M8-S",
+    "speedLimit": 50,
+    "latitude": 26.215379,
+    "longitude": 50.589095,
+    "description": "Description: شارع الشيخ عيسى  القادمين من  السلمانية  باتجاه ام الحصم<br>Recorded speed limit: 50 km/h<br>MANAMA / ALQUDAYBIYAH<br>Capital Governorate<br>ID: M8-S<br>Latitude: 26.215379<br>Longitude: 50.589095<br>Speed: 50 km/h"
+  },
+  {
+    "id": 188,
+    "name": "50 km/h | Sheikh Isa Avenue (from Umm Al Hassam towards Salmaniya) | M8-N",
+    "road": "Sheikh Isa Avenue (from Umm Al Hassam towards Salmaniya)",
+    "code": "M8-N",
+    "speedLimit": 50,
+    "latitude": 26.21489,
+    "longitude": 50.589522,
+    "description": "Description: شارع الشيخ عيسى  القادمين من ام الحصم باتجاه السلمانية<br>Recorded speed limit: 50 km/h<br>MANAMA / AL ADLIYAH<br>Capital Governorate<br>ID: M8-N<br>Latitude: 26.21489<br>Longitude: 50.589522<br>Speed: 50 km/h"
+  },
+  {
+    "id": 189,
+    "name": "100 km/h | Sheikh Isa bin Salman Highway from Adhari towards Isa Town Bridge | SI03-W",
+    "road": "Sheikh Isa bin Salman Highway from Adhari towards Isa Town Bridge",
+    "code": "SI03-W",
+    "speedLimit": 100,
+    "latitude": 26.196184,
+    "longitude": 50.541697,
+    "description": "Description: شارع الشيخ عيسى بن سلمان من ملف عذاري   باتجاه كبري مدينه عيسى<br>Recorded speed limit: 100 km/h<br>ADHARI<br>Capital Governorate<br>ID: SI03-W<br>Latitude: 26.196184<br>Longitude: 50.541697<br>Speed: 100 km/h"
+  },
+  {
+    "id": 190,
+    "name": "100 km/h | Sheikh Isa Bin Salman Highway from Bahrain map towards Tunnel 24 | SI12-E",
+    "road": "Sheikh Isa Bin Salman Highway from Bahrain map towards Tunnel 24",
+    "code": "SI12-E",
+    "speedLimit": 100,
+    "latitude": 26.19991,
+    "longitude": 50.586197,
+    "description": "Description: شارع الشيخ عيسى بن سلمان من كبري الخارطة  باتجاه نفق 24<br>Recorded speed limit: 100 km/h<br>MANAMA / UMM ALHASSAM<br>Capital Governorate<br>ID: SI12-E<br>Latitude: 26.19991<br>Longitude: 50.586197<br>Speed: 100 km/h"
+  },
+  {
+    "id": 191,
+    "name": "120 km/h | Sheikh Isa Bin Salman Highway from Isa Town Bridge towards central bridge | SI04-W",
+    "road": "Sheikh Isa Bin Salman Highway from Isa Town Bridge towards central bridge",
+    "code": "SI04-W",
+    "speedLimit": 120,
+    "latitude": 26.19207,
+    "longitude": 50.515411,
+    "description": "Description: شارع الشيخ عيسى بن سلمان من  كبري مدينه عيسى  باتجاه كبري  الكبرى الوسطي<br>Recorded speed limit: 120 km/h<br>BU QUWAH<br>Northern Governorate<br>ID: SI04-W<br>Latitude: 26.19207<br>Longitude: 50.515411<br>Speed: 120 km/h"
+  },
+  {
+    "id": 192,
+    "name": "100 km/h | Sheikh Isa Bin Salman Highway from Mina Salman towards Tunnel 24 | SI01-W",
+    "road": "Sheikh Isa Bin Salman Highway from Mina Salman towards Tunnel 24",
+    "code": "SI01-W",
+    "speedLimit": 100,
+    "latitude": 26.200027,
+    "longitude": 50.596091,
+    "description": "Description: شارع الشيخ عيسى بن سلمان من  ميناء سلمان باتجاه  نفق 24<br>Recorded speed limit: 100 km/h<br>MANAMA / UMM ALHASSAM<br>Capital Governorate<br>ID: SI01-W<br>Latitude: 26.200027<br>Longitude: 50.596091<br>Speed: 100 km/h"
+  },
+  {
+    "id": 193,
+    "name": "100 km/h | Sheikh Isa Bin Salman Highway from Tunnel 24 towards Bahrain map Bridge | SI02-W",
+    "road": "Sheikh Isa Bin Salman Highway from Tunnel 24 towards Bahrain map Bridge",
+    "code": "SI02-W",
+    "speedLimit": 100,
+    "latitude": 26.203962,
+    "longitude": 50.574583,
+    "description": "Description: شارع الشيخ عيسى بن سلمان من نفق 24 باتجاه كبري الخارطة<br>Recorded speed limit: 100 km/h<br>MANAMA / BUGHAZAL<br>Capital Governorate<br>ID: SI02-W<br>Latitude: 26.203962<br>Longitude: 50.574583<br>Speed: 100 km/h"
+  },
+  {
+    "id": 194,
+    "name": "100 km/h | Sheikh Isa Bin Salman Highway from Tunnel 24 towards Mina Salman | SI13-E",
+    "road": "Sheikh Isa Bin Salman Highway from Tunnel 24 towards Mina Salman",
+    "code": "SI13-E",
+    "speedLimit": 100,
+    "latitude": 26.199549,
+    "longitude": 50.595813,
+    "description": "Description: شارع الشيخ عيسى بن سلمان من نفق 24  باتجاه ميناء سلمان<br>Recorded speed limit: 100 km/h<br>MANAMA/MINA SALMAN INDUSTRIAL AREA<br>Capital Governorate<br>ID: SI13-E<br>Latitude: 26.199549<br>Longitude: 50.595813<br>Speed: 100 km/h"
+  },
+  {
+    "id": 195,
+    "name": "120 km/h | Sheikh Isa Bin Salman Highway, from the central bridge towards Isa Town Bridge | SI10-E",
+    "road": "Sheikh Isa Bin Salman Highway, from the central bridge towards Isa Town Bridge",
+    "code": "SI10-E",
+    "speedLimit": 120,
+    "latitude": 26.194713,
+    "longitude": 50.526611,
+    "description": "Description: شارع الشيخ عيسى بن سلمان من الكبرى الوسطي باتجاه كبري مدينه عيسى<br>Recorded speed limit: 120 km/h<br>SALIMABAD<br>Northern Governorate<br>ID: SI10-E<br>Latitude: 26.194713<br>Longitude: 50.526611<br>Speed: 120 km/h"
+  },
+  {
+    "id": 196,
+    "name": "80 km/h | Sheikh Jaber Al-Ahmad Avenue from Manama towards Riffa | X42-S",
+    "road": "Sheikh Jaber Al-Ahmad Avenue from Manama towards Riffa",
+    "code": "X42-S",
+    "speedLimit": 80,
+    "latitude": 26.184163,
+    "longitude": 50.590268,
+    "description": "Description: شارع الشيخ جابر الأحمد القادمين من المنامة باتجاه الرفاع<br>Recorded speed limit: 80 km/h<br>NABIH SALEH<br>Capital Governorate<br>ID: X42-S<br>Latitude: 26.184163<br>Longitude: 50.590268<br>Speed: 80 km/h"
+  },
+  {
+    "id": 197,
+    "name": "80 km/h | Sheikh Jaber Al-Ahmad Highway from Manama towards Nuwaidrat Bridge | CG16-S",
+    "road": "Sheikh Jaber Al-Ahmad Highway from Manama towards Nuwaidrat Bridge",
+    "code": "CG16-S",
+    "speedLimit": 80,
+    "latitude": 26.135955,
+    "longitude": 50.606778,
+    "description": "Description: شارع الشيخ جابر الأحمد من  المنامه باتجاه كبري النويدرات<br>Recorded speed limit: 80 km/h<br>AL AKR AL GHARBI<br>Capital Governorate<br>ID: CG16-S<br>Latitude: 26.135955<br>Longitude: 50.606778<br>Speed: 80 km/h"
+  },
+  {
+    "id": 198,
+    "name": "80 km/h | Sheikh Jaber Al-Ahmad Highway from Manama towards Riffa | X44-S",
+    "road": "Sheikh Jaber Al-Ahmad Highway from Manama towards Riffa",
+    "code": "X44-S",
+    "speedLimit": 80,
+    "latitude": 26.165242,
+    "longitude": 50.604264,
+    "description": "Description: شارع الشيخ جابر الأحمد القادمين من المنامة باتجاه الرفاع<br>Recorded speed limit: 80 km/h<br>AL HAMRIYA<br>Capital Governorate<br>ID: X44-S<br>Latitude: 26.165242<br>Longitude: 50.604264<br>Speed: 80 km/h"
+  },
+  {
+    "id": 199,
+    "name": "80 km/h | Sheikh Jaber Al-Ahmad Highway from Manama towards Sitra | X43-S",
+    "road": "Sheikh Jaber Al-Ahmad Highway from Manama towards Sitra",
+    "code": "X43-S",
+    "speedLimit": 80,
+    "latitude": 26.172457,
+    "longitude": 50.600122,
+    "description": "Description: شارع الشيخ جابر الأحمد القادمين من المنامة باتجاه سترة<br>Recorded speed limit: 80 km/h<br>AL HAMRIYA<br>Capital Governorate<br>ID: X43-S<br>Latitude: 26.172457<br>Longitude: 50.600122<br>Speed: 80 km/h"
+  },
+  {
+    "id": 200,
+    "name": "80 km/h | Sheikh Jaber Al-Ahmad Highway from Nabi Saleh traffic signal towards Umm Al-Hasam | CG21-N",
+    "road": "Sheikh Jaber Al-Ahmad Highway from Nabi Saleh traffic signal towards Umm Al-Hasam",
+    "code": "CG21-N",
+    "speedLimit": 80,
+    "latitude": 26.192842,
+    "longitude": 50.588792,
+    "description": "Description: شارع الشيخ جابر الأحمد من إشارة النبية صالح باتجاه ام الحصم<br>Recorded speed limit: 80 km/h<br>NABIH SALEH<br>Capital Governorate<br>ID: CG21-N<br>Latitude: 26.192842<br>Longitude: 50.588792<br>Speed: 80 km/h"
+  },
+  {
+    "id": 201,
+    "name": "80 km/h | Sheikh Jaber Al-Ahmad Highway from Nuwaidrat Bridge towards Manama | CG15-N",
+    "road": "Sheikh Jaber Al-Ahmad Highway from Nuwaidrat Bridge towards Manama",
+    "code": "CG15-N",
+    "speedLimit": 80,
+    "latitude": 26.127518,
+    "longitude": 50.597123,
+    "description": "Description: شارع الشيخ جابر الأحمد من كبري النويدرات باتجاه المنامه<br>Recorded speed limit: 80 km/h<br>AL NUWAIDRAT<br>Capital Governorate<br>ID: CG15-N<br>Latitude: 26.127518<br>Longitude: 50.597123<br>Speed: 80 km/h"
+  },
+  {
+    "id": 202,
+    "name": "80 km/h | Sheikh Jaber Al-Ahmad Highway from Riffa towards Manama | X42-N",
+    "road": "Sheikh Jaber Al-Ahmad Highway from Riffa towards Manama",
+    "code": "X42-N",
+    "speedLimit": 80,
+    "latitude": 26.183443,
+    "longitude": 50.590653,
+    "description": "Description: شارع الشيخ جابر الأحمد القادمين من الرفاع باتجاه المنامة<br>Recorded speed limit: 80 km/h<br>NABIH SALEH<br>Capital Governorate<br>ID: X42-N<br>Latitude: 26.183443<br>Longitude: 50.590653<br>Speed: 80 km/h"
+  },
+  {
+    "id": 203,
+    "name": "80 km/h | Sheikh Jaber Al-Ahmad Highway from Sitra | M24-N",
+    "road": "Sheikh Jaber Al-Ahmad Highway from Sitra",
+    "code": "M24-N",
+    "speedLimit": 80,
+    "latitude": 26.198317,
+    "longitude": 50.590846,
+    "description": "Description: شارع الشيخ جابر الأحمد القادمين من سترة<br>Recorded speed limit: 80 km/h<br>MANAMA / UMM ALHASSAM<br>Capital Governorate<br>ID: M24-N<br>Latitude: 26.198317<br>Longitude: 50.590846<br>Speed: 80 km/h"
+  },
+  {
+    "id": 204,
+    "name": "80 km/h | Sheikh Jaber Ave. intersection with National Charter Highway from Sitra towards Riffa | X230-W",
+    "road": "Sheikh Jaber Ave. intersection with National Charter Highway from Sitra towards Riffa",
+    "code": "X230-W",
+    "speedLimit": 80,
+    "latitude": 26.124278,
+    "longitude": 50.591828,
+    "description": "Description: شارع الشيخ جابر تقاطع شارع الميثاق الوطني من سترة باتجاه الرفاع<br>Recorded speed limit: 80 km/h<br>AL NUWAIDRAT<br>Southern Governorate<br>ID: X230-W<br>Latitude: 26.124278<br>Longitude: 50.591828<br>Speed: 80 km/h"
+  },
+  {
+    "id": 205,
+    "name": "80 km/h | Sheikh Jaber Highway from Nabi Saleh traffic light towards Le Marsh Complex | CG20-S",
+    "road": "Sheikh Jaber Highway from Nabi Saleh traffic light towards Le Marsh Complex",
+    "code": "CG20-S",
+    "speedLimit": 80,
+    "latitude": 26.176717,
+    "longitude": 50.594302,
+    "description": "Description: شارع الشيخ جابر من إشارة النبية صالح باتجاه مجمع لي مارش<br>Recorded speed limit: 80 km/h<br>NABIH SALEH<br>Capital Governorate<br>ID: CG20-S<br>Latitude: 26.176717<br>Longitude: 50.594302<br>Speed: 80 km/h"
+  },
+  {
+    "id": 206,
+    "name": "100 km/h | Sheikh Khalifa Bin Salman Causeway from Juffair exit towards the M23 | SKC04-W",
+    "road": "Sheikh Khalifa Bin Salman Causeway from Juffair exit towards the M23",
+    "code": "SKC04-W",
+    "speedLimit": 100,
+    "latitude": 26.205061,
+    "longitude": 50.611417,
+    "description": "Description: جسر الشيخ خليفة بن سلمان  من ملف الجفير باتجاه أ23<br>Recorded speed limit: 100 km/h<br>MANAMA / ALGHURAYFAH<br>Capital Governorate<br>ID: SKC04-W<br>Latitude: 26.205061<br>Longitude: 50.611417<br>Speed: 100 km/h"
+  },
+  {
+    "id": 207,
+    "name": "100 km/h | Sheikh Khalifa Bin Salman Highway from Al Seef Bridge towards Budaiya Bridge | SK01-S",
+    "road": "Sheikh Khalifa Bin Salman Highway from Al Seef Bridge towards Budaiya Bridge",
+    "code": "SK01-S",
+    "speedLimit": 100,
+    "latitude": 26.226374,
+    "longitude": 50.525877,
+    "description": "Description: شارع الشيخ خليفة بن سلمان  من كبري السيف باتجاه كبري البديع<br>Recorded speed limit: 100 km/h<br>KARBABAD<br>Capital Governorate<br>ID: SK01-S<br>Latitude: 26.226374<br>Longitude: 50.525877<br>Speed: 100 km/h"
+  },
+  {
+    "id": 208,
+    "name": "120 km/h | Sheikh Khalifa bin Salman Highway from Bridge 18 towards Tunnel 14 | SK10-N",
+    "road": "Sheikh Khalifa bin Salman Highway from Bridge 18 towards Tunnel 14",
+    "code": "SK10-N",
+    "speedLimit": 120,
+    "latitude": 26.092861,
+    "longitude": 50.51448,
+    "description": "Description: شارع الشيخ خليفة بن سلمان  من  كبري 18 باتجاه  نفق 14<br>Recorded speed limit: 120 km/h<br>AL RIFFAH<br>Southern Governorate<br>ID: SK10-N<br>Latitude: 26.092861<br>Longitude: 50.51448<br>Speed: 120 km/h"
+  },
+  {
+    "id": 209,
+    "name": "120 km/h | Sheikh Khalifa bin Salman Highway from Bridge 18 towards Zallaq Bridge | SK08-S",
+    "road": "Sheikh Khalifa bin Salman Highway from Bridge 18 towards Zallaq Bridge",
+    "code": "SK08-S",
+    "speedLimit": 120,
+    "latitude": 26.06882,
+    "longitude": 50.515464,
+    "description": "Description: شارع الشيخ خليفة بن سلمان  من  كبري 18 باتجاه  كبري الزلاق<br>Recorded speed limit: 120 km/h<br>MADINAT HAMAD<br>Northern Governorate<br>ID: SK08-S<br>Latitude: 26.06882<br>Longitude: 50.515464<br>Speed: 120 km/h"
+  },
+  {
+    "id": 210,
+    "name": "100 km/h | Sheikh Khalifa bin Salman Highway from Budaiya Bridge towards Seef Bridge | SK16-N",
+    "road": "Sheikh Khalifa bin Salman Highway from Budaiya Bridge towards Seef Bridge",
+    "code": "SK16-N",
+    "speedLimit": 100,
+    "latitude": 26.226649,
+    "longitude": 50.526795,
+    "description": "Description: شارع الشيخ خليفة بن سلمان  من كبري البديع باتجاه كبري السيف<br>Recorded speed limit: 100 km/h<br>JIDHAFS<br>Capital Governorate<br>ID: SK16-N<br>Latitude: 26.226649<br>Longitude: 50.526795<br>Speed: 100 km/h"
+  },
+  {
+    "id": 211,
+    "name": "120 km/h | Sheikh Khalifa bin Salman Highway from Saar Exit towards Central Bridge | SK03-S",
+    "road": "Sheikh Khalifa bin Salman Highway from Saar Exit towards Central Bridge",
+    "code": "SK03-S",
+    "speedLimit": 120,
+    "latitude": 26.203597,
+    "longitude": 50.513216,
+    "description": "Description: شارع الشيخ خليفة بن سلمان من ملف سار باتجاه الكبرى الوسطي<br>Recorded speed limit: 120 km/h<br>SHAKHURAH<br>Northern Governorate<br>ID: SK03-S<br>Latitude: 26.203597<br>Longitude: 50.513216<br>Speed: 120 km/h"
+  },
+  {
+    "id": 212,
+    "name": "120 km/h | Sheikh Khalifa bin Salman Highway from the central bridge towards the Budaiya bridge | SK15-N",
+    "road": "Sheikh Khalifa bin Salman Highway from the central bridge towards the Budaiya bridge",
+    "code": "SK15-N",
+    "speedLimit": 120,
+    "latitude": 26.204286,
+    "longitude": 50.514278,
+    "description": "Description: شارع الشيخ خليفة بن سلمان  من الكبرى الوسطي باتجاه كبري البديع<br>Recorded speed limit: 120 km/h<br>BU QUWAH<br>Northern Governorate<br>ID: SK15-N<br>Latitude: 26.204286<br>Longitude: 50.514278<br>Speed: 120 km/h"
+  },
+  {
+    "id": 213,
+    "name": "120 km/h | Sheikh Khalifa bin Salman Highway from tunnel  6th towards the 14th tunnel | SK06-S",
+    "road": "Sheikh Khalifa bin Salman Highway from tunnel  6th towards the 14th tunnel",
+    "code": "SK06-S",
+    "speedLimit": 120,
+    "latitude": 26.10652,
+    "longitude": 50.510928,
+    "description": "Description: شارع الشيخ خليفة بن سلمان  من النفق السادس  باتجاه  نفق 14<br>Recorded speed limit: 120 km/h<br>MADINAT HAMAD<br>Northern Governorate<br>ID: SK06-S<br>Latitude: 26.10652<br>Longitude: 50.510928<br>Speed: 120 km/h"
+  },
+  {
+    "id": 214,
+    "name": "120 km/h | Sheikh Khalifa Bin Salman Highway from Tunnel 14 towards Bridge 18 | SK07-S",
+    "road": "Sheikh Khalifa Bin Salman Highway from Tunnel 14 towards Bridge 18",
+    "code": "SK07-S",
+    "speedLimit": 120,
+    "latitude": 26.085744,
+    "longitude": 50.515206,
+    "description": "Description: شارع الشيخ خليفة بن سلمان  من  النفق 14 باتجاه كبري 18<br>Recorded speed limit: 120 km/h<br>MADINAT HAMAD<br>Northern Governorate<br>ID: SK07-S<br>Latitude: 26.085744<br>Longitude: 50.515206<br>Speed: 120 km/h"
+  },
+  {
+    "id": 215,
+    "name": "120 km/h | Sheikh Khalifa Bin Salman Highway from Tunnel 14 towards Tunnel 6 | SK11-N",
+    "road": "Sheikh Khalifa Bin Salman Highway from Tunnel 14 towards Tunnel 6",
+    "code": "SK11-N",
+    "speedLimit": 120,
+    "latitude": 26.111117,
+    "longitude": 50.511315,
+    "description": "Description: شارع الشيخ خليفة بن سلمان  من  النفق 14 باتجاه  نفق السادس<br>Recorded speed limit: 120 km/h<br>RIFFA / ALROWDHA<br>Southern Governorate<br>ID: SK11-N<br>Latitude: 26.111117<br>Longitude: 50.511315<br>Speed: 120 km/h"
+  },
+  {
+    "id": 216,
+    "name": "120 km/h | Sheikh Khalifa bin Salman Highway from Zallaq Bridge towards Bridge 18 | SK09-N",
+    "road": "Sheikh Khalifa bin Salman Highway from Zallaq Bridge towards Bridge 18",
+    "code": "SK09-N",
+    "speedLimit": 120,
+    "latitude": 26.078652,
+    "longitude": 50.515,
+    "description": "Description: شارع الشيخ خليفة بن سلمان  من  كبري  الزلاق  باتجاه  كبري 18<br>Recorded speed limit: 120 km/h<br>AL RIFFAH<br>Southern Governorate<br>ID: SK09-N<br>Latitude: 26.078652<br>Longitude: 50.515<br>Speed: 120 km/h"
+  },
+  {
+    "id": 217,
+    "name": "50 km/h | Sheikh Khalifa bin Salman Highway, intersection with Avenue 40, towards Seef District | X85-E",
+    "road": "Sheikh Khalifa bin Salman Highway, intersection with Avenue 40, towards Seef District",
+    "code": "X85-E",
+    "speedLimit": 50,
+    "latitude": 26.23015,
+    "longitude": 50.534398,
+    "description": "Description: شارع الشيخ خليفة بن سلمان تقاطع شارع 40 باتجاه ضاحية السيف<br>Recorded speed limit: 50 km/h<br>AL DAIH<br>Capital Governorate<br>ID: X85-E<br>Latitude: 26.23015<br>Longitude: 50.534398<br>Speed: 50 km/h"
+  },
+  {
+    "id": 218,
+    "name": "80 km/h | Sheikh Salman Highway from Isa Town towards Al Sahla | X1-N",
+    "road": "Sheikh Salman Highway from Isa Town towards Al Sahla",
+    "code": "X1-N",
+    "speedLimit": 80,
+    "latitude": 26.203493,
+    "longitude": 50.534425,
+    "description": "Description: شارع الشيخ سلمان  القادمين من مدينه عيسى باتجاه السهلة<br>Recorded speed limit: 80 km/h<br>SOUTH SEHLA<br>Capital Governorate<br>ID: X1-N<br>Latitude: 26.203493<br>Longitude: 50.534425<br>Speed: 80 km/h"
+  },
+  {
+    "id": 219,
+    "name": "50 km/h | Sheikh Salman Highway from the water garden | M56-S",
+    "road": "Sheikh Salman Highway from the water garden",
+    "code": "M56-S",
+    "speedLimit": 50,
+    "latitude": 26.218704,
+    "longitude": 50.566851,
+    "description": "Description: شارع الشيخ سلمان القادمين من الحديقة المائية<br>Recorded speed limit: 50 km/h<br>MANAMA / ALGUFUL<br>Capital Governorate<br>ID: M56-S<br>Latitude: 26.218704<br>Longitude: 50.566851<br>Speed: 50 km/h"
+  },
+  {
+    "id": 220,
+    "name": "80 km/h | Sheikh Salman Highway, the intersection of Al-Sahla Highway towards Isa Town | X1-S",
+    "road": "Sheikh Salman Highway, the intersection of Al-Sahla Highway towards Isa Town",
+    "code": "X1-S",
+    "speedLimit": 80,
+    "latitude": 26.203981,
+    "longitude": 50.534802,
+    "description": "Description: شارع الشيخ سلمان تقاطع شارع السهلة باتجاه مدينه عيسى<br>Recorded speed limit: 80 km/h<br>AL MUSALLA<br>Capital Governorate<br>ID: X1-S<br>Latitude: 26.203981<br>Longitude: 50.534802<br>Speed: 80 km/h"
+  },
+  {
+    "id": 221,
+    "name": "80 km/h | Sheikh Salman Highway, X102, from Salmaniya towards Sheikh Aziz | X102-W",
+    "road": "Sheikh Salman Highway, X102, from Salmaniya towards Sheikh Aziz",
+    "code": "X102-W",
+    "speedLimit": 80,
+    "latitude": 26.213366,
+    "longitude": 50.557296,
+    "description": "Description: شارع الشيخ سلمان أخ 102 القادمين من السلمانية باتجاه الشيخ عزيز<br>Recorded speed limit: 80 km/h<br>SALIHIYA<br>Capital Governorate<br>ID: X102-W<br>Latitude: 26.213366<br>Longitude: 50.557296<br>Speed: 80 km/h"
+  },
+  {
+    "id": 222,
+    "name": "80 km/h | Sheikh Salman Highway, X51, from Sheikh Aziz towards Salmaniya | X51-E",
+    "road": "Sheikh Salman Highway, X51, from Sheikh Aziz towards Salmaniya",
+    "code": "X51-E",
+    "speedLimit": 80,
+    "latitude": 26.207881,
+    "longitude": 50.549241,
+    "description": "Description: شارع الشيخ سلمان أخ 51 القادمين من الشيخ عزيز باتجاه السلمانية<br>Recorded speed limit: 80 km/h<br>AL MA'AMEER<br>Southern Governorate<br>ID: X51-E<br>Latitude: 26.207881<br>Longitude: 50.549241<br>Speed: 80 km/h"
+  },
+  {
+    "id": 223,
+    "name": "80 km/h | Sheikh Zayed Highway from GDT towards Aali | X253-W",
+    "road": "Sheikh Zayed Highway from GDT towards Aali",
+    "code": "X253-W",
+    "speedLimit": 80,
+    "latitude": 26.161171,
+    "longitude": 50.522482,
+    "description": "Description: شارع الشيخ زايد القادمين من المرور باتجاه عالي<br>Recorded speed limit: 80 km/h<br>HAWRAT A ALI<br>Northern Governorate<br>ID: X253-W<br>Latitude: 26.161171<br>Longitude: 50.522482<br>Speed: 80 km/h"
+  },
+  {
+    "id": 224,
+    "name": "80 km/h | Sheikh Zayed Road (AmA University signal) | X265-S",
+    "road": "Sheikh Zayed Road (AmA University signal)",
+    "code": "X265-S",
+    "speedLimit": 80,
+    "latitude": 26.183903,
+    "longitude": 50.519848,
+    "description": "Description: شارع الشيخ زايد (إشارة جامعه AmA)<br>Recorded speed limit: 80 km/h<br>AL Ramli<br>Northern Governorate<br>ID: X265-S<br>Latitude: 26.183903<br>Longitude: 50.519848<br>Speed: 80 km/h"
+  },
+  {
+    "id": 225,
+    "name": "80 km/h | Sheikh Zayed Road (entrance to Ramli Housing) | X264-N",
+    "road": "Sheikh Zayed Road (entrance to Ramli Housing)",
+    "code": "X264-N",
+    "speedLimit": 80,
+    "latitude": 26.175829,
+    "longitude": 50.520685,
+    "description": "Description: شارع الشيخ زايد ( مدخل إسكان الرملي )<br>Recorded speed limit: 80 km/h<br>HAWRAT A ALI<br>Northern Governorate<br>ID: X264-N<br>Latitude: 26.175829<br>Longitude: 50.520685<br>Speed: 80 km/h"
+  },
+  {
+    "id": 226,
+    "name": "80 km/h | Sheikh Zayed Road from Salmabad towards Aali | X254-S",
+    "road": "Sheikh Zayed Road from Salmabad towards Aali",
+    "code": "X254-S",
+    "speedLimit": 80,
+    "latitude": 26.170433,
+    "longitude": 50.518036,
+    "description": "Description: شارع الشيخ زايد القادمين من سلماباد  باتجاه عالي<br>Recorded speed limit: 80 km/h<br>AL Ramli<br>Northern Governorate<br>ID: X254-S<br>Latitude: 26.170433<br>Longitude: 50.518036<br>Speed: 80 km/h"
+  },
+  {
+    "id": 227,
+    "name": "80 km/h | Umm Al Naasan Ave and Mutarid Ave Intersection | X57-W",
+    "road": "Umm Al Naasan Ave and Mutarid Ave Intersection",
+    "code": "X57-W",
+    "speedLimit": 80,
+    "latitude": 26.140604,
+    "longitude": 50.558885,
+    "description": "Description: شارع ام النعسان تقاطع شارع المعترض<br>Recorded speed limit: 80 km/h<br>RIFFA / AL SHAMALI<br>Southern Governorate<br>ID: X57-W<br>Latitude: 26.140604<br>Longitude: 50.558885<br>Speed: 80 km/h"
+  },
+  {
+    "id": 228,
+    "name": "80 km/h | Umm Al-Naasan Ave intersection with Al-Mahzoura Ave. (Al-Waha Complex) | X39-E",
+    "road": "Umm Al-Naasan Ave intersection with Al-Mahzoura Ave. (Al-Waha Complex)",
+    "code": "X39-E",
+    "speedLimit": 80,
+    "latitude": 26.136023,
+    "longitude": 50.569349,
+    "description": "Description: شارع أم النعسان تقاطع شارع المحزورة (مجمع الواحة)<br>Recorded speed limit: 80 km/h<br>RIFFA / AL BUHAIR<br>Southern Governorate<br>ID: X39-E<br>Latitude: 26.136023<br>Longitude: 50.569349<br>Speed: 80 km/h"
+  },
+  {
+    "id": 229,
+    "name": "80 km/h | Umm Al-Naasan Ave. intersection with Bushahin Ave. (Al-Reem Complex) | X92-W",
+    "road": "Umm Al-Naasan Ave. intersection with Bushahin Ave. (Al-Reem Complex)",
+    "code": "X92-W",
+    "speedLimit": 80,
+    "latitude": 26.138188,
+    "longitude": 50.566618,
+    "description": "Description: شارع أم النعسان تقاطع شارع بوشاهين (مجمع الريم)<br>Recorded speed limit: 80 km/h<br>RIFFA / AL BUHAIR<br>Southern Governorate<br>ID: X92-W<br>Latitude: 26.138188<br>Longitude: 50.566618<br>Speed: 80 km/h"
+  },
+  {
+    "id": 230,
+    "name": "80 km/h | Umm Al-Naasan Avenue, from the drive towards Al-Reem Mall | X91-E",
+    "road": "Umm Al-Naasan Avenue, from the drive towards Al-Reem Mall",
+    "code": "X91-E",
+    "speedLimit": 80,
+    "latitude": 26.140481,
+    "longitude": 50.554138,
+    "description": "Description: شارع ام النعسان القادمين من القيادة باتجاه مجمع الريم<br>Recorded speed limit: 80 km/h<br>RIFFA / AL SHAMALI<br>Southern Governorate<br>ID: X91-E<br>Latitude: 26.140481<br>Longitude: 50.554138<br>Speed: 80 km/h"
+  },
+  {
+    "id": 231,
+    "name": "80 km/h | Wali Al Ahed Highway | X60-E",
+    "road": "Wali Al Ahed Highway",
+    "code": "X60-E",
+    "speedLimit": 80,
+    "latitude": 26.138783,
+    "longitude": 50.516517,
+    "description": "Description: شارع  ولي  العهد (مدخل عالي)  X60-E<br>Recorded speed limit: 80 km/h<br>RIFFA / WADI ALSAIL<br>Southern Governorate<br>ID: X60-E<br>Latitude: 26.138783<br>Longitude: 50.516517<br>Speed: 80 km/h"
+  },
+  {
+    "id": 232,
+    "name": "80 km/h | Wali Al Ahed Highway | X61-E",
+    "road": "Wali Al Ahed Highway",
+    "code": "X61-E",
+    "speedLimit": 80,
+    "latitude": 26.137783,
+    "longitude": 50.521017,
+    "description": "Description: شارع ولي العهد (مدخل وادي السيل) X61-E<br>Recorded speed limit: 80 km/h<br>RIFFA / ALGHARBI<br>Southern Governorate<br>ID: X61-E<br>Latitude: 26.137783<br>Longitude: 50.521017<br>Speed: 80 km/h"
+  },
+  {
+    "id": 233,
+    "name": "80 km/h | Wali Al Ahed Highway | X62-W",
+    "road": "Wali Al Ahed Highway",
+    "code": "X62-W",
+    "speedLimit": 80,
+    "latitude": 26.136129,
+    "longitude": 50.528178,
+    "description": "Description: شارع  ولي  العهد (مدخل المستشفى العسكري)  X62-W<br>Recorded speed limit: 80 km/h<br>RIFFA / JARYALSHAIKH<br>Southern Governorate<br>ID: X62-W<br>Latitude: 26.136129<br>Longitude: 50.528178<br>Speed: 80 km/h"
+  },
+  {
+    "id": 234,
+    "name": "80 km/h | Wali Al Ahed Highway | X60-W",
+    "road": "Wali Al Ahed Highway",
+    "code": "X60-W",
+    "speedLimit": 80,
+    "latitude": 26.138517,
+    "longitude": 50.517667,
+    "description": "Description: شارع  ولي  العهد (مدخل عالي)  X60-W<br>Recorded speed limit: 80 km/h<br>RIFFA / JARYALSHAIKH<br>Southern Governorate<br>ID: X60-W<br>Latitude: 26.138517<br>Longitude: 50.517667<br>Speed: 80 km/h"
+  },
+  {
+    "id": 235,
+    "name": "80 km/h | Zallaq Highway, intersection with Zaid Bin Omairah Avenue, from Zallaq towards Riffa | X130-E",
+    "road": "Zallaq Highway, intersection with Zaid Bin Omairah Avenue, from Zallaq towards Riffa",
+    "code": "X130-E",
+    "speedLimit": 80,
+    "latitude": 26.055511,
+    "longitude": 50.493289,
+    "description": "Description: شارع الزلاق تقاطع شارع زيد بن عميره القدمين من الزلاق باتجاه الرفاع<br>Recorded speed limit: 80 km/h<br>ZALLAQ<br>Southern Governorate<br>ID: X130-E<br>Latitude: 26.055511<br>Longitude: 50.493289<br>Speed: 80 km/h"
+  }
+]

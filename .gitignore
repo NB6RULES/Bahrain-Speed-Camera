@@ -1,0 +1,29 @@
+﻿# Built application files
+*.apk
+!BahrainSpeedCamera.apk
+*.aab
+
+# Gradle files
+.gradle/
+build/
+BahrainSpeedCamera/build/
+BahrainSpeedCamera/app/build/
+BahrainSpeedCamera/.gradle/
+
+# Local configuration file (sdk path, etc)
+local.properties
+BahrainSpeedCamera/local.properties
+
+# Android Studio / IntelliJ IDEA
+.idea/
+BahrainSpeedCamera/.idea/
+*.iml
+BahrainSpeedCamera/*.iml
+.DS_Store
+
+# Temporary scratch
+test_logo.png
+*.log
+captures/
+.externalNativeBuild/
+.cxx/
