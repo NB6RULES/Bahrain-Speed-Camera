@@ -1,150 +1,118 @@
 package com.example.bahrainspeedcamera.service
 
-import android.app.*
+import android.app.Notification
+import android.app.PendingIntent
+import android.app.Service
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ServiceInfo
 import android.os.Build
 import android.os.IBinder
+import android.util.Log
 import androidx.core.app.NotificationCompat
+import androidx.core.app.ServiceCompat
+import androidx.core.content.ContextCompat
+import com.example.bahrainspeedcamera.App
 import com.example.bahrainspeedcamera.MainActivity
+import com.example.bahrainspeedcamera.Notifications
 import com.example.bahrainspeedcamera.R
-import com.example.bahrainspeedcamera.audio.VoiceAlertManager
-import com.example.bahrainspeedcamera.data.CameraProximityAlert
-import com.example.bahrainspeedcamera.data.CameraRepository
-import com.example.bahrainspeedcamera.engine.AlertEngine
-import com.example.bahrainspeedcamera.location.LocationTracker
-import kotlinx.coroutines.*
-import kotlinx.coroutines.flow.collectLatest
+import com.example.bahrainspeedcamera.drive.DriveState
+import com.example.bahrainspeedcamera.drive.DriveStatus
+import com.example.bahrainspeedcamera.engine.AnnouncementPlanner
+import kotlinx.coroutines.MainScope
+import kotlinx.coroutines.cancel
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.launch
 
+/** Keeps the drive session alive with the screen off or another app open. All alert logic is in DriveSession. */
 class LocationTrackingService : Service() {
-
-    private val serviceScope = CoroutineScope(Dispatchers.Main + SupervisorJob())
-    private lateinit var locationTracker: LocationTracker
-    private lateinit var voiceAlertManager: VoiceAlertManager
-    private val notificationManager by lazy {
-        getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
-    }
+    private val scope = MainScope()
+    private val session get() = (application as App).session
 
     override fun onCreate() {
         super.onCreate()
-        locationTracker = LocationTracker(this)
-        voiceAlertManager = VoiceAlertManager(this)
-
-        createNotificationChannel()
-        startForegroundWithNotification("Monitoring Bahrain Speed Cameras", "GPS Active")
-
-        val allCameras = CameraRepository.getCameras(this)
-
-        serviceScope.launch {
-            locationTracker.locationState.collectLatest { locState ->
-                val alerts = AlertEngine.evaluateNearbyCameras(
-                    userLat = locState.latitude,
-                    userLon = locState.longitude,
-                    userSpeedKmh = locState.speedKmh,
-                    userBearing = locState.bearing,
-                    cameras = allCameras
-                )
-
-                val closestAlert: CameraProximityAlert? = alerts.firstOrNull { it.isAhead }
-                voiceAlertManager.processAlert(closestAlert, locState.speedKmh)
-
-                updateNotification(locState.speedKmh, closestAlert)
+        val type = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION else 0
+        try {
+            ServiceCompat.startForeground(this, Notifications.ID_DRIVE, build("Watching for speed cameras", ""), type)
+        } catch (e: Exception) {
+            // Android refuses without location permission or from the background. The open app still works.
+            Log.w("SpeedCamera", "Background driving unavailable", e)
+            stopSelf()
+            return
+        }
+        scope.launch { session.state.first { it.status == DriveStatus.STOPPED }; quit() }
+        scope.launch {
+            session.state.map(::describe).distinctUntilChanged().collect { (title, text) ->
+                Notifications.show(this@LocationTrackingService, Notifications.ID_DRIVE, build(title, text))
             }
         }
-
-        locationTracker.startGpsTracking()
     }
 
-    private fun createNotificationChannel() {
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            val channel = NotificationChannel(
-                CHANNEL_ID,
-                "Speed Camera Proximity Monitor",
-                NotificationManager.IMPORTANCE_LOW
-            ).apply {
-                description = "Live speed camera proximity alerts and radar tracking"
-                setShowBadge(false)
-            }
-            notificationManager.createNotificationChannel(channel)
-        }
+    override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        if (intent?.action == ACTION_STOP) quit()
+        return START_NOT_STICKY
     }
 
-    private fun startForegroundWithNotification(title: String, content: String) {
-        val notification = buildNotification(title, content)
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-            startForeground(
-                NOTIFICATION_ID,
-                notification,
-                ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION
-            )
-        } else {
-            startForeground(NOTIFICATION_ID, notification)
-        }
-    }
+    /** Swiping the app away ends the drive, so GPS doesn't keep draining the battery. */
+    override fun onTaskRemoved(rootIntent: Intent?) = quit()
 
-    private fun buildNotification(title: String, content: String): Notification {
-        val intent = Intent(this, MainActivity::class.java).apply {
-            flags = Intent.FLAG_ACTIVITY_SINGLE_TOP
-        }
-        val pendingIntent = PendingIntent.getActivity(
-            this, 0, intent,
-            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
-        )
-
-        return NotificationCompat.Builder(this, CHANNEL_ID)
-            .setSmallIcon(android.R.drawable.ic_menu_compass)
-            .setContentTitle(title)
-            .setContentText(content)
-            .setOngoing(true)
-            .setOnlyAlertOnce(true)
-            .setContentIntent(pendingIntent)
-            .setPriority(NotificationCompat.PRIORITY_LOW)
-            .build()
-    }
-
-    private fun updateNotification(speedKmh: Float, closestAlert: CameraProximityAlert?) {
-        val title = "Current Speed: ${speedKmh.toInt()} km/h"
-        val content = if (closestAlert != null && closestAlert.isAhead) {
-            val dist = closestAlert.distanceMeters.toInt()
-            val limit = closestAlert.camera.speedLimit
-            if (closestAlert.isOverspeed) {
-                "⚠️ SLOW DOWN! Camera in ${dist}m (Limit: $limit km/h)"
-            } else {
-                "Camera in ${dist}m (Limit: $limit km/h)"
-            }
-        } else {
-            "Road Clear • Driving within limits"
-        }
-
-        notificationManager.notify(NOTIFICATION_ID, buildNotification(title, content))
+    private fun quit() {
+        session.stop()
+        ServiceCompat.stopForeground(this, ServiceCompat.STOP_FOREGROUND_REMOVE)
+        stopSelf()
     }
 
     override fun onDestroy() {
+        scope.cancel()
         super.onDestroy()
-        locationTracker.cleanup()
-        voiceAlertManager.destroy()
-        serviceScope.cancel()
     }
 
     override fun onBind(intent: Intent?): IBinder? = null
 
+    private fun describe(s: DriveState): Pair<String, String> {
+        val ahead = s.ahead
+        return when {
+            ahead != null -> {
+                val distance = AnnouncementPlanner.spoken(ahead.distanceMeters)
+                (if (ahead.isOverLimit) "Slow down: camera in $distance m" else "Camera in $distance m") to
+                    "Limit ${ahead.camera.speedLimit}. ${ahead.camera.road}"
+            }
+            s.status == DriveStatus.GPS_OFF -> "Location is off" to "Turn it on to get camera alerts"
+            s.status == DriveStatus.SEARCHING -> "Looking for GPS" to "Alerts start once there's a signal"
+            else -> "Watching for speed cameras" to "No camera ahead"
+        }
+    }
+
+    private fun build(title: String, text: String): Notification =
+        NotificationCompat.Builder(this, Notifications.CHANNEL_DRIVE)
+            .setSmallIcon(R.drawable.ic_stat_camera)
+            .setContentTitle(title)
+            .setContentText(text)
+            .setOngoing(true)
+            .setOnlyAlertOnce(true)
+            .setShowWhen(false)
+            .setContentIntent(MainActivity.pendingIntent(this))
+            .addAction(
+                0, "Stop",
+                PendingIntent.getService(
+                    this, 0, Intent(this, LocationTrackingService::class.java).setAction(ACTION_STOP),
+                    PendingIntent.FLAG_IMMUTABLE,
+                ),
+            )
+            .setPriority(NotificationCompat.PRIORITY_LOW)
+            .build()
+
     companion object {
-        const val CHANNEL_ID = "bahrain_speed_camera_channel"
-        const val NOTIFICATION_ID = 1001
+        private const val ACTION_STOP = "stop"
 
         fun start(context: Context) {
-            val intent = Intent(context, LocationTrackingService::class.java)
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-                context.startForegroundService(intent)
-            } else {
-                context.startService(intent)
-            }
+            runCatching { ContextCompat.startForegroundService(context, Intent(context, LocationTrackingService::class.java)) }
         }
 
         fun stop(context: Context) {
-            val intent = Intent(context, LocationTrackingService::class.java)
-            context.stopService(intent)
+            context.stopService(Intent(context, LocationTrackingService::class.java))
         }
     }
 }

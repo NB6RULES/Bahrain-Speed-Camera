@@ -1,113 +1,119 @@
 package com.example.bahrainspeedcamera.engine
 
-import com.example.bahrainspeedcamera.data.AlertLevel
+import com.example.bahrainspeedcamera.data.CameraRepository
 import com.example.bahrainspeedcamera.data.SpeedCamera
-import org.junit.Assert.*
+import com.example.bahrainspeedcamera.location.TestDrive
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
 import org.junit.Test
+import java.io.File
 
 class AlertEngineTest {
+    private val cameras = CameraRepository.parse(File("src/main/assets/cameras.json").readText())
+    private val south = cameras.first { it.code == "CW08-S" }
 
-    @Test
-    fun testDistanceCalculation() {
-        // Known coordinates in Bahrain:
-        // Point A: Shaikh Isa Causeway Camera (26.251301, 50.592755)
-        // Point B: ~500m north-east (26.2550, 50.5963)
-        val dist = AlertEngine.distanceBetween(26.251301, 50.592755, 26.2550, 50.5963)
-        assertTrue("Distance should be around 500m", dist in 450f..600f)
+    /** Drives past [camera] and returns everything that was said, with the distance it was said at. */
+    private fun drive(
+        camera: SpeedCamera, speed: Float, planner: AnnouncementPlanner = AnnouncementPlanner(),
+        list: List<SpeedCamera> = listOf(camera), startMs: Long = 0, start: Int = 600, interval: Int = 150,
+        reverse: Boolean = false, facingOnly: Boolean = true,
+    ): List<Pair<Int, Announcement>> {
+        val path = TestDrive(camera, 1500f, 1500f)
+        val said = mutableListOf<Pair<Int, Announcement>>()
+        val fixes = buildList { while (!path.finished) { add(path.fix(speed)); path.advance(speed, 1f) } }
+        (if (reverse) fixes.reversed().map { it.copy(heading = (it.heading + 180) % 360) } else fixes).forEachIndexed { i, f ->
+            val near = AlertEngine.nearby(f.latitude, f.longitude, f.speedKmh, f.heading, list, facingOnly = facingOnly, rangeMeters = 1300f)
+            planner.next(near, start, interval, startMs + i * 1000L)?.let {
+                said += near.first { n -> n.camera.id == camera.id }.distanceMeters.toInt() to it
+            }
+        }
+        return said
     }
 
-    @Test
-    fun testBearingCalculation() {
-        // Due North
-        val bearingNorth = AlertEngine.bearingTo(26.0, 50.0, 27.0, 50.0)
-        assertEquals(0f, bearingNorth, 1.0f)
-
-        // Due East
-        val bearingEast = AlertEngine.bearingTo(26.0, 50.0, 26.0, 51.0)
-        assertEquals(90f, bearingEast, 2.0f)
-
-        // Due South
-        val bearingSouth = AlertEngine.bearingTo(26.0, 50.0, 25.0, 50.0)
-        assertEquals(180f, bearingSouth, 1.0f)
+    @Test fun distanceAndBearing() {
+        assertEquals(1112f, AlertEngine.distanceBetween(26.0, 50.0, 26.01, 50.0), 2f)
+        assertEquals(0f, AlertEngine.bearingTo(26.0, 50.0, 27.0, 50.0), 0.1f)
+        assertEquals(90f, AlertEngine.bearingTo(26.0, 50.0, 26.0, 50.1), 0.1f)
+        assertEquals(20f, AlertEngine.angleBetween(350f, 10f), 0.01f)
+        assertEquals(180f, AlertEngine.angleBetween(0f, 180f), 0.01f)
     }
 
-    @Test
-    fun testIsCameraAhead() {
-        // Vehicle heading North (0 degrees)
-        // Camera bearing North (5 degrees) -> Ahead
-        assertTrue(AlertEngine.isCameraAhead(0f, 5f, 80f))
-
-        // Camera bearing South (180 degrees) -> Behind
-        assertFalse(AlertEngine.isCameraAhead(0f, 180f, 80f))
-
-        // Stationary or very low speed -> Should consider ahead
-        assertTrue(AlertEngine.isCameraAhead(0f, 180f, 2f))
+    @Test fun parkedCarGetsNoAlert() {
+        val near = AlertEngine.nearby(south.latitude + 0.001, south.longitude, 0f, 180f, listOf(south))
+        assertEquals(1, near.size)
+        assertFalse(near[0].isAhead)
     }
 
-    @Test
-    fun testCriticalOverspeedAlert() {
-        val camera = SpeedCamera(
-            id = 1,
-            name = "100 km/h | CW08-S",
-            road = "Shaikh Isa Causeway",
-            code = "CW08-S",
-            speedLimit = 100,
-            latitude = 26.251301,
-            longitude = 50.592755,
-            description = "Test camera"
-        )
-
-        // User is 150m away, driving towards camera at 115 km/h (overspeed)
-        // Place user 150m North: approx +0.00135 degrees latitude
-        val userLat = 26.251301 + 0.00135
-        val userLon = 50.592755
-
-        // Bearing to camera from north is South (180 degrees)
-        val alerts = AlertEngine.evaluateNearbyCameras(
-            userLat = userLat,
-            userLon = userLon,
-            userSpeedKmh = 115f,
-            userBearing = 180f, // heading south towards camera
-            cameras = listOf(camera)
-        )
-
-        assertEquals(1, alerts.size)
-        val alert = alerts[0]
-        assertTrue("Distance should be around 150m", alert.distanceMeters in 100f..200f)
-        assertTrue("Should be ahead", alert.isAhead)
-        assertTrue("Should be overspeed", alert.isOverspeed)
-        assertEquals(15f, alert.speedDelta, 1.0f)
-        assertEquals(AlertLevel.CRITICAL, alert.alertLevel)
+    @Test fun crossStreetCameraIsNotAhead() {
+        // Camera 300 m due east while driving north.
+        assertFalse(AlertEngine.isAhead(0f, 90f, 300f))
+        assertTrue(AlertEngine.isAhead(0f, 40f, 300f))
     }
 
-    @Test
-    fun testNormalSpeedWarningAlert() {
-        val camera = SpeedCamera(
-            id = 1,
-            name = "100 km/h | CW08-S",
-            road = "Shaikh Isa Causeway",
-            code = "CW08-S",
-            speedLimit = 100,
-            latitude = 26.251301,
-            longitude = 50.592755,
-            description = "Test camera"
-        )
+    @Test fun speedBufferDelaysOverLimit() {
+        val at = { speed: Float, buffer: Int ->
+            AlertEngine.nearby(south.latitude + 0.002, south.longitude, speed, 180f, listOf(south), buffer)[0].isOverLimit
+        }
+        assertTrue(at(101f, 0)); assertFalse(at(105f, 5)); assertTrue(at(106f, 5))
+    }
 
-        // User is 150m away, driving at 85 km/h (safe speed under limit)
-        val userLat = 26.251301 + 0.00135
-        val userLon = 50.592755
+    @Test fun fullDriveSaysEachThingOnceAndInOrder() {
+        val said = drive(south, 90f)
+        assertEquals(Announcement.Approaching(600, 100, false), said.first().second)
+        assertEquals(Announcement.Passed, said.last().second)
+        val countdown = said.map { it.second }.filterIsInstance<Announcement.Countdown>().map { it.meters }
+        assertEquals(countdown.sortedDescending().distinct(), countdown)
+        assertEquals(3, countdown.size)
+        // What is said matches where the car is.
+        said.forEach { (d, a) -> if (a is Announcement.Countdown) assertEquals(d.toFloat(), a.meters.toFloat(), 25f) }
+    }
 
-        val alerts = AlertEngine.evaluateNearbyCameras(
-            userLat = userLat,
-            userLon = userLon,
-            userSpeedKmh = 85f,
-            userBearing = 180f,
-            cameras = listOf(camera)
-        )
+    @Test fun secondTripWarnsAgain() {
+        val planner = AnnouncementPlanner()
+        val first = drive(south, 100f, planner)
+        val second = drive(south, 100f, planner, startMs = 1_000_000)
+        assertEquals(first, second)
+    }
 
-        assertEquals(1, alerts.size)
-        val alert = alerts[0]
-        assertFalse("Should not be overspeed", alert.isOverspeed)
-        assertEquals(AlertLevel.WARNING, alert.alertLevel)
+    @Test fun announcementsLeaveTimeToFinishSpeaking() {
+        val planner = AnnouncementPlanner()
+        val path = TestDrive(south, 1200f, 300f)
+        var last = -10_000L; var hold = 0L; var t = 0L
+        while (!path.finished) {
+            val f = path.fix(130f)
+            planner.next(AlertEngine.nearby(f.latitude, f.longitude, 130f, f.heading, listOf(south), rangeMeters = 1300f), 1000, 50, t)?.let {
+                assertTrue("${t - last} ms after the last one", t - last >= hold)
+                last = t; hold = if (it is Announcement.Approaching) 5000 else 2500
+            }
+            path.advance(130f, 0.5f); t += 500
+        }
+    }
+
+    @Test fun oppositeCarriagewayIsSkippedUnlessAskedFor() {
+        assertTrue(drive(south, 100f, reverse = true).isEmpty())
+        assertTrue(drive(south, 100f, reverse = true, facingOnly = false).isNotEmpty())
+    }
+
+    @Test fun speedingUpAfterTheFirstWarningWarnsAgain() {
+        val planner = AnnouncementPlanner()
+        val say = { north: Double, speed: Float, t: Long ->
+            planner.next(AlertEngine.nearby(south.latitude + north, south.longitude, speed, 180f, listOf(south)), 600, 150, t)
+        }
+        assertEquals(Announcement.Approaching(550, 100, false), say(0.0050, 90f, 0))
+        assertEquals(Announcement.Approaching(500, 100, true), say(0.0045, 115f, 1000))
+        assertNull(say(0.0044, 115f, 2000))
+    }
+
+    @Test fun everyCameraWarnsWhenDrivenPastInItsDirection() {
+        val missed = cameras.filter { c -> drive(c, 80f).none { it.second is Announcement.Approaching } }
+        assertEquals(emptyList<String>(), missed.map { it.code })
+    }
+
+    @Test fun camerasSharingAnApproachStillGetAWarningOnTheWay() {
+        // With every camera loaded, something must be said within the last 700 m of each one.
+        val missed = cameras.filter { c -> drive(c, 80f, list = cameras).none { it.first <= 700 && it.second !is Announcement.Passed } }
+        assertEquals(emptyList<String>(), missed.map { it.code })
     }
 }

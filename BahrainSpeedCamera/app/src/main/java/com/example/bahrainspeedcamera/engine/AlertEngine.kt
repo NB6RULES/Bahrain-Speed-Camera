@@ -1,97 +1,79 @@
 package com.example.bahrainspeedcamera.engine
 
-import android.location.Location
-import com.example.bahrainspeedcamera.data.AlertLevel
-import com.example.bahrainspeedcamera.data.CameraProximityAlert
+import com.example.bahrainspeedcamera.data.NearbyCamera
 import com.example.bahrainspeedcamera.data.SpeedCamera
-import kotlin.math.*
+import kotlin.math.abs
+import kotlin.math.asin
+import kotlin.math.atan2
+import kotlin.math.cos
+import kotlin.math.pow
+import kotlin.math.sin
+import kotlin.math.sqrt
 
 object AlertEngine {
+    const val RADAR_RANGE_M = 1000f
 
-    private const val EARTH_RADIUS_METERS = 6371000.0
+    /** Below this the GPS heading means nothing, so no camera counts as ahead. */
+    const val MOVING_KMH = 10f
 
-    /**
-     * Computes distance in meters between two GPS coordinates using Haversine formula.
-     */
+    private const val EARTH_RADIUS_M = 6371000.0
+
     fun distanceBetween(lat1: Double, lon1: Double, lat2: Double, lon2: Double): Float {
         val dLat = Math.toRadians(lat2 - lat1)
         val dLon = Math.toRadians(lon2 - lon1)
         val a = sin(dLat / 2).pow(2) +
-                cos(Math.toRadians(lat1)) * cos(Math.toRadians(lat2)) * sin(dLon / 2).pow(2)
-        val c = 2 * atan2(sqrt(a), sqrt(1 - a))
-        return (EARTH_RADIUS_METERS * c).toFloat()
+            cos(Math.toRadians(lat1)) * cos(Math.toRadians(lat2)) * sin(dLon / 2).pow(2)
+        return (2 * EARTH_RADIUS_M * asin(sqrt(a.coerceIn(0.0, 1.0)))).toFloat()
     }
 
-    /**
-     * Computes initial bearing from (lat1, lon1) towards (lat2, lon2) in degrees [0, 360).
-     */
+    /** Initial bearing in degrees, 0 to 360. */
     fun bearingTo(lat1: Double, lon1: Double, lat2: Double, lon2: Double): Float {
-        val lat1Rad = Math.toRadians(lat1)
-        val lat2Rad = Math.toRadians(lat2)
-        val dLonRad = Math.toRadians(lon2 - lon1)
-
-        val y = sin(dLonRad) * cos(lat2Rad)
-        val x = cos(lat1Rad) * sin(lat2Rad) - sin(lat1Rad) * cos(lat2Rad) * cos(dLonRad)
-        val degrees = Math.toDegrees(atan2(y, x))
-        return ((degrees + 360) % 360).toFloat()
+        val p1 = Math.toRadians(lat1)
+        val p2 = Math.toRadians(lat2)
+        val dLon = Math.toRadians(lon2 - lon1)
+        val y = sin(dLon) * cos(p2)
+        val x = cos(p1) * sin(p2) - sin(p1) * cos(p2) * cos(dLon)
+        return ((Math.toDegrees(atan2(y, x)) + 360) % 360).toFloat()
     }
 
-    /**
-     * Checks if camera is in front of the vehicle heading.
-     * If user speed is low (< 7 km/h) or bearing is unknown, default to true.
-     */
-    fun isCameraAhead(userBearing: Float, bearingToCamera: Float, userSpeedKmh: Float): Boolean {
-        if (userSpeedKmh < 7f) return true
-        val diff = abs(((bearingToCamera - userBearing + 180 + 360) % 360) - 180)
-        return diff <= 85f // Within an 85-degree cone of the heading
-    }
+    /** Smallest angle between two headings, 0 to 180. */
+    fun angleBetween(a: Float, b: Float): Float = abs(((b - a + 540f) % 360f) - 180f)
 
     /**
-     * Analyzes all cameras against the current user position and speed.
-     * Returns a list of nearby camera alerts sorted by distance.
+     * A camera is ahead when it's within 50 degrees of the heading. Close to it the angle opens up,
+     * because a camera beside the road swings sideways just before you pass it.
      */
-    fun evaluateNearbyCameras(
-        userLat: Double,
-        userLon: Double,
-        userSpeedKmh: Float,
-        userBearing: Float,
+    fun isAhead(heading: Float, bearingToCamera: Float, distanceMeters: Float): Boolean {
+        val limit = if (distanceMeters < 120f) 80f else 50f
+        return angleBetween(heading, bearingToCamera) <= limit
+    }
+
+    /** True when the camera clearly watches traffic going the other way. Unknown directions are never skipped. */
+    fun watchesOtherDirection(camera: SpeedCamera, heading: Float): Boolean =
+        camera.facing?.let { angleBetween(heading, it) > 115f } ?: false
+
+    /** Cameras in range, nearest first. */
+    fun nearby(
+        latitude: Double,
+        longitude: Double,
+        speedKmh: Float,
+        heading: Float,
         cameras: List<SpeedCamera>,
-        maxRadiusMeters: Float = 1000f
-    ): List<CameraProximityAlert> {
-        val alerts = mutableListOf<CameraProximityAlert>()
-
-        for (camera in cameras) {
-            val dist = distanceBetween(userLat, userLon, camera.latitude, camera.longitude)
-            if (dist <= maxRadiusMeters) {
-                val bearing = bearingTo(userLat, userLon, camera.latitude, camera.longitude)
-                val ahead = isCameraAhead(userBearing, bearing, userSpeedKmh)
-
-                val speedDelta = userSpeedKmh - camera.speedLimit
-                val isOverspeed = speedDelta > 0f
-
-                val alertLevel = when {
-                    !ahead -> AlertLevel.NONE
-                    dist <= 200f -> if (isOverspeed) AlertLevel.CRITICAL else AlertLevel.WARNING
-                    dist <= 400f -> if (isOverspeed) AlertLevel.WARNING else AlertLevel.AWARENESS
-                    dist <= 600f -> AlertLevel.AWARENESS
-                    else -> AlertLevel.NONE
-                }
-
-                alerts.add(
-                    CameraProximityAlert(
-                        camera = camera,
-                        distanceMeters = dist,
-                        bearingToCamera = bearing,
-                        isAhead = ahead,
-                        isOverspeed = isOverspeed,
-                        speedDelta = speedDelta,
-                        alertLevel = alertLevel
-                    )
-                )
-            }
-        }
-
-        // Sort by distance ascending
-        return alerts.sortedBy { it.distanceMeters }
-    }
+        overspeedBufferKmh: Int = 0,
+        facingOnly: Boolean = true,
+        rangeMeters: Float = RADAR_RANGE_M,
+    ): List<NearbyCamera> = cameras.mapNotNull { camera ->
+        val distance = distanceBetween(latitude, longitude, camera.latitude, camera.longitude)
+        if (distance > rangeMeters) return@mapNotNull null
+        val bearing = bearingTo(latitude, longitude, camera.latitude, camera.longitude)
+        NearbyCamera(
+            camera = camera,
+            distanceMeters = distance,
+            bearing = bearing,
+            isAhead = speedKmh >= MOVING_KMH &&
+                isAhead(heading, bearing, distance) &&
+                !(facingOnly && watchesOtherDirection(camera, heading)),
+            isOverLimit = speedKmh > camera.speedLimit + overspeedBufferKmh,
+        )
+    }.sortedBy { it.distanceMeters }
 }
