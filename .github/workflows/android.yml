@@ -27,7 +27,7 @@ jobs:
           cp app/build/outputs/apk/release/app-release.apk ../BahrainSpeedCamera.apk
       - name: Build an older copy for the self-update check
         run: |
-          ./gradlew assembleRelease -PappVersionCode=3 -PappVersionName=1.1.9
+          ./gradlew assembleRelease -PappVersionCode=2 -PappVersionName=1.0.9
           cp app/build/outputs/apk/release/app-release.apk ../older.apk
       - uses: actions/upload-artifact@v4
         if: success()
@@ -59,6 +59,8 @@ jobs:
           arch: x86_64
           profile: pixel_6
           disable-animations: true
+          # The runner points api.github.com at itself, which the emulator would inherit.
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -dns-server 8.8.8.8
           script: python3 tools/device_check.py
         env:
           GH_TOKEN: ${{ github.token }}

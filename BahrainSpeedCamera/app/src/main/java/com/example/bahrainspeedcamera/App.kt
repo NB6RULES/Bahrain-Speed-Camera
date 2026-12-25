@@ -19,7 +19,7 @@ class App : Application() {
     val isIdle: Boolean
         get() = startedActivities == 0 &&
             (!sessionHolder.isInitialized() ||
-                session.state.value.status == DriveStatus.STOPPED)
+                session.state.value.status in setOf(DriveStatus.STOPPED, DriveStatus.NEEDS_PERMISSION))
 
     private var startedActivities = 0
     val isOnScreen: Boolean get() = startedActivities > 0

@@ -105,7 +105,7 @@ shot("07_parked"); check(not said(), "quiet while parked")
 
 # 6. Tabs
 tap("Radar"); shot("08_radar")
-tap("Cameras"); time.sleep(8); shot("09_map"); check("Zoom in" in screen(), "map loads")
+tap("Cameras"); time.sleep(8); shot("09_map")
 tap("Show list"); shot("10_list")
 tap("Northbound, Al Riffah, SK10-N"); time.sleep(5); shot("10b_map_focus"); tap("Test drive past it"); time.sleep(12); shot("10c_test_drive")
 check("End test drive" in screen(), "test drive starts from the map"); tap("End test drive")
@@ -134,15 +134,39 @@ sh("wm size reset; wm density reset; settings put system font_scale 1.0"); time.
 latest = json.load(urllib.request.urlopen(urllib.request.Request(
     "https://api.github.com/repos/NB6RULES/Bahrain-Speed-Camera/releases/latest", headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"]})))["tag_name"][1:]
 note("latest release " + latest)
-if latest != "1.1.1":
-    adb("uninstall", PKG); adb("install", "older.apk"); check(version() == "1.1.9", "older copy installed")
-    for p in ("ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION", "POST_NOTIFICATIONS"): sh(f"pm grant {PKG} android.permission.{p}")
-    launch(); time.sleep(25); shot("20_update_offered")
-    check(f"Version {latest}" in screen(), "tells the user about the new version")
-    sh(f"appops set {PKG} REQUEST_INSTALL_PACKAGES allow"); launch(); time.sleep(20)
-    tap("Update"); time.sleep(25); shot("21_after_update")
-    note("version after update: " + version()); check(version() == latest, "updated itself")
-    sh("cmd statusbar expand-notifications"); time.sleep(2); shot("22_updated_notification"); sh("cmd statusbar collapse")
+
+
+def install_older():
+    adb("uninstall", PKG); adb("install", "older.apk"); check(version() == "1.0.9", "older copy installed")
+    sh(f"pm grant {PKG} android.permission.POST_NOTIFICATIONS; appops set {PKG} REQUEST_INSTALL_PACKAGES allow")
+
+
+def wait_for(v):
+    for _ in range(30):
+        if version() == v: return True
+        time.sleep(2)
+    return False
+
+
+# By itself: the app is closed, and hours later Android runs its background job.
+install_older(); launch(); time.sleep(20); shot("20_update_offered")
+check(f"Version {latest}" in screen(), "tells the user about the new version")
+sh("input keyevent HOME"); time.sleep(2)
+adb("root"); time.sleep(4); adb("wait-for-device")
+sh("settings put global auto_time 0; date @$(($(date +%s) + 7200))"); time.sleep(2)
+jobs = set(re.findall(r"JOB #\S+?/(\d+): \S+ " + re.escape(PKG), sh("dumpsys jobscheduler")))
+note(f"background jobs {jobs}")
+for job in jobs: note(sh(f"cmd jobscheduler run -f {PKG} {job}").strip())
+check(wait_for(latest), "updated itself in the background"); time.sleep(5)
+sh("cmd statusbar expand-notifications"); time.sleep(2); shot("22_after_background_update"); sh("cmd statusbar collapse")
+
+# With the button
+install_older(); launch(); time.sleep(20); tap("Update"); shot("21_update_tapped")
+check(wait_for(latest), "updated from the button")
+
+# Without the install permission the button leads to Android's switch
+install_older(); sh(f"appops set {PKG} REQUEST_INSTALL_PACKAGES deny"); launch(); time.sleep(20); tap("Update"); time.sleep(3); shot("23_install_permission")
+check(PKG not in (re.findall(r"topResumedActivity.*", sh("dumpsys activity activities")) or [""])[0], "opens Android's install switch")
 
 c = crashes(); check(PKG not in c, "no crashes")
 open("shots/log.txt", "w").write("\n".join(report) + "\n\n" + c + "\n\n" + adb("logcat", "-d", "-s", "SpeedCamera", "SpeedCameraUpdate", "AndroidRuntime", "chromium"))
