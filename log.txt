@@ -1,0 +1,71 @@
+PASS 1.1.1 installed
+PASS installs over 1.1.1
+now 1.2.0
+PASS asks for location
+PASS says nothing without a position
+Spoken: Slow down! Speed camera in 600 meters. Limit 120. / Slow down! 400 meters. / Slow down! 200 meters. / Camera passed.
+PASS warns about the limit when too fast
+PASS says the camera was passed
+PASS no doubled alerts
+Second pass: Speed camera in 600 meters. Limit 120. / 400 meters. / 250 meters. / 80 meters. / Camera passed.
+PASS warns on the second pass
+PASS quiet while parked
+PASS test drive starts from the map
+PASS update check works
+PASS back returns to Drive
+PASS alerts in the background
+latest release 1.1.1
+PASS older copy installed
+PASS tells the user about the new version
+JOB androidx.work.systemjobscheduler:u0a193/0: 6870f7c @androidx.work.systemjobscheduler@com.example.bahrainspeedcamera/androidx.work.impl.background.systemjob.SystemJobService
+Running job [FORCED]
+PASS updated itself in the background
+PASS older copy installed
+PASS updated from the button
+PASS older copy installed
+PASS opens Android's install switch
+PASS no crashes
+
+
+
+--------- beginning of main
+12-25 20:07:35.529  4076  4076 I SpeedCamera: Say: Slow down! Speed camera in 550 meters. Limit 120.
+12-25 20:07:40.528  4076  4076 I SpeedCamera: Say: Slow down! 400 meters.
+12-25 20:07:45.529  4076  4076 I SpeedCamera: Say: Slow down! 250 meters.
+12-25 20:07:50.530  4076  4076 I SpeedCamera: Say: Slow down! 70 meters.
+12-25 20:07:53.528  4076  4076 I SpeedCamera: Say: Camera passed.
+12-25 20:08:05.116  4076  4076 I SpeedCamera: Say: Slow down! Speed camera in 100 meters. Limit 120.
+12-25 20:08:08.126  4076  4076 I SpeedCamera: Say: Slow down! Speed camera in 600 meters. Limit 120.
+12-25 20:08:13.143  4076  4076 I SpeedCamera: Say: Slow down! 400 meters.
+12-25 20:08:15.493  6751  6751 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 20:08:15.497  6751  6751 I AndroidRuntime: Using default boot image
+12-25 20:08:15.497  6751  6751 I AndroidRuntime: Leaving lock profiling enabled
+12-25 20:08:15.580  6751  6751 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 20:08:16.652  6751  6751 D AndroidRuntime: Shutting down VM
+12-25 20:08:19.408  6781  6781 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 20:08:19.413  6781  6781 I AndroidRuntime: Using default boot image
+12-25 20:08:19.413  6781  6781 I AndroidRuntime: Leaving lock profiling enabled
+12-25 20:08:19.499  6781  6781 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 20:08:20.539  6781  6781 D AndroidRuntime: Shutting down VM
+12-25 20:08:30.312  4076  4076 I SpeedCamera: Say: Slow down! Speed camera in 600 meters. Limit 120.
+12-25 20:08:35.330  4076  4076 I SpeedCamera: Say: Slow down! 400 meters.
+12-25 20:08:37.579  6886  6886 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 20:08:37.582  6886  6886 I AndroidRuntime: Using default boot image
+12-25 20:08:37.582  6886  6886 I AndroidRuntime: Leaving lock profiling enabled
+12-25 20:08:37.661  6886  6886 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 20:08:38.706  6886  6886 D AndroidRuntime: Shutting down VM
+12-25 20:09:13.888  7173  7173 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 20:09:13.892  7173  7173 I AndroidRuntime: Using default boot image
+12-25 20:09:13.892  7173  7173 I AndroidRuntime: Leaving lock profiling enabled
+12-25 20:09:14.067  7173  7173 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 20:09:15.169  7173  7173 D AndroidRuntime: Shutting down VM
+12-25 22:10:02.565  7477  7477 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-25 22:10:02.570  7477  7477 I AndroidRuntime: Using default boot image
+12-25 22:10:02.570  7477  7477 I AndroidRuntime: Leaving lock profiling enabled
+12-25 22:10:02.659  7477  7477 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 22:10:03.737  7477  7477 D AndroidRuntime: Shutting down VM
+12-25 22:10:35.623  7810  7810 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-25 22:10:35.627  7810  7810 I AndroidRuntime: Using default boot image
+12-25 22:10:35.627  7810  7810 I AndroidRuntime: Leaving lock profiling enabled
+12-25 22:10:35.704  7810  7810 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 22:10:36.742  7810  7810 D AndroidRuntime: Shutting down VM

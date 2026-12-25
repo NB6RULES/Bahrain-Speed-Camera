@@ -1,0 +1,24 @@
+--------- beginning of main
+12-25 20:03:50.710 W/chromium( 1832): [1225/200350.710695:WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-25 20:04:57.502 I/SpeedCamera( 4076): Say: Slow down! Speed camera in 600 meters. Limit 120.
+12-25 20:05:02.503 I/SpeedCamera( 4076): Say: Slow down! 400 meters.
+12-25 20:05:07.497 I/SpeedCamera( 4076): Say: Slow down! 200 meters.
+12-25 20:05:14.497 I/SpeedCamera( 4076): Say: Camera passed.
+12-25 20:05:40.111 I/SpeedCamera( 4076): Say: Speed camera in 600 meters. Limit 120.
+12-25 20:05:46.136 I/SpeedCamera( 4076): Say: 400 meters.
+12-25 20:05:52.158 I/SpeedCamera( 4076): Say: 250 meters.
+12-25 20:05:58.174 I/SpeedCamera( 4076): Say: 80 meters.
+12-25 20:06:02.185 I/SpeedCamera( 4076): Say: Camera passed.
+12-25 20:06:56.178 I/SpeedCamera( 4076): Say: Slow down! Speed camera in 600 meters. Limit 120.
+12-25 20:07:01.185 I/SpeedCamera( 4076): Say: Slow down! 400 meters.
+12-25 20:07:05.198 I/SpeedCamera( 4076): Say: Slow down! 250 meters.
+12-25 20:07:35.529 I/SpeedCamera( 4076): Say: Slow down! Speed camera in 550 meters. Limit 120.
+12-25 20:07:40.528 I/SpeedCamera( 4076): Say: Slow down! 400 meters.
+12-25 20:07:45.529 I/SpeedCamera( 4076): Say: Slow down! 250 meters.
+12-25 20:07:50.530 I/SpeedCamera( 4076): Say: Slow down! 70 meters.
+12-25 20:07:53.528 I/SpeedCamera( 4076): Say: Camera passed.
+12-25 20:08:05.116 I/SpeedCamera( 4076): Say: Slow down! Speed camera in 100 meters. Limit 120.
+12-25 20:08:08.126 I/SpeedCamera( 4076): Say: Slow down! Speed camera in 600 meters. Limit 120.
+12-25 20:08:13.143 I/SpeedCamera( 4076): Say: Slow down! 400 meters.
+12-25 20:08:30.312 I/SpeedCamera( 4076): Say: Slow down! Speed camera in 600 meters. Limit 120.
+12-25 20:08:35.330 I/SpeedCamera( 4076): Say: Slow down! 400 meters.
