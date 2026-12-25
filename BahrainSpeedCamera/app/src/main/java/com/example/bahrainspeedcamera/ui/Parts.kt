@@ -47,9 +47,9 @@ import java.util.Locale
 
 /** Round speed-limit sign. The number scales with the sign, not with the phone's font size. */
 @Composable
-fun LimitSign(limit: Int, size: Dp, modifier: Modifier = Modifier) {
+fun LimitSign(limit: Int, size: Dp, modifier: Modifier = Modifier, outlined: Boolean = false) {
     Box(
-        modifier.size(size).clip(CircleShape).background(Color.White).border(size * 0.11f, Sign.Red, CircleShape)
+        modifier.size(size).clip(CircleShape).background(Color.White).padding(if (outlined) 3.dp else 0.dp).border(size * 0.11f, Sign.Red, CircleShape)
             .clearAndSetSemantics { contentDescription = "Limit $limit" },
         contentAlignment = Alignment.Center,
     ) {
@@ -135,4 +135,5 @@ fun ButtonRow(content: @Composable () -> Unit) =
     Row(Modifier.padding(top = 12.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) { content() }
 
 fun distanceText(meters: Float): String =
-    if (meters < 995f) "${AnnouncementPlanner.spoken(meters).coerceAtMost(950)} m" else String.format(Locale.US, "%.1f km", meters / 1000f)
+    if (meters < 995f) "${AnnouncementPlanner.spoken(meters).coerceAtMost(950)} m"
+    else String.format(Locale.US, if (meters < 10000f) "%.1f km" else "%,.0f km", meters / 1000f)

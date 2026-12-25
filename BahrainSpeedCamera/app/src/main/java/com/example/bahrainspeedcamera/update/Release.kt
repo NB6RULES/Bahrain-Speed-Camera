@@ -28,6 +28,11 @@ data class Release(
             )
         }
 
+        fun fromPageAddress(address: String, repo: String): Release? {
+            val tag = address.substringAfter("/releases/tag/", "").takeIf { it.isNotEmpty() } ?: return null
+            return Release(tag.removePrefix("v"), "", "$repo/releases/download/$tag/BahrainSpeedCamera.apk", -1, null)
+        }
+
         /** Release notes are Markdown; the app shows them as plain lines. */
         fun plainText(markdown: String): String = markdown.lines()
             .map { it.trim().replace(Regex("^#+\\s*"), "").replace(Regex("^[-*]\\s+"), "• ").replace("**", "").replace("`", "") }

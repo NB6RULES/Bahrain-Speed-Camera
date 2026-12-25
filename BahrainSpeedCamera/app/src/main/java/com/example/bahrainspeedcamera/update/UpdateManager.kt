@@ -175,8 +175,21 @@ class UpdateManager(private val app: App, private val settings: SettingsManager)
             when (val code = conn.responseCode) {
                 200 -> Release.parse(conn.inputStream.bufferedReader().use { it.readText() })
                 404 -> null
+                // GitHub limits checks per internet address, and mobile networks share one between many phones.
+                403, 429 -> latestFromWebsite()
                 else -> throw IOException("GitHub answered $code")
             }
+        } finally {
+            conn.disconnect()
+        }
+    }
+
+    /** The website's "latest" link redirects to the newest release's page, whose address ends in the version. */
+    private fun latestFromWebsite(): Release? {
+        val conn = open("$REPO_URL/releases/latest", "text/html").apply { instanceFollowRedirects = false }
+        try {
+            conn.responseCode
+            return Release.fromPageAddress(conn.getHeaderField("Location") ?: throw IOException("GitHub gave no release address"), REPO_URL)
         } finally {
             conn.disconnect()
         }

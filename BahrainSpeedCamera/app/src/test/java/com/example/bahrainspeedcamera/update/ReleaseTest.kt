@@ -25,6 +25,13 @@ class ReleaseTest {
         assertEquals(Release("1.3.0", "New\n• Faster GPS", "https://e/a.apk", 42, "abcd"), r)
     }
 
+    @Test fun readsTheVersionFromTheWebsite() {
+        val r = Release.fromPageAddress("https://github.com/a/b/releases/tag/v1.3.0", "https://github.com/a/b")!!
+        assertEquals("1.3.0", r.version)
+        assertEquals("https://github.com/a/b/releases/download/v1.3.0/BahrainSpeedCamera.apk", r.apkUrl)
+        assertNull(Release.fromPageAddress("https://github.com/a/b/releases", "https://github.com/a/b"))
+    }
+
     @Test fun releaseWithoutApkIsIgnored() {
         assertNull(Release.parse("""{"tag_name":"v1.3.0","body":null,"assets":[]}"""))
     }

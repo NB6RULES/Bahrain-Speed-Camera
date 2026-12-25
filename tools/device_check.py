@@ -63,6 +63,9 @@ def drive(cam, speed, start, end, heading_north=1, hook=None):
 cams = {c["code"]: c for c in json.load(open("cameras.json"))}
 new = sys.argv[1] if len(sys.argv) > 1 else "BahrainSpeedCamera.apk"
 
+full = open("shots/full.log", "w")
+subprocess.Popen(["adb", "logcat", "-v", "time", "-s", "SpeedCamera", "SpeedCameraUpdate", "chromium"], stdout=full)
+
 # 1. Upgrade over the version people have now
 urllib.request.urlretrieve("https://github.com/NB6RULES/Bahrain-Speed-Camera/releases/download/v1.1.1/BahrainSpeedCamera.apk", "v111.apk")
 adb("install", "v111.apk"); check(version() == "1.1.1", "1.1.1 installed")
@@ -102,12 +105,15 @@ shot("07_parked"); check(not said(), "quiet while parked")
 
 # 6. Tabs
 tap("Radar"); shot("08_radar")
-tap("Cameras"); time.sleep(6); shot("09_map")
+tap("Cameras"); time.sleep(8); shot("09_map"); check("Zoom in" in screen(), "map loads")
 tap("Show list"); shot("10_list")
+tap("Northbound, Al Riffah, SK10-N"); time.sleep(5); shot("10b_map_focus"); tap("Test drive past it"); time.sleep(12); shot("10c_test_drive")
+check("End test drive" in screen(), "test drive starts from the map"); tap("End test drive")
 tap("Settings"); shot("11_settings")
 sh("input swipe 500 1900 500 500 300"); time.sleep(1); shot("12_settings2")
 sh("input swipe 500 1900 500 300 300"); time.sleep(1); shot("13_settings3")
 sh("input swipe 500 1900 500 300 300"); time.sleep(1); shot("14_settings4")
+check("You have the latest version" in screen(), "update check works")
 sh("input keyevent BACK"); time.sleep(1); check("GPS ready" in screen() or "Looking for GPS" in screen(), "back returns to Drive")
 
 # 7. Background alerts with another app open

@@ -106,7 +106,7 @@ fun DriveScreen(
                 }
             }
         } else {
-            val dialHeight = (maxHeight * 0.52f).coerceIn(220.dp, 380.dp)
+            val dialHeight = minOf(maxHeight * 0.44f, (maxWidth - 40.dp) * 0.88f).coerceIn(200.dp, 380.dp)
             Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp)) {
                 StatusRow(state, settings, onToggleVoice)
                 dial(Modifier.fillMaxWidth().height(dialHeight))
@@ -234,7 +234,7 @@ private fun AheadContent(ahead: NearbyCamera, over: Boolean, speed: Float, start
                 Text(if (over) "Slow down" else "Camera ahead", style = MaterialTheme.typography.titleLarge)
                 Text(distanceText(ahead.distanceMeters), style = NumberStyle, fontSize = 44.dp.asSp(), lineHeight = 48.dp.asSp(), softWrap = false)
             }
-            LimitSign(ahead.camera.speedLimit, 84.dp)
+            LimitSign(ahead.camera.speedLimit, 84.dp, outlined = over)
         }
         Spacer(Modifier.height(6.dp))
         Text(ahead.camera.road, style = MaterialTheme.typography.bodyLarge, maxLines = 2, overflow = TextOverflow.Ellipsis)

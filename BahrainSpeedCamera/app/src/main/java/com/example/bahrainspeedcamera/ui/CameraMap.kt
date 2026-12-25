@@ -4,6 +4,7 @@ import android.annotation.SuppressLint
 import android.content.Intent
 import android.os.Handler
 import android.os.Looper
+import android.view.ViewGroup
 import android.webkit.JavascriptInterface
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
@@ -95,6 +96,8 @@ fun CameraMap(
     AndroidView(
         factory = { context ->
             WebView(context).apply {
+                // Without this the page gets a height of zero and stays blank.
+                layoutParams = ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
                 setBackgroundColor(0xFF08132B.toInt())
                 settings.javaScriptEnabled = true
                 settings.allowFileAccess = false
