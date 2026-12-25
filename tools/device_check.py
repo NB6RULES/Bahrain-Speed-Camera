@@ -154,9 +154,10 @@ check(f"Version {latest}" in screen(), "tells the user about the new version")
 sh("input keyevent HOME"); time.sleep(2)
 adb("root"); time.sleep(4); adb("wait-for-device")
 sh("settings put global auto_time 0; date @$(($(date +%s) + 7200))"); time.sleep(2)
-jobs = set(re.findall(r"JOB #\S+?/(\d+): \S+ " + re.escape(PKG), sh("dumpsys jobscheduler")))
-note(f"background jobs {jobs}")
-for job in jobs: note(sh(f"cmd jobscheduler run -f {PKG} {job}").strip())
+lines = [l.strip() for l in sh("dumpsys jobscheduler").splitlines() if "JOB " in l and PKG in l]
+for l in set(lines): note(l)
+for job in {re.search(r"#u\w+/(\d+)", l).group(1) for l in lines if re.search(r"#u\w+/(\d+)", l)}:
+    note(sh(f"cmd jobscheduler run -f -n androidx.work.systemjobscheduler {PKG} {job} 2>&1").strip())
 check(wait_for(latest), "updated itself in the background"); time.sleep(5)
 sh("cmd statusbar expand-notifications"); time.sleep(2); shot("22_after_background_update"); sh("cmd statusbar collapse")
 
