@@ -1,83 +1,62 @@
 package com.example.bahrainspeedcamera.data
 
 import android.content.Context
-import android.content.SharedPreferences
+import androidx.core.content.edit
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
-import kotlinx.coroutines.flow.asStateFlow
 import java.util.Locale
 
-enum class VoiceLanguage(val code: String, val displayName: String, val locale: Locale) {
-    ENGLISH("en", "English", Locale.US),
-    ARABIC("ar", "العربية (Arabic)", Locale("ar")),
-    HINDI("hi", "हिन्दी (Hindi)", Locale("hi", "IN"))
+enum class VoiceLanguage(val code: String, val displayName: String, val englishName: String, val locale: Locale) {
+    ENGLISH("en", "English", "English", Locale.US),
+    ARABIC("ar", "العربية", "Arabic", Locale("ar")),
+    HINDI("hi", "हिन्दी", "Hindi", Locale("hi", "IN")),
 }
 
 data class AppSettings(
     val language: VoiceLanguage = VoiceLanguage.ENGLISH,
     val startDistanceMeters: Int = 600,
-    val intervalMeters: Int = 75,
+    val intervalMeters: Int = 150,
     val overspeedBufferKmh: Int = 0,
+    val facingOnly: Boolean = true,
     val voiceEnabled: Boolean = true,
     val soundEnabled: Boolean = true,
     val vibrateEnabled: Boolean = true,
-    val appVersion: String = "1.1.1 (Build 3)"
+    val autoUpdate: Boolean = true,
 )
 
 class SettingsManager(context: Context) {
-    private val prefs: SharedPreferences =
-        context.getSharedPreferences("bahrain_speed_prefs", Context.MODE_PRIVATE)
+    private val prefs = context.getSharedPreferences("bahrain_speed_prefs", Context.MODE_PRIVATE)
+    private val _settings = MutableStateFlow(load())
+    val settings: StateFlow<AppSettings> = _settings
 
-    private val _settings = MutableStateFlow(loadSettings())
-    val settings: StateFlow<AppSettings> = _settings.asStateFlow()
-
-    private fun loadSettings(): AppSettings {
-        val langCode = prefs.getString("lang_code", VoiceLanguage.ENGLISH.code) ?: VoiceLanguage.ENGLISH.code
-        val lang = VoiceLanguage.values().firstOrNull { it.code == langCode } ?: VoiceLanguage.ENGLISH
-
+    private fun load(): AppSettings {
+        val d = AppSettings()
         return AppSettings(
-            language = lang,
-            startDistanceMeters = prefs.getInt("start_distance", 600),
-            intervalMeters = prefs.getInt("interval_meters", 75),
-            overspeedBufferKmh = prefs.getInt("overspeed_buffer", 0),
-            voiceEnabled = prefs.getBoolean("voice_enabled", true),
-            soundEnabled = prefs.getBoolean("sound_enabled", true),
-            vibrateEnabled = prefs.getBoolean("vibrate_enabled", true)
+            language = VoiceLanguage.entries.firstOrNull { it.code == prefs.getString("lang_code", null) } ?: d.language,
+            startDistanceMeters = prefs.getInt("start_distance", d.startDistanceMeters),
+            intervalMeters = prefs.getInt("interval_meters", d.intervalMeters),
+            overspeedBufferKmh = prefs.getInt("overspeed_buffer", d.overspeedBufferKmh),
+            facingOnly = prefs.getBoolean("facing_only", d.facingOnly),
+            voiceEnabled = prefs.getBoolean("voice_enabled", d.voiceEnabled),
+            soundEnabled = prefs.getBoolean("sound_enabled", d.soundEnabled),
+            vibrateEnabled = prefs.getBoolean("vibrate_enabled", d.vibrateEnabled),
+            autoUpdate = prefs.getBoolean("auto_update", d.autoUpdate),
         )
     }
 
-    fun setLanguage(language: VoiceLanguage) {
-        prefs.edit().putString("lang_code", language.code).apply()
-        _settings.value = _settings.value.copy(language = language)
-    }
-
-    fun setStartDistance(meters: Int) {
-        prefs.edit().putInt("start_distance", meters).apply()
-        _settings.value = _settings.value.copy(startDistanceMeters = meters)
-    }
-
-    fun setIntervalMeters(meters: Int) {
-        prefs.edit().putInt("interval_meters", meters).apply()
-        _settings.value = _settings.value.copy(intervalMeters = meters)
-    }
-
-    fun setOverspeedBuffer(bufferKmh: Int) {
-        prefs.edit().putInt("overspeed_buffer", bufferKmh).apply()
-        _settings.value = _settings.value.copy(overspeedBufferKmh = bufferKmh)
-    }
-
-    fun setVoiceEnabled(enabled: Boolean) {
-        prefs.edit().putBoolean("voice_enabled", enabled).apply()
-        _settings.value = _settings.value.copy(voiceEnabled = enabled)
-    }
-
-    fun setSoundEnabled(enabled: Boolean) {
-        prefs.edit().putBoolean("sound_enabled", enabled).apply()
-        _settings.value = _settings.value.copy(soundEnabled = enabled)
-    }
-
-    fun setVibrateEnabled(enabled: Boolean) {
-        prefs.edit().putBoolean("vibrate_enabled", enabled).apply()
-        _settings.value = _settings.value.copy(vibrateEnabled = enabled)
+    fun update(change: (AppSettings) -> AppSettings) {
+        val s = change(_settings.value)
+        _settings.value = s
+        prefs.edit {
+            putString("lang_code", s.language.code)
+            putInt("start_distance", s.startDistanceMeters)
+            putInt("interval_meters", s.intervalMeters)
+            putInt("overspeed_buffer", s.overspeedBufferKmh)
+            putBoolean("facing_only", s.facingOnly)
+            putBoolean("voice_enabled", s.voiceEnabled)
+            putBoolean("sound_enabled", s.soundEnabled)
+            putBoolean("vibrate_enabled", s.vibrateEnabled)
+            putBoolean("auto_update", s.autoUpdate)
+        }
     }
 }

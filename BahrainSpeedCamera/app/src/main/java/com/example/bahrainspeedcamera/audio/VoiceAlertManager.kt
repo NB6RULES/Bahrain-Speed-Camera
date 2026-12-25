@@ -1,6 +1,8 @@
 package com.example.bahrainspeedcamera.audio
 
 import android.content.Context
+import android.media.AudioAttributes
+import android.media.AudioFocusRequest
 import android.media.AudioManager
 import android.media.ToneGenerator
 import android.os.Build
@@ -8,233 +10,148 @@ import android.os.VibrationEffect
 import android.os.Vibrator
 import android.os.VibratorManager
 import android.speech.tts.TextToSpeech
+import android.speech.tts.UtteranceProgressListener
+import android.util.Log
 import com.example.bahrainspeedcamera.data.AppSettings
-import com.example.bahrainspeedcamera.data.CameraProximityAlert
 import com.example.bahrainspeedcamera.data.VoiceLanguage
-import java.util.Locale
-import java.util.concurrent.ConcurrentHashMap
+import com.example.bahrainspeedcamera.engine.Announcement
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
 
-class VoiceAlertManager(private val context: Context) : TextToSpeech.OnInitListener {
+enum class VoiceStatus { STARTING, READY, LANGUAGE_MISSING, UNAVAILABLE }
 
-    private var tts: TextToSpeech? = null
-    private var isTtsReady = false
-    private var toneGenerator: ToneGenerator? = null
-    private val vibrator: Vibrator?
+/** Plays an announcement: tone, vibration, then speech over ducked music. */
+class VoiceAlertManager(context: Context) {
+    private val app = context.applicationContext
+    private val audio = app.getSystemService(Context.AUDIO_SERVICE) as AudioManager
 
-    var currentSettings: AppSettings = AppSettings()
-        set(value) {
-            field = value
-            applyLanguage(value.language)
-        }
+    private val _status = MutableStateFlow(VoiceStatus.STARTING)
+    /** LANGUAGE_MISSING means the phone has no voice for the chosen language, so alerts use English. */
+    val status: StateFlow<VoiceStatus> = _status
 
-    // Track announced interval steps for each camera: camId -> Set of interval steps announced
-    private val cameraAnnouncedIntervals = ConcurrentHashMap<Int, MutableSet<Int>>()
-    private val cameraMinDistance = ConcurrentHashMap<Int, Float>()
+    private var language = VoiceLanguage.ENGLISH
+    private var spokenLanguage = VoiceLanguage.ENGLISH
+    private var pending: Announcement? = null
+    private var utterance = 0
 
-    init {
-        tts = TextToSpeech(context.applicationContext, this)
+    // The media stream keeps alerts audible when the ringer is silenced and follows the car's Bluetooth.
+    private val tone = runCatching { ToneGenerator(AudioManager.STREAM_MUSIC, 90) }.getOrNull()
 
-        try {
-            toneGenerator = ToneGenerator(AudioManager.STREAM_NOTIFICATION, 100)
-        } catch (e: Exception) {
-            e.printStackTrace()
-        }
-
-        vibrator = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-            val vibratorManager = context.getSystemService(Context.VIBRATOR_MANAGER_SERVICE) as? VibratorManager
-            vibratorManager?.defaultVibrator
-        } else {
-            @Suppress("DEPRECATION")
-            context.getSystemService(Context.VIBRATOR_SERVICE) as? Vibrator
-        }
+    private val vibrator: Vibrator? = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+        (app.getSystemService(Context.VIBRATOR_MANAGER_SERVICE) as? VibratorManager)?.defaultVibrator
+    } else {
+        @Suppress("DEPRECATION")
+        app.getSystemService(Context.VIBRATOR_SERVICE) as? Vibrator
     }
 
-    override fun onInit(status: Int) {
-        if (status == TextToSpeech.SUCCESS) {
-            isTtsReady = true
-            applyLanguage(currentSettings.language)
-            tts?.setSpeechRate(1.05f)
-        }
-    }
+    private val speechAttributes = AudioAttributes.Builder()
+        .setUsage(AudioAttributes.USAGE_ASSISTANCE_NAVIGATION_GUIDANCE)
+        .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
+        .build()
 
-    fun applyLanguage(language: VoiceLanguage) {
-        if (!isTtsReady) return
-        val res = tts?.setLanguage(language.locale)
-        if (res == TextToSpeech.LANG_MISSING_DATA || res == TextToSpeech.LANG_NOT_SUPPORTED) {
-            // Fallback to English if device TTS doesn't have Arabic or Hindi pack downloaded
-            tts?.setLanguage(Locale.US)
-        }
-    }
+    private val focusRequest = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+        AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN_TRANSIENT_MAY_DUCK)
+            .setAudioAttributes(speechAttributes).build()
+    } else null
 
-    fun processAlert(alert: CameraProximityAlert?, currentSpeedKmh: Float) {
-        if (alert == null || !alert.isAhead) {
-            cleanupDistantCameras()
+    private val tts: TextToSpeech = TextToSpeech(app) { onTtsInit(it) }
+
+    private fun onTtsInit(result: Int) {
+        if (result != TextToSpeech.SUCCESS) {
+            _status.value = VoiceStatus.UNAVAILABLE
             return
         }
+        tts.setAudioAttributes(speechAttributes)
+        tts.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
+            override fun onStart(id: String?) = Unit
+            override fun onDone(id: String?) = finished(id)
+            @Deprecated("Deprecated in Java")
+            override fun onError(id: String?) = finished(id)
+            override fun onError(id: String?, code: Int) = finished(id)
+            // A newer utterance still owns the focus, so only the latest one gives it back.
+            private fun finished(id: String?) { if (id == "alert-$utterance") releaseFocus() }
+        })
+        _status.value = VoiceStatus.READY
+        applyLanguage()
+        pending?.let { speak(it) }
+        pending = null
+    }
 
-        val camId = alert.camera.id
-        val dist = alert.distanceMeters
-        val limit = alert.camera.speedLimit
-        val isOverspeed = (currentSpeedKmh - limit) > currentSettings.overspeedBufferKmh
+    fun setLanguage(value: VoiceLanguage) {
+        language = value
+        applyLanguage()
+    }
 
-        val startDist = currentSettings.startDistanceMeters.toFloat()
-        val interval = currentSettings.intervalMeters
+    /** Also called when the app comes back, in case a voice was just installed. */
+    fun applyLanguage() {
+        if (_status.value == VoiceStatus.STARTING || _status.value == VoiceStatus.UNAVAILABLE) return
+        val ok = tts.setLanguage(language.locale) >= TextToSpeech.LANG_AVAILABLE
+        if (!ok) tts.setLanguage(VoiceLanguage.ENGLISH.locale)
+        spokenLanguage = if (ok) language else VoiceLanguage.ENGLISH
+        _status.value = if (ok) VoiceStatus.READY else VoiceStatus.LANGUAGE_MISSING
+    }
 
-        val prevMin = cameraMinDistance[camId] ?: Float.MAX_VALUE
-        if (dist < prevMin) {
-            cameraMinDistance[camId] = dist
+    fun play(a: Announcement, settings: AppSettings) {
+        val urgent = when (a) {
+            is Announcement.Approaching -> a.overLimit
+            is Announcement.Countdown -> a.overLimit
+            Announcement.Passed -> false
         }
-
-        // Camera passed detection: Was within 60m and now moving away (> 80m)
-        val passedKey = -999
-        val announcedSet = cameraAnnouncedIntervals.getOrPut(camId) { mutableSetOf() }
-        if (prevMin <= 60f && dist > 80f && !announcedSet.contains(passedKey)) {
-            announcedSet.add(passedKey)
-            triggerAnnouncement(
-                text = getPassedText(currentSettings.language),
-                isUrgent = false
-            )
-            return
-        }
-
-        // Check if camera is within configured alert start distance
-        if (dist <= startDist && dist >= 30f) {
-            // Calculate interval step (e.g. for interval 75m, steps are: ... 3=225m, 2=150m, 1=75m)
-            val step = (dist / interval).toInt()
-            if (!announcedSet.contains(step)) {
-                announcedSet.add(step)
-
-                val roundedMeters = (step * interval).coerceAtLeast(interval)
-                val isUrgent = isOverspeed || roundedMeters <= 150
-
-                val announcementText = buildAlertText(
-                    language = currentSettings.language,
-                    distanceMeters = roundedMeters,
-                    speedLimit = limit,
-                    isOverspeed = isOverspeed
-                )
-
-                triggerAnnouncement(
-                    text = announcementText,
-                    isUrgent = isUrgent
-                )
+        val quiet = a is Announcement.Passed
+        if (settings.soundEnabled && !quiet) {
+            runCatching {
+                if (urgent) tone?.startTone(ToneGenerator.TONE_CDMA_ALERT_CALL_GUARD, 400)
+                else tone?.startTone(ToneGenerator.TONE_PROP_BEEP2, 250)
             }
         }
+        if (settings.vibrateEnabled && !quiet) vibrate(urgent)
+        if (settings.voiceEnabled) speak(a)
     }
 
-    private fun buildAlertText(
-        language: VoiceLanguage,
-        distanceMeters: Int,
-        speedLimit: Int,
-        isOverspeed: Boolean
-    ): String {
-        return when (language) {
-            VoiceLanguage.ENGLISH -> {
-                if (isOverspeed) {
-                    "Warning! Slow down! Speed camera in $distanceMeters meters, speed limit $speedLimit kilometers per hour!"
-                } else {
-                    "Speed camera in $distanceMeters meters, speed limit $speedLimit."
-                }
-            }
-            VoiceLanguage.ARABIC -> {
-                if (isOverspeed) {
-                    "انتبه! خفف السرعة! كاميرا سرعة بعد $distanceMeters متر، السرعة المحددة $speedLimit كيلومتر في الساعة!"
-                } else {
-                    "كاميرا سرعة بعد $distanceMeters متر، السرعة المحددة $speedLimit."
-                }
-            }
-            VoiceLanguage.HINDI -> {
-                if (isOverspeed) {
-                    "सावधान! गति धीमी करें! $distanceMeters मीटर में स्पीड कैमरा, गति सीमा $speedLimit किलोमीटर प्रति घंटा!"
-                } else {
-                    "$distanceMeters मीटर में स्पीड कैमरा, गति सीमा $speedLimit."
-                }
-            }
+    private fun speak(a: Announcement) {
+        when (_status.value) {
+            VoiceStatus.STARTING -> { pending = a; return }
+            VoiceStatus.UNAVAILABLE -> return
+            else -> Unit
         }
+        val text = Phrases.text(a, spokenLanguage)
+        Log.i("SpeedCamera", "Say: $text")
+        utterance++
+        requestFocus()
+        // The silence lets the tone finish. Flushing drops an older distance that's no longer true.
+        tts.playSilentUtterance(400, TextToSpeech.QUEUE_FLUSH, "gap-$utterance")
+        if (tts.speak(text, TextToSpeech.QUEUE_ADD, null, "alert-$utterance") != TextToSpeech.SUCCESS) releaseFocus()
     }
 
-    private fun getPassedText(language: VoiceLanguage): String {
-        return when (language) {
-            VoiceLanguage.ENGLISH -> "Camera passed. Safe driving."
-            VoiceLanguage.ARABIC -> "تم تجاوز الكاميرا. قيادة آمنة."
-            VoiceLanguage.HINDI -> "स्पीड कैमरा पार हो गया। सुरक्षित यात्रा।"
-        }
+    fun stopSpeaking() {
+        pending = null
+        if (_status.value != VoiceStatus.STARTING) tts.stop()
+        releaseFocus()
     }
 
-    private fun triggerAnnouncement(text: String, isUrgent: Boolean) {
-        if (currentSettings.soundEnabled) {
-            if (isUrgent) {
-                playUrgentAlarm()
-            } else {
-                playWarningBeep()
-            }
-        }
-
-        if (currentSettings.vibrateEnabled) {
-            vibrateAlert(isUrgent)
-        }
-
-        if (currentSettings.voiceEnabled) {
-            speak(text, isUrgent)
-        }
+    @Suppress("DEPRECATION")
+    private fun requestFocus() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) audio.requestAudioFocus(focusRequest!!)
+        else audio.requestAudioFocus(null, AudioManager.STREAM_MUSIC, AudioManager.AUDIOFOCUS_GAIN_TRANSIENT_MAY_DUCK)
     }
 
-    fun speak(text: String, flushCurrent: Boolean = false) {
-        if (!isTtsReady || !currentSettings.voiceEnabled) return
-        val queueMode = if (flushCurrent) TextToSpeech.QUEUE_FLUSH else TextToSpeech.QUEUE_ADD
-        tts?.speak(text, queueMode, null, "speed_cam_${System.currentTimeMillis()}")
+    @Suppress("DEPRECATION")
+    private fun releaseFocus() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) audio.abandonAudioFocusRequest(focusRequest!!)
+        else audio.abandonAudioFocus(null)
     }
 
-    fun playWarningBeep() {
-        try {
-            toneGenerator?.startTone(ToneGenerator.TONE_PROP_BEEP2, 250)
-        } catch (e: Exception) {
-            e.printStackTrace()
-        }
-    }
-
-    fun playUrgentAlarm() {
-        try {
-            toneGenerator?.startTone(ToneGenerator.TONE_CDMA_ALERT_CALL_GUARD, 400)
-        } catch (e: Exception) {
-            e.printStackTrace()
-        }
-    }
-
-    private fun vibrateAlert(isUrgent: Boolean) {
-        try {
+    private fun vibrate(urgent: Boolean) {
+        runCatching {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-                val effect = if (isUrgent) {
-                    VibrationEffect.createWaveform(longArrayOf(0, 200, 100, 200, 100, 300), -1)
-                } else {
-                    VibrationEffect.createOneShot(200, VibrationEffect.DEFAULT_AMPLITUDE)
-                }
-                vibrator?.vibrate(effect)
+                vibrator?.vibrate(
+                    if (urgent) VibrationEffect.createWaveform(longArrayOf(0, 200, 100, 200, 100, 300), -1)
+                    else VibrationEffect.createOneShot(200, VibrationEffect.DEFAULT_AMPLITUDE)
+                )
             } else {
                 @Suppress("DEPRECATION")
-                vibrator?.vibrate(if (isUrgent) 500 else 200)
+                vibrator?.vibrate(if (urgent) 500L else 200L)
             }
-        } catch (e: Exception) {
-            e.printStackTrace()
         }
-    }
-
-    private fun cleanupDistantCameras() {
-        if (cameraAnnouncedIntervals.size > 25) {
-            cameraAnnouncedIntervals.clear()
-            cameraMinDistance.clear()
-        }
-    }
-
-    fun resetState() {
-        cameraAnnouncedIntervals.clear()
-        cameraMinDistance.clear()
-    }
-
-    fun destroy() {
-        tts?.stop()
-        tts?.shutdown()
-        toneGenerator?.release()
-        toneGenerator = null
     }
 }

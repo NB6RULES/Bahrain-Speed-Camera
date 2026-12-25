@@ -1,209 +1,88 @@
-﻿<!DOCTYPE html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-    <link rel="stylesheet" href="leaflet.css" />
-    <style>
-        html, body {
-            height: 100%;
-            width: 100%;
-            margin: 0;
-            padding: 0;
-            background-color: #0b151b;
-            overflow: hidden;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-        }
-        #map {
-            height: 100%;
-            width: 100%;
-            background: #0b151b;
-        }
-        .camera-badge {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 26px;
-            height: 26px;
-            background: #ffffff;
-            border-radius: 50%;
-            border: 3px solid #e53935;
-            font-size: 10px;
-            font-weight: 900;
-            color: #000000;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.7);
-            cursor: pointer;
-        }
-        .camera-badge.limit-100 {
-            border-color: #d50000;
-        }
-        .camera-badge.limit-120 {
-            border-color: #b71c1c;
-            background: #fff8e1;
-        }
-        .user-dot {
-            width: 16px;
-            height: 16px;
-            background: #00e5ff;
-            border-radius: 50%;
-            border: 3px solid #ffffff;
-            box-shadow: 0 0 14px #00e5ff;
-        }
-        .leaflet-popup-content-wrapper {
-            background: #13222b;
-            color: #ffffff;
-            border-radius: 12px;
-            border: 1px solid #263d4d;
-            box-shadow: 0 4px 16px rgba(0,0,0,0.8);
-        }
-        .leaflet-popup-tip {
-            background: #13222b;
-        }
-        .btn-approach {
-            display: block;
-            width: 100%;
-            box-sizing: border-box;
-            margin-top: 8px;
-            padding: 8px 12px;
-            background: #00e5ff;
-            color: #091319;
-            font-weight: 900;
-            border-radius: 6px;
-            text-align: center;
-            border: none;
-            cursor: pointer;
-            font-size: 11px;
-            letter-spacing: 0.5px;
-        }
-        .map-ctrl-btn {
-            position: absolute;
-            right: 14px;
-            z-index: 1000;
-            background: #13222b;
-            color: #00e5ff;
-            border: 1.5px solid #263d4d;
-            border-radius: 8px;
-            width: 42px;
-            height: 42px;
-            font-size: 20px;
-            font-weight: bold;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.6);
-            user-select: none;
-        }
-        #btn-zoom-in { bottom: 130px; }
-        #btn-zoom-out { bottom: 80px; }
-        #btn-recenter { bottom: 30px; font-size: 18px; }
-        
-        /* Offline grid background styling */
-        .leaflet-container {
-            background-color: #0b151b !important;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="stylesheet" href="leaflet.css">
+<style>
+html,body,#map{height:100%;margin:0;background:#08132b;font-family:Roboto,sans-serif}
+.leaflet-container{background:#08132b;font-family:inherit}
+/* Turns the standard map dark without needing a second map provider. */
+.leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.95) contrast(.85) saturate(.6)}
+.sign{box-sizing:border-box;width:34px;height:34px;border-radius:50%;background:#fff;border:4px solid #c8102e;color:#000;
+ font:700 14px/26px sans-serif-condensed,"Roboto Condensed",sans-serif;text-align:center}
+.far .sign{width:14px;height:14px;margin:10px;border-width:3px;font-size:0}
+.car{width:0;height:0;border:11px solid transparent;border-top:0;border-bottom:28px solid #8dbbff;filter:drop-shadow(0 0 3px #000)}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#10224a;color:#fff;box-shadow:0 2px 12px rgba(0,0,0,.5)}
+.leaflet-popup-content-wrapper{border-radius:12px}
+.leaflet-popup-content{margin:16px;font-size:16px;line-height:1.35}
+.leaflet-popup-content p{margin:4px 0 12px;color:#b2c0de;font-size:14px}
+.leaflet-popup-content button{width:100%;min-height:48px;border:0;border-radius:10px;background:#fff;color:#08132b;font:600 15px Roboto,sans-serif}
+.leaflet-container a.leaflet-popup-close-button{width:36px;height:36px;font-size:22px;line-height:36px;color:#b2c0de}
+.leaflet-bar,.leaflet-touch .leaflet-bar{border:1px solid #34508f;border-radius:10px;overflow:hidden}
+.leaflet-touch .leaflet-bar a{width:48px;height:48px;line-height:48px;font-size:24px;background:#10224a;color:#fff;border-color:#34508f}
+.leaflet-bar a.leaflet-disabled{background:#10224a;color:#34508f}
+.leaflet-container .leaflet-control-attribution{background:rgba(8,19,43,.8);color:#b2c0de}
+.leaflet-control-attribution a{color:#8dbbff}
+#note{position:absolute;z-index:900;top:10px;left:20px;right:20px;padding:10px 14px;border-radius:10px;background:#1c3570;color:#fff;font-size:14px}
+</style>
 </head>
 <body>
-    <div id="map"></div>
-    <div id="btn-zoom-in" class="map-ctrl-btn" onclick="map.zoomIn()">+</div>
-    <div id="btn-zoom-out" class="map-ctrl-btn" onclick="map.zoomOut()">−</div>
-    <div id="btn-recenter" class="map-ctrl-btn" onclick="recenterMap()">🎯</div>
+<div id="map"></div>
+<div id="note" hidden>No internet, so only the cameras are shown.</div>
+<script src="leaflet.js"></script>
+<script>
+const bahrain = L.latLngBounds([25.78, 50.35], [26.32, 50.72]);
+const map = L.map('map', {zoomControl: false, minZoom: 9, maxZoom: 18}).fitBounds(bahrain);
+map.attributionControl.setPrefix(false);
+const note = document.getElementById('note');
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+}).on('tileerror', () => note.hidden = false).on('tileload', () => note.hidden = true).addTo(map);
 
-    <script src="leaflet.js"></script>
-    <script>
-        console.log("Initializing Bahrain Speed Camera Map...");
-        
-        var map = L.map('map', { 
-            zoomControl: false, 
-            attributionControl: false,
-            minZoom: 9,
-            maxZoom: 18
-        }).setView([26.15, 50.55], 11);
+const layer = L.layerGroup().addTo(map), markers = new Map();
+let car = null;
 
-        // OpenStreetMap Standard Tiles
-        var tileLayer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-            maxZoom: 19
-        }).addTo(map);
+// Signs overlap when the whole island is in view, so they shrink to dots.
+const sizeSigns = () => map.getContainer().classList.toggle('far', map.getZoom() < 13);
+map.on('zoomend', sizeSigns); sizeSigns();
 
-        tileLayer.on('tileerror', function() {
-            if (!window.cartoFallback) {
-                window.cartoFallback = true;
-                L.tileLayer('https://a.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', { maxZoom: 19 }).addTo(map);
-            }
-        });
+const Locate = L.Control.extend({options: {position: 'bottomright'}, onAdd() {
+  const box = L.DomUtil.create('div', 'leaflet-bar'), a = L.DomUtil.create('a', '', box);
+  a.href = '#'; a.title = 'Show my position'; a.setAttribute('role', 'button'); a.setAttribute('aria-label', a.title);
+  a.innerHTML = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:middle"><circle cx="12" cy="12" r="6"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg>';
+  L.DomEvent.disableClickPropagation(box);
+  L.DomEvent.on(a, 'click', e => { L.DomEvent.preventDefault(e); car ? map.setView(car.getLatLng(), 15) : map.fitBounds(bahrain); });
+  return box;
+}});
+L.control.zoom({position: 'bottomright'}).addTo(map);
+new Locate().addTo(map);
 
-        var cameraLayer = L.layerGroup().addTo(map);
-        var userMarker = null;
-        var lastUserLat = null;
-        var lastUserLon = null;
-
-        window.loadCameras = function(cameras) {
-            console.log("Loading cameras into map:", cameras ? cameras.length : 0);
-            if (!map || !cameraLayer || !cameras) return;
-            cameraLayer.clearLayers();
-            var bounds = [];
-            cameras.forEach(function(cam) {
-                var icon = L.divIcon({
-                    className: '',
-                    html: '<div class="camera-badge limit-' + cam.limit + '">' + cam.limit + '</div>',
-                    iconSize: [26, 26],
-                    iconAnchor: [13, 13]
-                });
-
-                var popupContent = '<div style="min-width: 170px;">' +
-                    '<div style="font-weight:900; color:#00e5ff; font-size:12px; letter-spacing:0.5px;">' + cam.code + ' • ' + cam.limit + ' KM/H</div>' +
-                    '<div style="font-size:12px; font-weight:bold; margin-top:4px; color:#fff;">' + cam.road + '</div>' +
-                    '<button class="btn-approach" onclick="window.AndroidBridge.selectCamera(' + cam.id + ')">▶ SIMULATE APPROACH</button>' +
-                '</div>';
-
-                L.marker([cam.lat, cam.lon], { icon: icon })
-                    .bindPopup(popupContent)
-                    .addTo(cameraLayer);
-
-                bounds.push([cam.lat, cam.lon]);
-            });
-
-            if (bounds.length > 0 && !window.hasFitBounds) {
-                window.hasFitBounds = true;
-                map.fitBounds(bounds, { padding: [30, 30] });
-            }
-            
-            setTimeout(function() {
-                map.invalidateSize();
-            }, 100);
-        };
-
-        window.updateUserPosition = function(lat, lon, bearing) {
-            if (!map) return;
-            lastUserLat = lat;
-            lastUserLon = lon;
-            if (!userMarker) {
-                var userIcon = L.divIcon({
-                    className: '',
-                    html: '<div class="user-dot"></div>',
-                    iconSize: [16, 16],
-                    iconAnchor: [8, 8]
-                });
-                userMarker = L.marker([lat, lon], { icon: userIcon, zIndexOffset: 1000 }).addTo(map);
-            } else {
-                userMarker.setLatLng([lat, lon]);
-            }
-        };
-
-        function recenterMap() {
-            if (!map) return;
-            if (lastUserLat && lastUserLon && (lastUserLat !== 0 || lastUserLon !== 0)) {
-                map.setView([lastUserLat, lastUserLon], 14);
-            } else {
-                map.setView([26.15, 50.55], 11);
-            }
-            map.invalidateSize();
-        }
-
-        setTimeout(function() { if (map) map.invalidateSize(); }, 150);
-        setTimeout(function() { if (map) map.invalidateSize(); }, 600);
-        setTimeout(function() { if (map) map.invalidateSize(); }, 1500);
-    </script>
+function popup(c) {
+  const el = document.createElement('div'), p = document.createElement('p'), b = document.createElement('button');
+  el.append(c.road); p.textContent = c.detail; b.textContent = 'Test drive past it';
+  b.onclick = () => App.testDrive(c.id);
+  el.append(p, b);
+  return el;
+}
+function setCameras(list) {
+  layer.clearLayers(); markers.clear();
+  for (const c of list) markers.set(c.id, L.marker([c.lat, c.lon], {
+    icon: L.divIcon({className: '', html: `<div class="sign">${c.limit}</div>`, iconSize: [34, 34]}), alt: `Limit ${c.limit}, ${c.road}`
+  }).bindPopup(() => popup(c), {maxWidth: 260, minWidth: 200}).addTo(layer));
+}
+function focusCamera(id) {
+  const m = markers.get(id);
+  if (m) { map.setView(m.getLatLng(), 16, {animate: false}); m.openPopup(); }
+}
+function setCar(at, heading) {
+  if (!at) { if (car) { car.remove(); car = null; } return; }
+  if (!car) car = L.marker(at, {icon: L.divIcon({className: '', html: '<div class="car"></div>', iconSize: [22, 28]}), zIndexOffset: 1000, interactive: false}).addTo(map);
+  car.setLatLng(at);
+  car.getElement().firstChild.style.transform = `rotate(${heading}deg)`;
+}
+new ResizeObserver(() => map.invalidateSize()).observe(document.getElementById('map'));
+</script>
 </body>
 </html>

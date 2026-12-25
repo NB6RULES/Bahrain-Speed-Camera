@@ -1,6 +1,5 @@
 ﻿# Built application files
 *.apk
-!BahrainSpeedCamera.apk
 *.aab
 
 # Gradle files

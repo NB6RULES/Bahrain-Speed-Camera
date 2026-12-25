@@ -1,156 +1,97 @@
 package com.example.bahrainspeedcamera.location
 
+import android.Manifest
 import android.annotation.SuppressLint
 import android.content.Context
+import android.content.pm.PackageManager
 import android.location.Location
+import android.location.LocationListener
+import android.location.LocationManager
+import android.os.Bundle
 import android.os.Looper
+import android.os.SystemClock
+import androidx.core.content.ContextCompat
 import com.example.bahrainspeedcamera.engine.AlertEngine
-import com.google.android.gms.location.*
-import kotlinx.coroutines.*
-import kotlinx.coroutines.flow.MutableStateFlow
-import kotlinx.coroutines.flow.StateFlow
-import kotlinx.coroutines.flow.asStateFlow
 
-data class UserLocationState(
-    val latitude: Double = 26.2285,   // Default to Manama center
-    val longitude: Double = 50.5860,
-    val speedKmh: Float = 0f,
-    val bearing: Float = 0f,
-    val accuracyMeters: Float = 0f,
-    val isSimulated: Boolean = false,
-    val isGpsActive: Boolean = false
+data class Fix(
+    val latitude: Double,
+    val longitude: Double,
+    val speedKmh: Float,
+    val heading: Float,
+    val accuracyMeters: Float,
 )
 
-class LocationTracker(private val context: Context) {
+/** Reads the phone's GPS directly, so it also works on phones without Google services. */
+class LocationTracker(context: Context, private val onFix: (Fix) -> Unit) {
+    private val app = context.applicationContext
+    private val manager = app.getSystemService(Context.LOCATION_SERVICE) as LocationManager
+    private var active = false
+    private var heading = 0f
+    private var anchor: Location? = null
+    private var previous: Location? = null
 
-    private val fusedClient: FusedLocationProviderClient =
-        LocationServices.getFusedLocationProviderClient(context)
+    /** When the last usable fix arrived, on the elapsed-time clock. 0 before the first one. */
+    var lastFixAt = 0L
+        private set
 
-    private val _locationState = MutableStateFlow(UserLocationState())
-    val locationState: StateFlow<UserLocationState> = _locationState.asStateFlow()
+    val hasPermission: Boolean
+        get() = ContextCompat.checkSelfPermission(app, Manifest.permission.ACCESS_FINE_LOCATION) ==
+            PackageManager.PERMISSION_GRANTED
 
-    private var locationCallback: LocationCallback? = null
-    private var simulationJob: Job? = null
-    private val scope = CoroutineScope(Dispatchers.Main + SupervisorJob())
+    val isGpsOn: Boolean
+        get() = runCatching { manager.isProviderEnabled(LocationManager.GPS_PROVIDER) }.getOrDefault(false)
 
-    // Simulation state
-    private var simRoute: SimRoute = SimulationManager.routes[0]
-    private var simCurrentSpeed: Float = simRoute.defaultSpeedKmh
-    private var simWaypointIndex: Int = 0
-    private var simProgress: Float = 0f
+    private val listener = object : LocationListener {
+        override fun onLocationChanged(location: Location) = handle(location)
+        // Android 10 and older call these, and crash if they're missing.
+        override fun onProviderEnabled(provider: String) = Unit
+        override fun onProviderDisabled(provider: String) = Unit
+        @Deprecated("Deprecated in Java")
+        override fun onStatusChanged(provider: String?, status: Int, extras: Bundle?) = Unit
+    }
 
     @SuppressLint("MissingPermission")
-    fun startGpsTracking() {
-        stopSimulation()
+    fun start(): Boolean {
+        if (active) return true
+        if (!hasPermission) return false
+        active = runCatching {
+            // No minimum distance: a parked car must still report that its speed dropped to zero.
+            manager.requestLocationUpdates(LocationManager.GPS_PROVIDER, 500L, 0f, listener, Looper.getMainLooper())
+        }.isSuccess
+        return active
+    }
 
-        val request = LocationRequest.Builder(Priority.PRIORITY_HIGH_ACCURACY, 1000L)
-            .setMinUpdateIntervalMillis(500L)
-            .setMinUpdateDistanceMeters(0.5f)
-            .build()
+    fun stop() {
+        if (active) manager.removeUpdates(listener)
+        active = false
+        anchor = null
+        previous = null
+        lastFixAt = 0L
+    }
 
-        locationCallback = object : LocationCallback() {
-            override fun onLocationResult(result: LocationResult) {
-                val loc: Location = result.lastLocation ?: return
-                val speedKmh = if (loc.hasSpeed()) loc.speed * 3.6f else 0f
-                val bearing = if (loc.hasBearing()) loc.bearing else _locationState.value.bearing
+    private fun handle(loc: Location) {
+        if (loc.hasAccuracy() && loc.accuracy > 100f) return
+        val prev = previous
+        val speed = when {
+            loc.hasSpeed() -> loc.speed
+            prev != null && loc.elapsedRealtimeNanos > prev.elapsedRealtimeNanos ->
+                prev.distanceTo(loc) / ((loc.elapsedRealtimeNanos - prev.elapsedRealtimeNanos) / 1e9f)
+            else -> 0f
+        } * 3.6f
+        previous = loc
 
-                _locationState.value = UserLocationState(
-                    latitude = loc.latitude,
-                    longitude = loc.longitude,
-                    speedKmh = speedKmh,
-                    bearing = bearing,
-                    accuracyMeters = if (loc.hasAccuracy()) loc.accuracy else 5f,
-                    isSimulated = false,
-                    isGpsActive = true
-                )
-            }
+        // Keep the last heading while slow: GPS heading is random when the car stands still.
+        val from = anchor ?: loc.also { anchor = it }
+        val moved = from.distanceTo(loc)
+        if (moved > 12f) {
+            heading = if (loc.hasBearing() && loc.bearing != 0f) loc.bearing
+            else AlertEngine.bearingTo(from.latitude, from.longitude, loc.latitude, loc.longitude)
+            anchor = loc
+        } else if (loc.hasBearing() && loc.bearing != 0f && speed >= AlertEngine.MOVING_KMH) {
+            heading = loc.bearing
         }
 
-        try {
-            fusedClient.requestLocationUpdates(request, locationCallback!!, Looper.getMainLooper())
-        } catch (e: Exception) {
-            e.printStackTrace()
-        }
-    }
-
-    fun stopGpsTracking() {
-        locationCallback?.let {
-            fusedClient.removeLocationUpdates(it)
-            locationCallback = null
-        }
-        _locationState.value = _locationState.value.copy(isGpsActive = false)
-    }
-
-    fun startSimulation(route: SimRoute = SimulationManager.routes[0], speedKmh: Float? = null) {
-        stopGpsTracking()
-        stopSimulation()
-
-        simRoute = route
-        simCurrentSpeed = speedKmh ?: route.defaultSpeedKmh
-        simWaypointIndex = 0
-        simProgress = 0f
-
-        simulationJob = scope.launch {
-            while (isActive) {
-                stepSimulation()
-                delay(1000L) // 1 second update cycle matching vehicle navigation
-            }
-        }
-    }
-
-    fun setSimulatedSpeed(newSpeedKmh: Float) {
-        simCurrentSpeed = newSpeedKmh.coerceIn(0f, 200f)
-        _locationState.value = _locationState.value.copy(speedKmh = simCurrentSpeed)
-    }
-
-    fun stopSimulation() {
-        simulationJob?.cancel()
-        simulationJob = null
-        _locationState.value = _locationState.value.copy(isSimulated = false)
-    }
-
-    private fun stepSimulation() {
-        val waypoints = simRoute.waypoints
-        if (waypoints.size < 2) return
-
-        val from = waypoints[simWaypointIndex]
-        val nextIdx = (simWaypointIndex + 1) % waypoints.size
-        val to = waypoints[nextIdx]
-
-        // Calculate segment distance
-        val segmentDistMeters = AlertEngine.distanceBetween(from.latitude, from.longitude, to.latitude, to.longitude)
-        val bearing = AlertEngine.bearingTo(from.latitude, from.longitude, to.latitude, to.longitude)
-
-        // Speed in m/s
-        val speedMps = (simCurrentSpeed * 1000f) / 3600f
-        val progressDelta = if (segmentDistMeters > 0) speedMps / segmentDistMeters else 1f
-
-        simProgress += progressDelta
-        if (simProgress >= 1f) {
-            simProgress = 0f
-            simWaypointIndex = nextIdx
-        }
-
-        val curFrom = waypoints[simWaypointIndex]
-        val curTo = waypoints[(simWaypointIndex + 1) % waypoints.size]
-
-        val lat = curFrom.latitude + (curTo.latitude - curFrom.latitude) * simProgress
-        val lon = curFrom.longitude + (curTo.longitude - curFrom.longitude) * simProgress
-
-        _locationState.value = UserLocationState(
-            latitude = lat,
-            longitude = lon,
-            speedKmh = simCurrentSpeed,
-            bearing = bearing,
-            accuracyMeters = 2f,
-            isSimulated = true,
-            isGpsActive = false
-        )
-    }
-
-    fun cleanup() {
-        stopGpsTracking()
-        stopSimulation()
-        scope.cancel()
+        lastFixAt = SystemClock.elapsedRealtime()
+        onFix(Fix(loc.latitude, loc.longitude, if (speed < 2f) 0f else speed, heading, if (loc.hasAccuracy()) loc.accuracy else 0f))
     }
 }
