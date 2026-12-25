@@ -26,7 +26,7 @@ class AlertEngineTest {
         (if (reverse) fixes.reversed().map { it.copy(heading = (it.heading + 180) % 360) } else fixes).forEachIndexed { i, f ->
             val near = AlertEngine.nearby(f.latitude, f.longitude, f.speedKmh, f.heading, list, facingOnly = facingOnly, rangeMeters = 1300f)
             planner.next(near, start, interval, startMs + i * 1000L)?.let {
-                said += near.first { n -> n.camera.id == camera.id }.distanceMeters.toInt() to it
+                said += (near.firstOrNull { n -> n.camera.id == camera.id }?.distanceMeters?.toInt() ?: Int.MAX_VALUE) to it
             }
         }
         return said
